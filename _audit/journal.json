@@ -72,7 +72,7 @@
           "etape": "livraison",
           "budget": 5,
           "debut": "2026-12-11T18:56:23+01:00",
-          "fin": "",
+          "fin": "2026-12-11T18:56:48+01:00",
           "horloge": true
         },
         {
@@ -117,8 +117,8 @@
       "audit": {
         "niveau": "",
         "echecsPremierPassage": 12,
-        "passes": 5,
-        "minutesDePasses": 39,
+        "passes": 7,
+        "minutesDePasses": 61,
         "relances": 0,
         "corrections": [],
         "passesNotees": [
@@ -199,6 +199,32 @@
             "minutes": 1.1,
             "echecs": 0,
             "aRegarder": 4,
+            "statut": "complet",
+            "parControle": {}
+          },
+          {
+            "id": "20261211-185958-complet",
+            "niveau": "complet",
+            "pages": "toutes",
+            "etapes": "toutes",
+            "debut": "2026-12-11T18:59:58+01:00",
+            "fin": "2026-12-11T19:21:24+01:00",
+            "minutes": 21.4,
+            "echecs": 0,
+            "aRegarder": 11,
+            "statut": "INCOMPLET",
+            "parControle": {}
+          },
+          {
+            "id": "20261211-192131-complet-cible-partiel",
+            "niveau": "complet",
+            "pages": "/",
+            "etapes": "fichiers,films",
+            "debut": "2026-12-11T19:21:31+01:00",
+            "fin": "2026-12-11T19:22:09+01:00",
+            "minutes": 0.6,
+            "echecs": 0,
+            "aRegarder": 6,
             "statut": "complet",
             "parControle": {}
           }

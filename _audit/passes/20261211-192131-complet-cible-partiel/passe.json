@@ -1,0 +1,17 @@
+{
+ "id": "20261211-192131-complet-cible-partiel",
+ "date": "2026-12-11T18:22:09.781Z",
+ "date_locale": "2026-12-11T19:22:09+01:00",
+ "niveau": "complet",
+ "pages": "/",
+ "etapes": [
+  "fichiers",
+  "films"
+ ],
+ "version": "1",
+ "echecs": 0,
+ "aRegarder": 6,
+ "nonLances": 0,
+ "manquants": 0,
+ "statut": "complet"
+}

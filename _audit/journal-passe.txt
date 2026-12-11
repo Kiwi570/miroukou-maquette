@@ -1,13 +1,21 @@
 … fichiers
   fait en 0 s
 … mesures
-  fait en 17 s
+  14/234
+  39/234
+  65/234
+  90/234
+  118/234
+  132/234
+  157/234
+  182/234
+  205/234
+  232/234
+  fait en 307 s
 … mesures:balayage
-  fait en 6 s
-… mouvement
-  fait en 17 s
-… captures
-  fait en 25 s
+  fait en 48 s
+… ecran
+  fait en 14 s
 
-Échecs : 0 · À regarder : 4 · Non lancé : 0
-Rapport : /home/claude/miroukou-maquette/_audit/rapport/rapport.md (passe 20261211-185511-standard-cible-partiel)
+Échecs : 0 · À regarder : 8 · Non lancé : 0
+Rapport : /home/claude/miroukou-maquette/_audit/rapport/rapport.md (passe 20261211-205216-complet-partiel)

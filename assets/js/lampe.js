@@ -4,7 +4,7 @@
    accrochent la lumière sur leurs bords. Avant le premier geste, la lampe se promène seule ; elle s'arrête au premier
    geste, définitivement. Sans WebGL : un reflet CSS posé sur le seul dessin (masque du vernis).
    Rien n'est lu dans la mise en page pendant le défilement : positions gardées, recalculées au redimensionnement. */
-import { boucle } from './socle/index.js?v=1';
+import { boucle } from './socle/index.js?v=2';
 
 const VS = `attribute vec2 p; varying vec2 v; void main(){ v = vec2(p.x * .5 + .5, .5 - p.y * .5); gl_Position = vec4(p, 0., 1.); }`;
 const FS = `precision mediump float;
@@ -27,12 +27,12 @@ void main(){
   vec3 L = vec3(uLampe.x, (1. - uLampe.y) / uA, uLampe.z);
   vec3 D = L - P; float dist = length(D.xy); vec3 Ld = normalize(D);
   float lamb = max(dot(N, Ld), 0.);
-  float fall = 1. / (1. + dist * dist * 4.5);
-  vec3 lampe = vec3(1., .95, .87);
+  float fall = 1. / (1. + dist * dist * 2.6);
+  vec3 lampe = vec3(1., .97, .92);
   vec3 Hh = normalize(Ld + vec3(0., 0., 1.));
   float nh = max(dot(N, Hh), 0.);
-  vec3 col = base * (.4 + (.14 + .95 * lamb * fall) * lampe * uI);
-  col += lampe * uI * m * (pow(nh, 90.) * 1.5 + pow(nh, 16.) * .32) * (.35 + 1.3 * fall);
+  vec3 col = base * (.56 + (.04 + .42 * lamb * fall) * lampe * uI);
+  col += lampe * uI * m * (pow(nh, 140.) * 1.4 + pow(nh, 22.) * .12) * (.3 + 1.1 * fall);
   col += lampe * uI * (1. - m) * pow(nh, 6.) * .05 * fall;
   float bord = smoothstep(0., .05, v.x) * smoothstep(1., .97, v.x) * smoothstep(0., .02, v.y) * smoothstep(1., .98, v.y);
   col *= mix(.82, 1., bord);

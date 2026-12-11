@@ -1218,6 +1218,364 @@
     },
     "media": "c.media({ nom: 'severine-portrait', alt: \"Séverine Vos, l'illustratrice, avec des moustaches de chat dessinées\", cadrage: '50% 45%', sizes: '(max-width: 760px) 100vw, 40vw', ratio: '1 / 1' })"
   },
+  "badge-dos": {
+    "nom": "badge-dos",
+    "source": "recu/badge-siamois.jpg",
+    "role": "produit",
+    "alt": "Dos d'un badge en métal avec son épingle",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "0be020d6154b3257",
+    "ratio": "1:1",
+    "largeurs": [
+      320,
+      640
+    ],
+    "mobile": null,
+    "cadrage": "50% 50%",
+    "sujet": {
+      "x": 10.5,
+      "y": 9.6,
+      "l": 78.1,
+      "h": 78.4
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.25,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.23,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.2,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.19,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 7,
+      "width": 1000,
+      "height": 1000,
+      "source": [
+        1000,
+        1014
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "1000 px de large"
+    ],
+    "avertissements": [],
+    "fichiers": [
+      "badge-dos-320.webp",
+      "badge-dos-640.webp"
+    ],
+    "poids": {
+      "badge-dos-320.webp": 7474,
+      "badge-dos-640.webp": 19382
+    },
+    "media": "c.media({ nom: 'badge-dos', alt: \"Dos d'un badge en métal avec son épingle\", sizes: '(max-width: 760px) 50vw, 25vw', ratio: '1 / 1' })"
+  },
+  "dessin-cerf-volant": {
+    "nom": "dessin-cerf-volant",
+    "source": "recu/dessins.jpg",
+    "role": "galerie",
+    "alt": "Dessin d'un garçon qui court avec un cerf-volant turquoise et une traîne de cœurs",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "a323d82401b3e4ee",
+    "ratio": "1:1",
+    "largeurs": [
+      480,
+      640,
+      960
+    ],
+    "mobile": null,
+    "cadrage": "40% 50%",
+    "sujet": {
+      "x": 4.2,
+      "y": 4.9,
+      "l": 32.9,
+      "h": 92.3
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.88,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0.71,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.66,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.41,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1000,
+      "height": 1000,
+      "source": [
+        1000,
+        1000
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "1000 px de large"
+    ],
+    "avertissements": [],
+    "fichiers": [
+      "dessin-cerf-volant-480.webp",
+      "dessin-cerf-volant-640.webp",
+      "dessin-cerf-volant-960.webp"
+    ],
+    "poids": {
+      "dessin-cerf-volant-480.webp": 7422,
+      "dessin-cerf-volant-640.webp": 10658,
+      "dessin-cerf-volant-960.webp": 17230
+    },
+    "media": "c.media({ nom: 'dessin-cerf-volant', alt: \"Dessin d'un garçon qui court avec un cerf-volant turquoise et une traîne de cœurs\", cadrage: '40% 50%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '1 / 1' })"
+  },
+  "dessin-coeurs": {
+    "nom": "dessin-coeurs",
+    "source": "recu/dessins-4.jpg",
+    "role": "galerie",
+    "alt": "Dessin d'une fille en pull rouge qui danse au milieu de petits cœurs",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "1af7c8c1582ed16c",
+    "ratio": "1:1",
+    "largeurs": [
+      480,
+      640,
+      960
+    ],
+    "mobile": null,
+    "cadrage": "50% 50%",
+    "sujet": {
+      "x": 38.4,
+      "y": 15.7,
+      "l": 33.5,
+      "h": 74.4
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.8,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.79,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.73,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0.56,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 900,
+      "height": 900,
+      "source": [
+        900,
+        900
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "900 px de large"
+    ],
+    "avertissements": [
+      "agrandie 1,07 fois (source de 900 px après recadrage)"
+    ],
+    "fichiers": [
+      "dessin-coeurs-480.webp",
+      "dessin-coeurs-640.webp",
+      "dessin-coeurs-960.webp"
+    ],
+    "poids": {
+      "dessin-coeurs-480.webp": 7692,
+      "dessin-coeurs-640.webp": 10660,
+      "dessin-coeurs-960.webp": 16162
+    },
+    "media": "c.media({ nom: 'dessin-coeurs', alt: \"Dessin d'une fille en pull rouge qui danse au milieu de petits cœurs\", sizes: '(max-width: 760px) 100vw, 50vw', ratio: '1 / 1' })"
+  },
+  "fable-chat": {
+    "nom": "fable-chat",
+    "source": "recu/vous-avez-besoin-dessin-3.jpg",
+    "role": "galerie",
+    "alt": "Illustration en noir et blanc d'un chat noir sous une fenêtre où regarde un chat tigré",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "e8dffc4115eac3be",
+    "ratio": "2:3",
+    "largeurs": [
+      480,
+      700
+    ],
+    "mobile": null,
+    "cadrage": "50% 50%",
+    "sujet": {
+      "x": 10.2,
+      "y": 7.9,
+      "l": 83.6,
+      "h": 67.8
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.43,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.32,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.31,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.1,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 4,
+      "width": 700,
+      "height": 1050,
+      "source": [
+        700,
+        1058
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "700 px de large"
+    ],
+    "avertissements": [],
+    "fichiers": [
+      "fable-chat-480.webp",
+      "fable-chat-700.webp"
+    ],
+    "poids": {
+      "fable-chat-480.webp": 12404,
+      "fable-chat-700.webp": 19846
+    },
+    "media": "c.media({ nom: 'fable-chat', alt: \"Illustration en noir et blanc d'un chat noir sous une fenêtre où regarde un chat tigré\", sizes: '(max-width: 760px) 100vw, 50vw', ratio: '2 / 3' })"
+  },
+  "fable-chiens": {
+    "nom": "fable-chiens",
+    "source": "recu/vous-avez-besoin-dessin-4.jpg",
+    "role": "galerie",
+    "alt": "Illustration en noir et blanc de chiens et d'os : bouledogue, bull terrier, chihuahua et basset",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "5d2e1830626d8f85",
+    "ratio": "2:3",
+    "largeurs": [
+      480,
+      700
+    ],
+    "mobile": null,
+    "cadrage": "50% 50%",
+    "sujet": {
+      "x": 5.3,
+      "y": 39.3,
+      "l": 51.1,
+      "h": 30.1
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.63,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0.6,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.52,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.43,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 4,
+      "width": 700,
+      "height": 1050,
+      "source": [
+        700,
+        1058
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "700 px de large"
+    ],
+    "avertissements": [],
+    "fichiers": [
+      "fable-chiens-480.webp",
+      "fable-chiens-700.webp"
+    ],
+    "poids": {
+      "fable-chiens-480.webp": 15420,
+      "fable-chiens-700.webp": 24822
+    },
+    "media": "c.media({ nom: 'fable-chiens', alt: \"Illustration en noir et blanc de chiens et d'os : bouledogue, bull terrier, chihuahua et basset\", sizes: '(max-width: 760px) 100vw, 50vw', ratio: '2 / 3' })"
+  },
   "nina-velours": {
     "nom": "nina-velours",
     "source": "recu/vous-avez-besoin-dessin.jpg",

@@ -533,3 +533,58 @@ html.js:not(.secours):not([data-arrivee="retour"]) .offres:not(.depliees) .offre
 /* Retour arrière : la lumière est déjà là, sans fondu. */
 html[data-arrivee="retour"] .carnet-lumiere { transition: none; }
 .adresses-fin { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 18px; margin-top: 28px; padding-top: 20px; border-top: 1px solid var(--ligne); }
+
+/* ——— v2 : jeux et finitions ——— */
+/* Le moment sur téléphone : les quatre carnets sur une seule ligne. */
+@media (max-width: 760px) {
+  .carnet-choix { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 6px; width: 100%; max-width: 420px; }
+  .pastille { flex-direction: column; justify-content: center; gap: 3px; min-height: 54px; padding: 4px 2px; border-radius: 12px; font-size: .84rem; }
+  .pastille-rond { width: 18px; height: 18px; }
+}
+/* Les collections : l'animal sautille au survol. */
+@keyframes sautille { 0%, 100% { transform: translateY(0); } 35% { transform: translateY(-10px) rotate(-2deg); } 60% { transform: translateY(0); } 78% { transform: translateY(-4px); } }
+.collection-dessin .media img { transform-origin: 50% 100%; }
+.collection-lien:hover .collection-dessin .media img, .collection-lien:focus-visible .collection-dessin .media img { animation: sautille .7s var(--courbe); }
+/* Trombinoscope : le badge se retourne. */
+.badge-carte { position: relative; width: 100%; aspect-ratio: 1; perspective: 700px; }
+.badge-face, .badge-verso { position: absolute; inset: 0; border-radius: 50%; transition: transform .6s var(--courbe); backface-visibility: hidden; -webkit-backface-visibility: hidden; }
+.badge-face { padding: 0; border: 0; background: none; cursor: pointer; }
+.badge-face .badge-rond { height: 100%; }
+.badge-verso { transform: rotateY(180deg); display: grid; place-items: center; align-content: center; gap: 4px; overflow: hidden; padding: 12%; text-align: center; color: #fff; background: #2A2F45; }
+.badge-verso img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: .55; }
+.badge-verso-texte { position: relative; font-size: .8rem; line-height: 1.2; font-weight: 700; background: #2A2F45; padding: 2px 6px; border-radius: 6px; }
+.badge-ajout { position: relative; min-height: 44px; padding: 0 14px; border: 0; border-radius: 999px; background: var(--renard); color: #fff; font-weight: 700; }
+.badge-carte.retourne .badge-face { transform: rotateY(-180deg); }
+.badge-carte.retourne .badge-verso { transform: rotateY(0deg); }
+.badge-face:hover .badge-rond { transform: translateY(-4px) rotate(-6deg); }
+.badge-rond { transition: transform .35s var(--courbe); }
+:is(html.secours, html:not(.js)) .badge-face { position: relative; }
+/* La carte suit la liste des adresses. */
+.boutiques-liste li, .adresse-ville p { transition: color .2s; cursor: default; }
+.boutiques-liste li.actif strong, .adresse-ville p.actif strong { color: var(--renard-fonce); }
+.carte-svg .pastille-carte { transform-box: fill-box; transform-origin: center; transition: transform .25s var(--courbe); }
+.carte-svg .point.actif .pastille-carte { transform: scale(1.7); }
+.carte-svg .point.actif text { font-size: 17px; }
+/* Pluie de cœurs quand le marque-page est gagné. */
+.coeur-vol { position: fixed; z-index: 900; width: 12px; height: 12px; margin: -6px 0 0 -6px; background: var(--renard); pointer-events: none; }
+.coeur-vol::before, .coeur-vol::after { content: ''; position: absolute; width: 12px; height: 12px; border-radius: 50%; background: inherit; }
+.coeur-vol::before { left: -6px; } .coeur-vol::after { top: -6px; }
+/* Boutique : la collection choisie se présente au-dessus des articles. */
+.coll-intro { display: grid; grid-template-columns: 120px minmax(0, 1fr); gap: 20px; align-items: center; margin-bottom: 24px; padding: 14px; border-radius: 16px; background: var(--eau); }
+.coll-intro-media { aspect-ratio: 1; border-radius: 10px; }
+.coll-intro h3 { margin: 0 0 4px; font-size: clamp(1.4rem, 1.2rem + .8vw, 2rem); }
+.coll-intro p { margin: 0; }
+.coll-intro-meta { margin-top: 6px !important; font-weight: 700; }
+.coll-intro-meta [data-prix] { color: var(--renard-fonce); }
+.produit-media img { transition: transform .5s var(--courbe); }
+.produit:hover .produit-media img { transform: scale(1.05); }
+/* Sur mesure : trois références et les dessins posés comme des tirages. */
+.ref-grille { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+@media (max-width: 900px) { .ref-grille { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.tirages { list-style: none; padding: 0; margin-top: clamp(32px, 5vw, 64px); display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: clamp(14px, 2.4vw, 32px); align-items: end; }
+.tirage { padding: 10px 10px 14px; background: #fff; box-shadow: 0 18px 30px -18px rgba(30, 36, 71, .5); }
+.tirage-media { border-radius: 2px; }
+.tirage p { margin: 8px 0 0; font-size: .92rem; color: #4B4F6B; }
+@media (max-width: 760px) { .tirages { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+/* Téléphone : accueil plus court. */
+@media (max-width: 760px) { .pro-media { aspect-ratio: 2 / 1 !important; } .pros-grille { gap: 22px; } }

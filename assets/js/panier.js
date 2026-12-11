@@ -1,8 +1,8 @@
 /* Panier simulé, le même sur toutes les pages et dans tous les onglets (stockage local + événement storage).
    Prix en centimes. Tiroir : rôle dialog, focus gardé dedans puis rendu au bouton, Échap et le voile ferment.
    L'article ajouté s'envole jusqu'au bouton du panier visible (module envol). Rien n'est commandé ni payé. */
-import { envol } from './modules/envol/module.js?v=1';
-import { suivre, lacher } from './socle/index.js?v=1';
+import { envol } from './modules/envol/module.js?v=2';
+import { suivre, lacher } from './socle/index.js?v=2';
 
 const CLE = 'miroukou-panier';
 const SEUIL_OFFERT = 1500; // marque-page offert dès 15 € d'achat (offre du site)
@@ -30,6 +30,20 @@ export function initPanier() {
   const commander = tiroir.querySelector('[data-panier-commander]');
   const T = JSON.parse(tiroir.querySelector('[data-panier-textes]').textContent);
   let retour = null;
+  let avant = lignes.reduce((x, l) => x + l.prix * l.qte, 0);
+  /* Le marque-page est gagné : une pluie de petits cœurs part du bouton du panier. */
+  function coeurs() {
+    const b = [...document.querySelectorAll('[data-panier-ouvrir]')].find((x) => x.offsetParent !== null);
+    if (!b || !window.gsap) return;
+    const r = b.getBoundingClientRect();
+    for (let i = 0; i < 12; i++) {
+      const c = document.createElement('span'); c.className = 'coeur-vol'; c.setAttribute('aria-hidden', 'true');
+      c.style.left = `${r.left + r.width / 2}px`; c.style.top = `${r.top + r.height / 2}px`;
+      document.body.appendChild(c);
+      const a = (i / 12) * Math.PI * 2, d = 40 + Math.random() * 50;
+      window.gsap.fromTo(c, { x: 0, y: 0, scale: .4, opacity: 1, rotate: -45 }, { x: Math.cos(a) * d, y: Math.sin(a) * d + 40, scale: 1, opacity: 0, rotate: -45, duration: 1.1 + Math.random() * .4, ease: 'power2.out', onComplete: () => c.remove() });
+    }
+  }
 
   const somme = () => lignes.reduce((s, l) => s + l.prix * l.qte, 0);
   const nombre = () => lignes.reduce((s, l) => s + l.qte, 0);
@@ -51,6 +65,8 @@ export function initPanier() {
     const atteint = s >= SEUIL_OFFERT;
     offert.textContent = atteint ? T.offertOk : `${T.offert}${s ? ` : encore ${euros(SEUIL_OFFERT - s)}` : ''}`;
     offert.classList.toggle('atteint', atteint);
+    if (atteint && avant < SEUIL_OFFERT) { coeurs(); annonce.textContent = T.offertOk; }
+    avant = s;
     commander.hidden = !lignes.length;
     document.querySelectorAll('[data-ajouter]').forEach((b) => b.classList.toggle('ajoute', lignes.some((l) => l.id === b.dataset.ajouter)));
   }

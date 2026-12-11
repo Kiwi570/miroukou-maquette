@@ -1,16 +1,17 @@
 {
- "id": "20261211-192131-complet-cible-partiel",
- "date": "2026-12-11T18:22:09.781Z",
- "date_locale": "2026-12-11T19:22:09+01:00",
+ "id": "20261211-205216-complet-partiel",
+ "date": "2026-12-11T19:58:25.497Z",
+ "date_locale": "2026-12-11T20:58:25+01:00",
  "niveau": "complet",
- "pages": "/",
+ "pages": "toutes",
  "etapes": [
   "fichiers",
-  "films"
+  "mesures",
+  "ecran"
  ],
- "version": "1",
+ "version": "2",
  "echecs": 0,
- "aRegarder": 6,
+ "aRegarder": 8,
  "nonLances": 0,
  "manquants": 0,
  "statut": "complet"

@@ -1,0 +1,22 @@
+{
+ "id": "20261211-203245-standard-partiel",
+ "date": "2026-12-11T19:44:27.159Z",
+ "date_locale": "2026-12-11T20:44:27+01:00",
+ "niveau": "standard",
+ "pages": "toutes",
+ "etapes": [
+  "fichiers",
+  "parcours",
+  "ecran",
+  "fluidite",
+  "mouvement",
+  "vitesse",
+  "captures"
+ ],
+ "version": "2",
+ "echecs": 0,
+ "aRegarder": 3,
+ "nonLances": 0,
+ "manquants": 0,
+ "statut": "complet"
+}

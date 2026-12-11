@@ -221,6 +221,78 @@
   "beaute": 4
  },
  {
+  "source": "recu/badge-siamois.jpg",
+  "nom": "badge-dos",
+  "role": "produit",
+  "ratio": "1:1",
+  "largeurs": [
+   320,
+   640
+  ],
+  "cadrage": [
+   50,
+   50
+  ],
+  "alt": "Dos d'un badge en métal avec son épingle",
+  "beaute": 4
+ },
+ {
+  "source": "recu/dessins.jpg",
+  "nom": "dessin-cerf-volant",
+  "role": "galerie",
+  "ratio": "1:1",
+  "cadrage": [
+   40,
+   50
+  ],
+  "alt": "Dessin d'un garçon qui court avec un cerf-volant turquoise et une traîne de cœurs",
+  "beaute": 4
+ },
+ {
+  "source": "recu/dessins-4.jpg",
+  "nom": "dessin-coeurs",
+  "role": "galerie",
+  "ratio": "1:1",
+  "cadrage": [
+   50,
+   50
+  ],
+  "alt": "Dessin d'une fille en pull rouge qui danse au milieu de petits cœurs",
+  "beaute": 4
+ },
+ {
+  "source": "recu/vous-avez-besoin-dessin-3.jpg",
+  "nom": "fable-chat",
+  "role": "galerie",
+  "ratio": "2:3",
+  "largeurs": [
+   480,
+   700
+  ],
+  "cadrage": [
+   50,
+   50
+  ],
+  "alt": "Illustration en noir et blanc d'un chat noir sous une fenêtre où regarde un chat tigré",
+  "beaute": 4
+ },
+ {
+  "source": "recu/vous-avez-besoin-dessin-4.jpg",
+  "nom": "fable-chiens",
+  "role": "galerie",
+  "ratio": "2:3",
+  "largeurs": [
+   480,
+   700
+  ],
+  "cadrage": [
+   50,
+   50
+  ],
+  "alt": "Illustration en noir et blanc de chiens et d'os : bouledogue, bull terrier, chihuahua et basset",
+  "beaute": 4
+ },
+ {
   "source": "recu/vous-avez-besoin-dessin.jpg",
   "nom": "nina-velours",
   "role": "galerie",

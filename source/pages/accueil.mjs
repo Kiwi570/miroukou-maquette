@@ -132,14 +132,23 @@ export default (c) => {
     <p>${c.t('accueil.trombi.texte')}</p>
   </div>
   <ul class="trombi-rangee" data-effet="badges-qui-roulent">
-    ${badges.map((p, i) => html`<li class="badge" style="--i:${i}">
-      <span class="badge-rond">${m(p.image, { sizes: '(max-width: 760px) 34vw, 13vw' })}</span>
+    ${badges.map((p, i) => html`<li class="badge" style="--i:${i}" data-envol-carte>
+      <div class="badge-carte">
+        <button type="button" class="badge-face" aria-expanded="false" aria-controls="badge-verso-${i}" aria-label="${c.s('accueil.trombi.retourner')} : ${p.nom.replace('Badge ', '')}">
+          <span class="badge-rond">${m(p.image, { sizes: '(max-width: 760px) 34vw, 13vw' })}</span>
+        </button>
+        <div class="badge-verso" id="badge-verso-${i}" data-face="dos" inert>
+          <img src="/assets/images/badge-dos-320.webp" alt="" width="320" height="320" loading="lazy">
+          <span class="badge-verso-texte">${c.t('accueil.trombi.metal')}</span>
+          <button type="button" class="badge-ajout" data-ajouter="${p.id}" data-nom="${p.nom}" data-prix="${p.prix}" data-image="/assets/images/${p.image}-320.webp">${c.t('boutique.ajouter')}</button>
+        </div>
+      </div>
       <span class="badge-nom">${p.nom.replace('Badge ', '')}</span>
       <span class="badge-prix" data-prix>${prix(p.prix)}</span>
     </li>`)}
   </ul>
   <div class="conteneur trombi-pied">
-    <p>${c.t('accueil.trombi.manque')}</p>
+    <p>${c.t('accueil.trombi.astuce')} ${c.t('accueil.trombi.manque')}</p>
     <p>${c.lien('boutique', { params: 'collection=trombinoscope', classe: 'bouton', texte: c.t('accueil.trombi.action') })}</p>
   </div>
 </section>
@@ -151,7 +160,7 @@ export default (c) => {
       <h2 id="boutiques-titre" data-anime="lignes">${c.t('accueil.boutiques.titre')}</h2>
       <p>${c.t('accueil.boutiques.texte')}</p>
       <ul class="boutiques-liste" data-anime="cascade">
-        ${c.donnees.boutiques.map((b) => html`<li><strong>${b.nom}</strong><span>${b.adresse}, ${b.ville}</span></li>`)}
+        ${c.donnees.boutiques.map((b) => html`<li data-groupe="${b.groupe}"><strong>${b.nom}</strong><span>${b.adresse}, ${b.ville}</span></li>`)}
       </ul>
     </div>
     <figure class="carte-france" data-visuel>

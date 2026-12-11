@@ -243,6 +243,101 @@
       },
       "effetsRetires": [],
       "notes": ""
+    },
+    {
+      "version": 2,
+      "skill": "v11.2.4",
+      "perimetre": [],
+      "etapes": [
+        {
+          "etape": "v2 : audit de l'expérience",
+          "budget": 0,
+          "debut": "2026-12-11T20:18:24+01:00",
+          "fin": "2026-12-11T20:22:47+01:00",
+          "horloge": true
+        },
+        {
+          "etape": "v2 : audit de l'expérience (suite)",
+          "budget": 0,
+          "debut": "2026-12-11T20:22:47+01:00",
+          "fin": "2026-12-11T21:02:24+01:00",
+          "horloge": true
+        },
+        {
+          "etape": "v2 : livraison",
+          "budget": 0,
+          "debut": "2026-12-11T21:02:24+01:00",
+          "fin": "",
+          "horloge": true
+        }
+      ],
+      "attentes": [],
+      "allersRetours": 0,
+      "modules": [],
+      "moment": {
+        "famille": "",
+        "phrase": "",
+        "forme": "",
+        "avance": "",
+        "minutes": 0
+      },
+      "wouhaou": null,
+      "audit": {
+        "niveau": "",
+        "echecsPremierPassage": 0,
+        "passes": 3,
+        "minutesDePasses": 28,
+        "relances": 0,
+        "corrections": [],
+        "passesNotees": [
+          {
+            "id": "20261211-202251-standard",
+            "niveau": "standard",
+            "pages": "toutes",
+            "etapes": "toutes",
+            "debut": "2026-12-11T20:22:51+01:00",
+            "fin": "2026-12-11T20:32:41+01:00",
+            "minutes": 9.8,
+            "echecs": 0,
+            "aRegarder": 11,
+            "statut": "INCOMPLET",
+            "parControle": {}
+          },
+          {
+            "id": "20261211-203245-standard-partiel",
+            "niveau": "standard",
+            "pages": "toutes",
+            "etapes": "fichiers,parcours,ecran,fluidite,mouvement,vitesse,captures",
+            "debut": "2026-12-11T20:32:45+01:00",
+            "fin": "2026-12-11T20:44:27+01:00",
+            "minutes": 11.7,
+            "echecs": 0,
+            "aRegarder": 3,
+            "statut": "complet",
+            "parControle": {}
+          },
+          {
+            "id": "20261211-205216-complet-partiel",
+            "niveau": "complet",
+            "pages": "toutes",
+            "etapes": "fichiers,mesures,ecran",
+            "debut": "2026-12-11T20:52:16+01:00",
+            "fin": "2026-12-11T20:58:25+01:00",
+            "minutes": 6.2,
+            "echecs": 0,
+            "aRegarder": 8,
+            "statut": "complet",
+            "parControle": {}
+          }
+        ],
+        "premierPassage": {
+          "id": "20261211-202251-standard",
+          "echecs": 0,
+          "parControle": {}
+        }
+      },
+      "effetsRetires": [],
+      "notes": ""
     }
   ]
 }

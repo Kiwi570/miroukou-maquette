@@ -1,9 +1,9 @@
 /* Miroukou : effets propres au client. Le socle gère l'ouverture, les transitions, l'en-tête, le menu, les boucles,
    les mesures et la bibliothèque d'effets (posés par attributs dans les pages). Chaque effet propre porte data-effet. */
-import { demarrer, boucle, versObjet } from './socle/index.js?v=1';
-import { initLampe } from './lampe.js?v=1';
-import { initPanier } from './panier.js?v=1';
-import { initBoutique } from './boutique.js?v=1';
+import { demarrer, boucle, versObjet } from './socle/index.js?v=2';
+import { initLampe } from './lampe.js?v=2';
+import { initPanier } from './panier.js?v=2';
+import { initBoutique } from './boutique.js?v=2';
 
 const gsap = window.gsap;
 const ST = window.ScrollTrigger;
@@ -180,6 +180,45 @@ function timbre() {
   if (form) form.addEventListener('input', () => gsap.fromTo(t, { y: -4 }, { y: 0, duration: .3, ease: 'bounce.out' }));
 }
 
+
+/* Trombinoscope : un badge touché se retourne et montre son dos en métal, avec le bouton pour l'ajouter. */
+function badgesQuiSeRetournent() {
+  $$('.badge-carte').forEach((carte) => {
+    const face = $('.badge-face', carte), verso = $('.badge-verso', carte);
+    const tourner = (ouvrir) => {
+      carte.classList.toggle('retourne', ouvrir);
+      face.setAttribute('aria-expanded', String(ouvrir));
+      verso.inert = !ouvrir; face.tabIndex = ouvrir ? -1 : 0;
+      if (ouvrir) setTimeout(() => $('.badge-ajout', verso).focus({ preventScroll: true }), 350);
+      else face.focus({ preventScroll: true });
+    };
+    face.addEventListener('click', () => tourner(true));
+    verso.addEventListener('click', (e) => { if (!e.target.closest('.badge-ajout')) tourner(false); });
+    verso.addEventListener('keydown', (e) => { if (e.key === 'Escape') tourner(false); });
+  });
+}
+
+/* Points de vente : survoler ou toucher une adresse fait battre son point sur la carte. */
+function carteReliee() {
+  $$('[data-groupe]').forEach((el) => {
+    if (el.closest('svg')) return;
+    const sec = el.closest('section'); if (!sec) return;
+    const point = $(`.carte-svg [data-groupe="${el.dataset.groupe}"]`, sec); if (!point) return;
+    const on = () => { $$('.carte-svg .point.actif', sec).forEach((p) => p.classList.remove('actif')); point.classList.add('actif'); el.classList.add('actif'); };
+    const off = () => { point.classList.remove('actif'); el.classList.remove('actif'); };
+    el.addEventListener('pointerenter', on); el.addEventListener('pointerleave', off); el.addEventListener('click', on);
+  });
+}
+
+/* Sur mesure : les dessins se posent comme des tirages sur la table, légèrement de travers. */
+function tirages() {
+  const l = $('.tirages'); if (!l) return;
+  const t = $$('.tirage', l);
+  unefois(l, () => {
+    gsap.fromTo(t, { y: 60, rotate: (i) => (i % 2 ? 8 : -8), opacity: 0 }, { y: 0, rotate: (i) => [-2.5, 1.5, -1, 2.5][i % 4], opacity: 1, duration: .8, ease: 'back.out(1.6)', stagger: .12 });
+  }, 'top 80%');
+}
+
 /* Ouverture générique des pages : les éléments [data-ouv] de la première section montent l'un après l'autre. */
 const elementsOuverture = () => $$('main > section:first-of-type [data-ouv]');
 function finOuverture() { const s = $('main > section:first-of-type'); if (s) s.classList.add('ouverte'); }
@@ -209,6 +248,9 @@ demarrer({
     crayon();
     offresDepliees();
     timbre();
+    badgesQuiSeRetournent();
+    carteReliee();
+    tirages();
   },
   pret: [new Promise((ok) => setTimeout(ok, 0)).then(() => lampe && lampe.pret)],
   /* Intro (moins de 3 s) : le chat du logo sur la nuit, il glisse jusqu'à l'objet de la page, le panneau s'ouvre en cercle

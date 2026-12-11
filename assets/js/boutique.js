@@ -1,6 +1,6 @@
 /* Boutique : filtres par collection et par article, gardés dans l'adresse (?collection=mer&type=carnets) pour partager une
    sélection. Les fiches réapparaissent en fondu seulement (aucun déplacement), puis les positions sont recalculées. */
-import { rafraichir } from './socle/index.js?v=1';
+import { rafraichir } from './socle/index.js?v=2';
 
 export function initBoutique() {
   const grille = document.querySelector('[data-grille]');
@@ -11,6 +11,7 @@ export function initBoutique() {
   const compte = document.querySelector('[data-compte]');
   const aucun = document.querySelector('[data-aucun]');
   const section = grille.closest('section');
+  const intros = [...document.querySelectorAll('[data-coll-intro]')];
   const params = new URLSearchParams(location.search);
   let coll = params.get('collection') || 'tout', type = params.get('type') || 'tout';
   if (!boutons.some((b) => b.dataset.filtreColl === coll)) coll = 'tout';
@@ -38,6 +39,7 @@ export function initBoutique() {
     boutons.forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.filtreColl === coll)));
     select.value = type;
     compte.textContent = String(n);
+    intros.forEach((d) => { const ok = d.dataset.collIntro === coll; if (ok && d.hidden && anime && window.gsap) window.gsap.fromTo(d, { opacity: 0 }, { opacity: 1, duration: .5, clearProps: 'opacity' }); d.hidden = !ok; });
     aucun.hidden = n > 0;
     griser();
     const u = new URL(location.href);

@@ -40,6 +40,11 @@ img({ source: f(52), nom: 'severine-portrait', role: 'portrait', ratio: '1:1', c
 
 
 // Sur mesure et pros
+img({ source: f(193), nom: 'badge-dos', role: 'produit', ratio: '1:1', largeurs: [320, 640], cadrage: [50, 50], alt: 'Dos d\'un badge en métal avec son épingle', beaute: 4 });
+img({ source: f(161), nom: 'dessin-cerf-volant', role: 'galerie', ratio: '1:1', cadrage: [40, 50], alt: 'Dessin d\'un garçon qui court avec un cerf-volant turquoise et une traîne de cœurs', beaute: 4 });
+img({ source: f(168), nom: 'dessin-coeurs', role: 'galerie', ratio: '1:1', cadrage: [50, 50], alt: 'Dessin d\'une fille en pull rouge qui danse au milieu de petits cœurs', beaute: 4 });
+img({ source: f(180), nom: 'fable-chat', role: 'galerie', ratio: '2:3', largeurs: [480, 700], cadrage: [50, 50], alt: 'Illustration en noir et blanc d\'un chat noir sous une fenêtre où regarde un chat tigré', beaute: 4 });
+img({ source: f(181), nom: 'fable-chiens', role: 'galerie', ratio: '2:3', largeurs: [480, 700], cadrage: [50, 50], alt: 'Illustration en noir et blanc de chiens et d\'os : bouledogue, bull terrier, chihuahua et basset', beaute: 4 });
 img({ source: f(174), nom: 'nina-velours', role: 'galerie', ratio: '2:1', largeurs: [640, 1280, 1700], cadrage: [50, 50], alt: 'Nina et Velours : deux chiens dessinés pour deux associations, sur fonds bleu et rose', beaute: 4 });
 img({ source: f(175), nom: 'proman-dessin', role: 'galerie', ratio: '3:4', cadrage: [50, 50], alt: 'Illustration épurée de l\'homme au travail pour l\'agence PROMAN Strasbourg', beaute: 4 });
 img({ source: f(178), nom: 'proman-carnet', role: 'galerie', ratio: '3:4', cadrage: [50, 45], alt: 'Les carnets A6 PROMAN offerts en cadeaux d\'entreprise', beaute: 3 });

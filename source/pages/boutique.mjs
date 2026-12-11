@@ -48,6 +48,12 @@ export default (c) => {
     </div>
   </div>
   <div class="conteneur">
+    <div class="coll-intros">
+      ${c.donnees.collections.map((k) => html`<div class="coll-intro" data-coll-intro="${k.id}" hidden>
+        ${c.media({ nom: k.image, alt: c.donnees.images[k.image].alt, sizes: '120px', classe: 'coll-intro-media' })}
+        <div><h3>${k.nom}</h3><p>${k.phrase}</p><p class="coll-intro-meta">${k.articles} · <span data-prix>${k.des}</span></p></div>
+      </div>`)}
+    </div>
     <ul class="grille-produits" data-anime="cascade" data-grille>
       ${P.map((p) => html`<li data-collection="${p.collection}" data-type="${p.type}">${carte(c, p, { sansId: true })}</li>`)}
     </ul>

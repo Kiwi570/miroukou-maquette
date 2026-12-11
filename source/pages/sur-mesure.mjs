@@ -9,7 +9,6 @@ export default (c) => {
   const m = (nom, o = {}) => c.media({ nom, alt: img[nom] ? img[nom].alt : '', ...o });
   const refs = [
     { k: 1, image: 'humains-nous-pages' },
-    { k: 2, image: null },
     { k: 3, image: 'proman-dessin' },
     { k: 4, image: 'piton-logo' },
   ];
@@ -42,6 +41,9 @@ export default (c) => {
       ${[1, 2, 3, 4, 5, 6].map((n) => html`<li>${c.t(`surMesure.q${n}`)}</li>`)}
     </ul>
   </div>
+  <ul class="conteneur tirages" data-effet="tirages">
+    ${[['dessin-cerf-volant', 'surMesure.e1'], ['fable-chat', 'surMesure.e2'], ['dessin-coeurs', 'surMesure.e1'], ['fable-chiens', 'surMesure.e2']].map(([n, l], i) => html`<li class="tirage" style="--i:${i}">${m(n, { sizes: '(max-width: 760px) 44vw, 22vw', classe: 'tirage-media', ratio: n.startsWith('fable') ? '2 / 3' : '1 / 1' })}<p>${c.t(l)}</p></li>`)}
+  </ul>
 </section>
 
 <section class="references fond-vert" id="references" aria-labelledby="ref-titre">

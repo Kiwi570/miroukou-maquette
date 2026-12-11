@@ -90,7 +90,7 @@ export default (c) => {
       <h2 id="adresses-titre" data-anime="lignes">${c.t('atelier.boutiquesTitre')}</h2>
       <p>${c.t('atelier.boutiquesTexte')}</p>
       <div class="adresses-liste" data-anime="cascade">
-        ${Object.entries(groupes).map(([ville, l]) => html`<div class="adresse-ville"><h3>${ville}</h3>${l.map((b) => html`<p><strong>${b.nom}</strong><br>${b.adresse}, ${b.ville}</p>`)}</div>`)}
+        ${Object.entries(groupes).map(([ville, l]) => html`<div class="adresse-ville"><h3>${ville}</h3>${l.map((b) => html`<p data-groupe="${b.groupe}"><strong>${b.nom}</strong><br>${b.adresse}, ${b.ville}</p>`)}</div>`)}
       </div>
       <p class="adresses-fin"><span>${c.t('atelier.finTexte')}</span> ${c.lien('boutique', { classe: 'bouton', texte: c.t('atelier.finAction') })}</p>
     </div>

@@ -2,7 +2,7 @@
   "nom": "Miroukou",
   "adresse": "https://miroukou-maquette.vercel.app",
   "siteActuel": "www.miroukou.fr",
-  "version": 1,
+  "version": 2,
   "langues": ["fr"],
   "navigation": ["accueil", "boutique", "atelier", "sur-mesure", "contact"],
   "actionEntete": null,

@@ -1,0 +1,19 @@
+Aperçu de / · dossier /home/claude/miroukou-maquette/_audit/apercu
+  ordinateur : intro 2.9 s, défilement 13.3 s, voile vers /boutique · accueil-ordinateur.mp4 (2762 Ko)
+  telephone : intro 2.9 s, défilement 20 s, voile vers /boutique · accueil-telephone.mp4 (1366 Ko)
+  planche.jpg
+  ordinateur : premier écran, 8 % bouge seul en 2 s, 77 % réagit à la souris
+  telephone : premier écran, 70 % bouge seul en 2 s
+  ordinateur : au milieu du moment, 6 % de l’écran change tout seul en 2 s, 71 % au geste (3 bouton(s) touché(s), un balayage), 5 % après 4 s sans bouger
+  ordinateur : le moment occupe 99 % de l’écran, scène de 1 écran(s)
+  téléphone : au milieu du moment, 71 % de l’écran change tout seul en 2 s, 81 % au geste (3 bouton(s) touché(s), un balayage), 0 % après 4 s sans bouger (il bouge déjà seul : le chiffre « au geste » ne dit pas ce que la main ajoute, regarder le film)
+  téléphone : le moment occupe 96 % de l’écran, scène de 1,2 écran(s)
+  petit téléphone (320×568) : au milieu du moment, 59 % de l’écran change tout seul en 2 s, 79 % au geste (3 bouton(s) touché(s), un balayage), 0 % après 4 s sans bouger (il bouge déjà seul : le chiffre « au geste » ne dit pas ce que la main ajoute, regarder le film)
+  petit téléphone (320×568) : le moment occupe 97 % de l’écran, scène de 1,4 écran(s)
+  ordinateur : accueil de 9.3 écrans de défilement, scènes épinglées comprises · aucun écran presque vide sur 17
+  telephone : accueil de 13.9 écrans de défilement, scènes épinglées comprises · aucun écran presque vide sur 24
+  images-ordinateur.jpg, images-telephone.jpg (le film en mosaïque), vides.json, moment.json
+  ordinateur : sur le moment, le film s’arrête, balaie au pointeur, touche 3 bouton(s) (Chouette · Seiches · Poissons), puis attend 4 s
+  telephone : sur le moment, le film s’arrête, balaie au doigt, touche 3 bouton(s) (Chouette · Seiches · Poissons), puis attend 4 s
+  Les trois questions du moment, à vérifier sur le film du TÉLÉPHONE : occupe-t-il l’écran ? avance-t-il comme la direction l’annonce (au défilement, à la main ou tout seul) ? la phrase « Le visiteur voit ou essaie… Il comprend… Il peut ensuite… » est-elle vraie ?
+  À regarder soi-même avant de l’envoyer, à côté de la planche des favorites (_suivi/favoris.jpg) : l’accueil est-il à leur niveau, sans leur ressembler ?

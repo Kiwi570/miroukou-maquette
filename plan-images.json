@@ -1,0 +1,1105 @@
+[
+ {
+  "source": "recu/logo.jpg",
+  "nom": "logo",
+  "role": "logo",
+  "alt": "Miroukou, papeterie design et illustrations"
+ },
+ {
+  "source": "recu/logo-6.jpg",
+  "nom": "label-imprimvert",
+  "role": "logo-client",
+  "alt": "Label Imprim'vert"
+ },
+ {
+  "source": "recu/logo-5.jpg",
+  "nom": "label-marque-alsace",
+  "role": "logo-client",
+  "alt": "Marque Alsace"
+ },
+ {
+  "source": "recu/miroukou-cadeau-entreprise-durable.jpg",
+  "nom": "label-artisan",
+  "role": "logo-client",
+  "alt": "Label Artisan"
+ },
+ {
+  "source": "recu/renard-est-patronyme-severine.jpg",
+  "nom": "couverture-renard",
+  "role": "produit",
+  "ratio": "1:1",
+  "largeurs": [
+   640,
+   1080
+  ],
+  "cadrage": [
+   50,
+   50
+  ],
+  "alt": "Couverture du grand carnet Renard : un renard roux assis, collection Esprit Art Nouveau",
+  "beaute": 4
+ },
+ {
+  "source": "recu/chouette-est-synonyme-chance.jpg",
+  "nom": "couverture-chouette",
+  "role": "produit",
+  "ratio": "1:1",
+  "largeurs": [
+   640,
+   1080
+  ],
+  "cadrage": [
+   50,
+   50
+  ],
+  "alt": "Couverture du grand carnet Chouette : une chouette aux ailes rouges et vertes sur fond vert d'eau",
+  "beaute": 4
+ },
+ {
+  "source": "recu/trio-seiches-etre-libre.jpg",
+  "nom": "couverture-seiches",
+  "role": "produit",
+  "ratio": "1:1",
+  "largeurs": [
+   640,
+   1080
+  ],
+  "cadrage": [
+   50,
+   50
+  ],
+  "alt": "Couverture du grand carnet Seiches : trois seiches dorées sur fond bleu nuit, « Être libre »",
+  "beaute": 4
+ },
+ {
+  "source": "recu/duo-poissons-nager-plein.jpg",
+  "nom": "couverture-poissons",
+  "role": "produit",
+  "ratio": "1:1",
+  "largeurs": [
+   640,
+   1080
+  ],
+  "cadrage": [
+   50,
+   50
+  ],
+  "alt": "Couverture du grand carnet Poissons : des rangées de poissons bleus, « Nager en plein bonheur »",
+  "beaute": 4
+ },
+ {
+  "source": "recu/beau-lion-feu-inspiree.jpg",
+  "nom": "dessin-lion",
+  "role": "galerie",
+  "ratio": "1:1",
+  "cadrage": [
+   50,
+   50
+  ],
+  "alt": "Dessin du lion de feu, collection Esprit Art Nouveau",
+  "beaute": 4
+ },
+ {
+  "source": "recu/belle-tortue-mer-plongeant.jpg",
+  "nom": "dessin-tortue",
+  "role": "galerie",
+  "ratio": "1:1",
+  "cadrage": [
+   50,
+   50
+  ],
+  "alt": "Dessin de la tortue de mer, « Partir à l'aventure »",
+  "beaute": 4
+ },
+ {
+  "source": "recu/mesange-bleue-est-petit.jpg",
+  "nom": "dessin-mesange",
+  "role": "galerie",
+  "ratio": "1:1",
+  "cadrage": [
+   50,
+   50
+  ],
+  "alt": "Dessin de la mésange bleue sur fond rouge corail",
+  "beaute": 5
+ },
+ {
+  "source": "recu/collection-trombinoscope-2.jpg",
+  "nom": "badge-persan",
+  "role": "galerie",
+  "ratio": "1:1",
+  "cadrage": [
+   50,
+   50
+  ],
+  "alt": "Badge du Trombinoscope : un chat persan noir et blanc sur fond vert",
+  "beaute": 4
+ },
+ {
+  "source": "recu/boutique.jpg",
+  "nom": "dessin-miroukou-fleurs",
+  "role": "galerie",
+  "ratio": "1:1",
+  "cadrage": [
+   50,
+   45
+  ],
+  "alt": "Miroukou, le chat blanc, assis sur une palissade parmi des fleurs roses",
+  "beaute": 4
+ },
+ {
+  "source": "recu/maison-bleue-colombages-deux.jpg",
+  "nom": "dessin-maison-cigognes",
+  "role": "galerie",
+  "ratio": "1:1",
+  "cadrage": [
+   50,
+   50
+  ],
+  "alt": "Dessin d'une maison alsacienne bleue à colombages avec un nid de cigognes",
+  "beaute": 4
+ },
+ {
+  "source": "recu/presence-vernis-3d-dessin.jpg",
+  "nom": "vernis-gros-plan",
+  "role": "galerie",
+  "ratio": "4:3",
+  "cadrage": [
+   45,
+   55
+  ],
+  "alt": "Gros plan du vernis en relief : les cœurs et le nom Miroukou brillent sur la couverture mate du cahier",
+  "beaute": 4
+ },
+ {
+  "source": "recu/grand-carnet-dos-dessin.jpg",
+  "nom": "carnet-ouvert-chouette",
+  "role": "galerie",
+  "ratio": "3:2",
+  "alt": "Grand carnet Chouette ouvert à plat, la reliure et le dos imprimé",
+  "beaute": 3
+ },
+ {
+  "source": "recu/severine-illustratrice.jpg",
+  "nom": "miroukou-photo",
+  "role": "ouverture",
+  "mobile": "4:5",
+  "cadrage": [
+   50,
+   45
+  ],
+  "alt": "Miroukou, la chatte blanche de Séverine, blottie dans une couverture bleu nuit",
+  "beaute": 5
+ },
+ {
+  "source": "recu/severine-illustratrice.jpg",
+  "nom": "miroukou-carre",
+  "role": "galerie",
+  "ratio": "1:1",
+  "largeurs": [
+   640,
+   1080,
+   1500
+  ],
+  "cadrage": [
+   50,
+   50
+  ],
+  "alt": "Miroukou, la chatte blanche de Séverine, les yeux mi-clos dans une couverture bleu nuit",
+  "beaute": 5
+ },
+ {
+  "source": "recu/propos.jpg",
+  "nom": "severine-portrait",
+  "role": "portrait",
+  "ratio": "1:1",
+  "cadrage": [
+   50,
+   45
+  ],
+  "alt": "Séverine Vos, l'illustratrice, avec des moustaches de chat dessinées",
+  "beaute": 4
+ },
+ {
+  "source": "recu/vous-avez-besoin-dessin.jpg",
+  "nom": "nina-velours",
+  "role": "galerie",
+  "ratio": "2:1",
+  "largeurs": [
+   640,
+   1280,
+   1700
+  ],
+  "cadrage": [
+   50,
+   50
+  ],
+  "alt": "Nina et Velours : deux chiens dessinés pour deux associations, sur fonds bleu et rose",
+  "beaute": 4
+ },
+ {
+  "source": "recu/dessin-carnet-proman-strasbourg.jpg",
+  "nom": "proman-dessin",
+  "role": "galerie",
+  "ratio": "3:4",
+  "cadrage": [
+   50,
+   50
+  ],
+  "alt": "Illustration épurée de l'homme au travail pour l'agence PROMAN Strasbourg",
+  "beaute": 4
+ },
+ {
+  "source": "recu/carnet-proman-strasbourg.jpg",
+  "nom": "proman-carnet",
+  "role": "galerie",
+  "ratio": "3:4",
+  "cadrage": [
+   50,
+   45
+  ],
+  "alt": "Les carnets A6 PROMAN offerts en cadeaux d'entreprise",
+  "beaute": 3
+ },
+ {
+  "source": "recu/logo-christophe-piton-coaching.jpg",
+  "nom": "piton-logo",
+  "role": "logo-client",
+  "alt": "Logotype créé pour Christophe Piton Coaching"
+ },
+ {
+  "source": "recu/livre-humains-nous-3.jpg",
+  "nom": "humains-nous-pages",
+  "role": "galerie",
+  "ratio": "1:1",
+  "cadrage": [
+   50,
+   50
+  ],
+  "alt": "Pages du livre « Les humains et nous » avec une illustration en noir et blanc",
+  "beaute": 4
+ },
+ {
+  "source": "recu/livre-humains-nous.jpg",
+  "nom": "humains-nous-couverture",
+  "role": "produit",
+  "ratio": "4:3",
+  "alt": "Couverture du livre de fables « Les humains et nous »",
+  "beaute": 3
+ },
+ {
+  "source": "recu/cadeaux-entreprise-fabriques-france.jpg",
+  "nom": "offre-10",
+  "role": "carte-service",
+  "ratio": "4:3",
+  "cadrage": [
+   50,
+   68
+  ],
+  "alt": "Sélection de l'offre à 10 € : carte postale, cahier et enveloppe",
+  "beaute": 3
+ },
+ {
+  "source": "recu/cadeaux-entreprise-fabriques-france-2.jpg",
+  "nom": "offre-17",
+  "role": "carte-service",
+  "ratio": "4:3",
+  "cadrage": [
+   50,
+   68
+  ],
+  "alt": "Sélection de l'offre à 17 € : cartes renard et tortue, carnet et notes",
+  "beaute": 3
+ },
+ {
+  "source": "recu/cadeaux-entreprise-fabriques-france-3.jpg",
+  "nom": "offre-30",
+  "role": "carte-service",
+  "ratio": "4:3",
+  "cadrage": [
+   50,
+   68
+  ],
+  "alt": "Sélection de l'offre à 30 € : carnets, cartes et notes adhésives",
+  "beaute": 3
+ },
+ {
+  "source": "recu/photo-expos-ventes.jpg",
+  "nom": "stand-expo",
+  "role": "galerie",
+  "ratio": "16:9",
+  "alt": "Le stand Miroukou en exposition-vente : cartes, carnets et badges sur une table",
+  "beaute": 3
+ },
+ {
+  "source": "recu/coffret-noel-inedits.jpg",
+  "nom": "p-coffret-noel-inedits",
+  "role": "produit",
+  "ratio": "1:1",
+  "largeurs": [
+   320,
+   640
+  ],
+  "alt": "Coffret de Noël avec des inédits",
+  "beaute": 4
+ },
+ {
+  "source": "recu/coffret-noel-3-articles.jpg",
+  "nom": "p-coffret-noel-3",
+  "role": "produit",
+  "ratio": "1:1",
+  "largeurs": [
+   320,
+   640
+  ],
+  "alt": "Coffret de Noël 3 articles",
+  "beaute": 4
+ },
+ {
+  "source": "recu/coffret-carre-notes-adhesives.jpg",
+  "nom": "p-coffret-carre-notes",
+  "role": "produit",
+  "ratio": "1:1",
+  "largeurs": [
+   320,
+   640
+  ],
+  "alt": "Coffret carré de notes adhésives",
+  "beaute": 4
+ },
+ {
+  "source": "recu/grand-carnet-face-dessin-5.jpg",
+  "nom": "p-grand-carnet-renard",
+  "role": "produit",
+  "ratio": "1:1",
+  "largeurs": [
+   320,
+   640
+  ],
+  "alt": "Grand carnet Renard",
+  "beaute": 4
+ },
+ {
+  "source": "recu/grand-carnet-face-dessin-4.jpg",
+  "nom": "p-grand-carnet-chouette",
+  "role": "produit",
+  "ratio": "1:1",
+  "largeurs": [
+   320,
+   640
+  ],
+  "alt": "Grand carnet Chouette",
+  "beaute": 4
+ },
+ {
+  "source": "recu/grand-carnet-face-dessin-3.jpg",
+  "nom": "p-grand-carnet-chat",
+  "role": "produit",
+  "ratio": "1:1",
+  "largeurs": [
+   320,
+   640
+  ],
+  "alt": "Grand carnet Chat, rose sur fond bleu nuit",
+  "beaute": 4
+ },
+ {
+  "source": "recu/carnet-poche-face-dessin-4.jpg",
+  "nom": "p-petit-carnet-renard",
+  "role": "produit",
+  "ratio": "1:1",
+  "largeurs": [
+   320,
+   640
+  ],
+  "alt": "Petit carnet Renard",
+  "beaute": 4
+ },
+ {
+  "source": "recu/carnet-poche-face-dessin-5.jpg",
+  "nom": "p-petit-carnet-chouette",
+  "role": "produit",
+  "ratio": "1:1",
+  "largeurs": [
+   320,
+   640
+  ],
+  "alt": "Petit carnet Chouette",
+  "beaute": 4
+ },
+ {
+  "source": "recu/boite-5-articles-modele.jpg",
+  "nom": "p-boite-5-renard",
+  "role": "produit",
+  "ratio": "1:1",
+  "largeurs": [
+   320,
+   640
+  ],
+  "alt": "Boîte 5 articles Renard : carnets, notes, carte et autocollant",
+  "beaute": 4
+ },
+ {
+  "source": "recu/boite-5-articles-papeterie.jpg",
+  "nom": "p-boite-5-chouette",
+  "role": "produit",
+  "ratio": "1:1",
+  "largeurs": [
+   320,
+   640
+  ],
+  "alt": "Boîte 5 articles Chouette",
+  "beaute": 4
+ },
+ {
+  "source": "recu/boite-5-articles-chouette.jpg",
+  "nom": "p-boite-4-chat",
+  "role": "produit",
+  "ratio": "1:1",
+  "largeurs": [
+   320,
+   640
+  ],
+  "alt": "Boîte 4 articles Chat",
+  "beaute": 4
+ },
+ {
+  "source": "recu/bloc-notes-adhesives-100.jpg",
+  "nom": "p-notes-fleur-sauvage",
+  "role": "produit",
+  "ratio": "1:1",
+  "largeurs": [
+   320,
+   640
+  ],
+  "alt": "Bloc de notes adhésives Fleur sauvage",
+  "beaute": 3
+ },
+ {
+  "source": "recu/lot-trois-cartes-postales.jpg",
+  "nom": "p-cartes-art-nouveau",
+  "role": "produit",
+  "ratio": "1:1",
+  "largeurs": [
+   320,
+   640
+  ],
+  "alt": "Lot de trois cartes postales Esprit Art Nouveau",
+  "beaute": 4
+ },
+ {
+  "source": "recu/boucles-oreilles-renard.jpg",
+  "nom": "p-bo-renard",
+  "role": "produit",
+  "ratio": "1:1",
+  "largeurs": [
+   320,
+   640
+  ],
+  "alt": "Boucles d'oreilles Renard",
+  "beaute": 4
+ },
+ {
+  "source": "recu/boucles-oreilles-chouette.jpg",
+  "nom": "p-bo-chouette",
+  "role": "produit",
+  "ratio": "1:1",
+  "largeurs": [
+   320,
+   640
+  ],
+  "alt": "Boucles d'oreilles Chouette",
+  "beaute": 4
+ },
+ {
+  "source": "recu/boucles-oreilles-tete-lion.jpg",
+  "nom": "p-bo-lion",
+  "role": "produit",
+  "ratio": "1:1",
+  "largeurs": [
+   320,
+   640
+  ],
+  "alt": "Boucles d'oreilles Tête de lion",
+  "beaute": 4
+ },
+ {
+  "source": "recu/autocollant-rond-chouette.png",
+  "nom": "p-autocollant-renard",
+  "role": "produit",
+  "ratio": "1:1",
+  "largeurs": [
+   320,
+   640
+  ],
+  "alt": "Autocollant rond Renard",
+  "beaute": 4
+ },
+ {
+  "source": "recu/grand-carnet-face-dessin.jpg",
+  "nom": "p-grand-carnet-seiches",
+  "role": "produit",
+  "ratio": "1:1",
+  "largeurs": [
+   320,
+   640
+  ],
+  "alt": "Grand carnet Seiches, bleu nuit, « Être libre »",
+  "beaute": 4
+ },
+ {
+  "source": "recu/grand-carnet-face-dessin-2.jpg",
+  "nom": "p-grand-carnet-poissons",
+  "role": "produit",
+  "ratio": "1:1",
+  "largeurs": [
+   320,
+   640
+  ],
+  "alt": "Grand carnet Poissons, « Nager en plein bonheur »",
+  "beaute": 4
+ },
+ {
+  "source": "recu/carnet-poche-face-dessin-3.jpg",
+  "nom": "p-petit-carnet-poissons",
+  "role": "produit",
+  "ratio": "1:1",
+  "largeurs": [
+   320,
+   640
+  ],
+  "alt": "Petit carnet Poissons",
+  "beaute": 4
+ },
+ {
+  "source": "recu/cahier-face-dessin-representant-5.jpg",
+  "nom": "p-cahier-raie-manta",
+  "role": "produit",
+  "ratio": "1:1",
+  "largeurs": [
+   320,
+   640
+  ],
+  "alt": "Cahier Raie Manta, « Ouvrir la voie »",
+  "beaute": 4
+ },
+ {
+  "source": "recu/boite-carton-contenant-4.jpg",
+  "nom": "p-boite-4-seiches",
+  "role": "produit",
+  "ratio": "1:1",
+  "largeurs": [
+   320,
+   640
+  ],
+  "alt": "Boîte 4 articles Seiches",
+  "beaute": 4
+ },
+ {
+  "source": "recu/boite-carton-contenant-4-2.jpg",
+  "nom": "p-boite-4-poissons",
+  "role": "produit",
+  "ratio": "1:1",
+  "largeurs": [
+   320,
+   640
+  ],
+  "alt": "Boîte 4 articles Poissons",
+  "beaute": 4
+ },
+ {
+  "source": "recu/pochette-3-articles-mouette-2.jpg",
+  "nom": "p-pochette-mouette",
+  "role": "produit",
+  "ratio": "1:1",
+  "largeurs": [
+   320,
+   640
+  ],
+  "alt": "Pochette Mouette, « Réaliser ses rêves », éléments vernis en relief",
+  "beaute": 4
+ },
+ {
+  "source": "recu/bloc-notes-adhesives-50.jpg",
+  "nom": "p-notes-pieuvre",
+  "role": "produit",
+  "ratio": "1:1",
+  "largeurs": [
+   320,
+   640
+  ],
+  "alt": "Bloc de notes adhésives Pieuvre, « Carpe Diem »",
+  "beaute": 4
+ },
+ {
+  "source": "recu/pochette-3-articles-mouette.jpg",
+  "nom": "p-carte-tortue",
+  "role": "produit",
+  "ratio": "1:1",
+  "largeurs": [
+   320,
+   640
+  ],
+  "alt": "Carte postale vernie Tortue de mer, « Partir à l'aventure »",
+  "beaute": 4
+ },
+ {
+  "source": "recu/carte-postale-vernie-mouettes.jpg",
+  "nom": "p-carte-mouettes",
+  "role": "produit",
+  "ratio": "1:1",
+  "largeurs": [
+   320,
+   640
+  ],
+  "alt": "Carte postale vernie Mouettes",
+  "beaute": 4
+ },
+ {
+  "source": "recu/boucles-oreilles-seiches.jpg",
+  "nom": "p-bo-seiches",
+  "role": "produit",
+  "ratio": "1:1",
+  "largeurs": [
+   320,
+   640
+  ],
+  "alt": "Boucles d'oreilles Seiches",
+  "beaute": 4
+ },
+ {
+  "source": "recu/boucles-oreilles-pieuvre.jpg",
+  "nom": "p-bo-tortue",
+  "role": "produit",
+  "ratio": "1:1",
+  "largeurs": [
+   320,
+   640
+  ],
+  "alt": "Boucles d'oreilles Tortue de mer",
+  "beaute": 4
+ },
+ {
+  "source": "recu/carnet-poche-face-dessin.jpg",
+  "nom": "p-petit-carnet-grive",
+  "role": "produit",
+  "ratio": "1:1",
+  "largeurs": [
+   320,
+   640
+  ],
+  "alt": "Petit carnet Grive musicienne, rose",
+  "beaute": 4
+ },
+ {
+  "source": "recu/cahier-face-dessin-representant-2.jpg",
+  "nom": "p-cahier-mesange",
+  "role": "produit",
+  "ratio": "1:1",
+  "largeurs": [
+   320,
+   640
+  ],
+  "alt": "Cahier Mésange bleue, rouge corail",
+  "beaute": 4
+ },
+ {
+  "source": "recu/cahier-face-dessin-representant-4.jpg",
+  "nom": "p-cahier-rouge-gorge",
+  "role": "produit",
+  "ratio": "1:1",
+  "largeurs": [
+   320,
+   640
+  ],
+  "alt": "Cahier Rouge-gorge, turquoise",
+  "beaute": 4
+ },
+ {
+  "source": "recu/cahier-face-dessin-representant-3.jpg",
+  "nom": "p-cahier-cigogne",
+  "role": "produit",
+  "ratio": "1:1",
+  "largeurs": [
+   320,
+   640
+  ],
+  "alt": "Cahier Cigogne, bleu",
+  "beaute": 4
+ },
+ {
+  "source": "recu/notes-adhesives-cigogne-alsace.jpg",
+  "nom": "p-notes-cigogne",
+  "role": "produit",
+  "ratio": "1:1",
+  "largeurs": [
+   320,
+   640
+  ],
+  "alt": "Notes adhésives Cigogne Alsace",
+  "beaute": 3
+ },
+ {
+  "source": "recu/notes-adhesives-cigogne-alsace-2.jpg",
+  "nom": "p-cartes-oiseaux",
+  "role": "produit",
+  "ratio": "1:1",
+  "largeurs": [
+   320,
+   640
+  ],
+  "alt": "Lot de trois cartes Oiseaux : cigogne, troglodyte, grimpereau",
+  "beaute": 4
+ },
+ {
+  "source": "recu/lot-3-cartes-postales-2.jpg",
+  "nom": "p-carte-grimpereau",
+  "role": "produit",
+  "ratio": "1:1",
+  "largeurs": [
+   320,
+   640
+  ],
+  "alt": "Carte postale vernie Grimpereau",
+  "beaute": 4
+ },
+ {
+  "source": "recu/carte-postale-vernie-grimpereau.jpg",
+  "nom": "p-carte-troglodyte",
+  "role": "produit",
+  "ratio": "1:1",
+  "largeurs": [
+   320,
+   640
+  ],
+  "alt": "Carte postale vernie Troglodyte mignon",
+  "beaute": 4
+ },
+ {
+  "source": "recu/carte-postale-vernie-cigogne.jpg",
+  "nom": "p-planche-hibou",
+  "role": "produit",
+  "ratio": "1:1",
+  "largeurs": [
+   320,
+   640
+  ],
+  "alt": "Planche à colorier Hibou Grand Duc",
+  "beaute": 3
+ },
+ {
+  "source": "recu/boucles-oreilles-mesange.jpg",
+  "nom": "p-bo-mesange",
+  "role": "produit",
+  "ratio": "1:1",
+  "largeurs": [
+   320,
+   640
+  ],
+  "alt": "Boucles d'oreilles Mésange",
+  "beaute": 4
+ },
+ {
+  "source": "recu/petit-carnet-grive-musicienne.jpg",
+  "nom": "p-bo-rouge-gorge",
+  "role": "produit",
+  "ratio": "1:1",
+  "largeurs": [
+   320,
+   640
+  ],
+  "alt": "Boucles d'oreilles Rouge-gorge",
+  "beaute": 4
+ },
+ {
+  "source": "recu/boucles-oreilles-oiseau-troglodyte.jpg",
+  "nom": "p-bo-troglodyte",
+  "role": "produit",
+  "ratio": "1:1",
+  "largeurs": [
+   320,
+   640
+  ],
+  "alt": "Boucles d'oreilles Troglodyte mignon",
+  "beaute": 4
+ },
+ {
+  "source": "recu/serie-badges-toutous-minous-2.jpg",
+  "nom": "p-badge-siamois",
+  "role": "produit",
+  "ratio": "1:1",
+  "largeurs": [
+   320,
+   640
+  ],
+  "alt": "Badge Siamois",
+  "beaute": 4
+ },
+ {
+  "source": "recu/serie-badges-toutous-minous-3.jpg",
+  "nom": "p-badge-shiba",
+  "role": "produit",
+  "ratio": "1:1",
+  "largeurs": [
+   320,
+   640
+  ],
+  "alt": "Badge Shiba",
+  "beaute": 4
+ },
+ {
+  "source": "recu/serie-badges-toutous-minous-4.jpg",
+  "nom": "p-badge-teckel",
+  "role": "produit",
+  "ratio": "1:1",
+  "largeurs": [
+   320,
+   640
+  ],
+  "alt": "Badge Teckel",
+  "beaute": 4
+ },
+ {
+  "source": "recu/collection-trombinoscope-4.jpg",
+  "nom": "p-badge-labrador",
+  "role": "produit",
+  "ratio": "1:1",
+  "largeurs": [
+   320,
+   640
+  ],
+  "alt": "Badge Labrador",
+  "beaute": 4
+ },
+ {
+  "source": "recu/collection-trombinoscope-5.jpg",
+  "nom": "p-badge-chat-noir",
+  "role": "produit",
+  "ratio": "1:1",
+  "largeurs": [
+   320,
+   640
+  ],
+  "alt": "Badge Chat noir",
+  "beaute": 4
+ },
+ {
+  "source": "recu/collection-trombinoscope-6.jpg",
+  "nom": "p-badge-chartreux",
+  "role": "produit",
+  "ratio": "1:1",
+  "largeurs": [
+   320,
+   640
+  ],
+  "alt": "Badge Chartreux",
+  "beaute": 4
+ },
+ {
+  "source": "recu/collection-trombinoscope-3.jpg",
+  "nom": "p-badge-ecaille",
+  "role": "produit",
+  "ratio": "1:1",
+  "largeurs": [
+   320,
+   640
+  ],
+  "alt": "Badge Écaille de tortue",
+  "beaute": 4
+ },
+ {
+  "source": "recu/lot-4-broches-metal.jpg",
+  "nom": "p-broches-minous",
+  "role": "produit",
+  "ratio": "1:1",
+  "largeurs": [
+   320,
+   640
+  ],
+  "alt": "Série de quatre broches Les Minous",
+  "beaute": 4
+ },
+ {
+  "source": "recu/lot-4-broches-metal-2.jpg",
+  "nom": "p-broches-toutous",
+  "role": "produit",
+  "ratio": "1:1",
+  "largeurs": [
+   320,
+   640
+  ],
+  "alt": "Série de quatre broches Les toutous",
+  "beaute": 4
+ },
+ {
+  "source": "recu/collection-trombinoscope-8.jpg",
+  "nom": "p-duo-basset",
+  "role": "produit",
+  "ratio": "1:1",
+  "largeurs": [
+   320,
+   640
+  ],
+  "alt": "Duo boucles d'oreilles et badge Basset",
+  "beaute": 4
+ },
+ {
+  "source": "recu/collection-trombinoscope-10.jpg",
+  "nom": "p-duo-bouledogue",
+  "role": "produit",
+  "ratio": "1:1",
+  "largeurs": [
+   320,
+   640
+  ],
+  "alt": "Duo boucles d'oreilles et badge Bouledogue",
+  "beaute": 4
+ },
+ {
+  "source": "recu/petit-carnet-minous.jpg",
+  "nom": "p-petit-carnet-minous",
+  "role": "produit",
+  "ratio": "1:1",
+  "largeurs": [
+   320,
+   640
+  ],
+  "alt": "Petit carnet Les minous",
+  "beaute": 4
+ },
+ {
+  "source": "recu/boucles-oreilles-chien-teckel.jpg",
+  "nom": "p-bo-teckel",
+  "role": "produit",
+  "ratio": "1:1",
+  "largeurs": [
+   320,
+   640
+  ],
+  "alt": "Boucles d'oreilles Chien teckel",
+  "beaute": 4
+ },
+ {
+  "source": "recu/cahier-face-dessin-representant.jpg",
+  "nom": "p-cahier-miroukou",
+  "role": "produit",
+  "ratio": "1:1",
+  "largeurs": [
+   320,
+   640
+  ],
+  "alt": "Cahier chat Miroukou",
+  "beaute": 4
+ },
+ {
+  "source": "recu/marque-page-recto-verso.jpg",
+  "nom": "p-marque-page-miroukou",
+  "role": "produit",
+  "ratio": "1:1",
+  "largeurs": [
+   320,
+   640
+  ],
+  "alt": "Marque-page recto verso chat Miroukou",
+  "beaute": 4
+ },
+ {
+  "source": "recu/boucles-oreilles-chat-miroukou.jpg",
+  "nom": "p-bo-miroukou",
+  "role": "produit",
+  "ratio": "1:1",
+  "largeurs": [
+   320,
+   640
+  ],
+  "alt": "Boucles d'oreilles chat Miroukou",
+  "beaute": 4
+ },
+ {
+  "source": "recu/stylo.jpg",
+  "nom": "p-stylo",
+  "role": "produit",
+  "ratio": "1:1",
+  "largeurs": [
+   320,
+   640
+  ],
+  "alt": "Stylos Miroukou de plusieurs couleurs",
+  "beaute": 4
+ },
+ {
+  "source": "recu/livre-humains-nous.jpg",
+  "nom": "p-livre-humains",
+  "role": "produit",
+  "ratio": "1:1",
+  "largeurs": [
+   320,
+   640
+  ],
+  "alt": "Livre de fables Les humains et nous",
+  "beaute": 3
+ },
+ {
+  "source": "recu/grok/bureau-nuit.jpg",
+  "source_mobile": "recu/grok/bureau-nuit-mobile.jpg",
+  "nom": "grok/bureau-nuit",
+  "role": "ouverture",
+  "mobile": true,
+  "page": "index",
+  "emplacement": "Accueil · fond du moment (le carnet sous la lampe)",
+  "priorite": "Conseillée",
+  "zone_texte": "gauche",
+  "beaute": 4,
+  "alt": "Bureau d'illustratrice la nuit : tapis de feutre bleu, crayons et papier vierge sous une lampe",
+  "consigne_scene": "Top-down view of an illustrator's desk at night: a deep blue-grey wool felt desk mat covering the whole frame, a few sharpened coloured pencils lying along the bottom edge, a soft white eraser and a folded sheet of blank recycled paper in the top right corner, the rest of the frame completely empty felt, a warm pool of light from a desk lamp outside the frame at the top left, the rest falling into soft darkness"
+ },
+ {
+  "source": "recu/grok/table-atelier.jpg",
+  "nom": "grok/table-atelier",
+  "role": "section-fond",
+  "page": "atelier",
+  "emplacement": "L'atelier · fond de « De la feuille au carnet »",
+  "priorite": "Conseillée",
+  "zone_texte": "droite",
+  "beaute": 4,
+  "alt": "Table d'atelier en bois clair : feuilles de papier recyclé vierges, crayons et chutes de papier",
+  "scene": "stacks of blank recycled paper sheets with visible fibres, two sharpened graphite pencils, a steel ruler, a few paper offcuts and a small pot of pencils on pale oak, the right half of the frame left empty"
+ },
+ {
+  "source": "recu/grok/carnet-croquis.jpg",
+  "nom": "grok/carnet-croquis",
+  "role": "carte-service",
+  "page": "sur-mesure",
+  "emplacement": "Sur mesure · « Comment ça se passe »",
+  "priorite": "Conseillée",
+  "beaute": 4,
+  "alt": "Carnet de croquis ouvert sur une page vierge, un crayon posé dans la reliure",
+  "consigne_scene": "An open sketchbook with thick blank cream pages lying on a pale oak table, a graphite pencil resting in the gutter, a few eraser crumbs, soft window light from the left, gentle shadows, nothing drawn or written on the pages"
+ },
+ {
+  "source": "recu/grok/enveloppes.jpg",
+  "source_mobile": "recu/grok/enveloppes-mobile.jpg",
+  "nom": "grok/enveloppes",
+  "role": "ouverture",
+  "mobile": true,
+  "page": "contact",
+  "emplacement": "Contact · ouverture",
+  "priorite": "Conseillée",
+  "zone_texte": "gauche",
+  "beaute": 4,
+  "alt": "Enveloppes kraft et cartes de correspondance vierges éventaillées sur du lin",
+  "consigne_scene": "Blank kraft envelopes and blank off-white correspondence cards fanned out on natural linen, a small spool of red cotton thread, soft morning light from the right, the left half of the frame kept as calm empty linen, nothing written or printed anywhere"
+ },
+ {
+  "source": "recu/grok/papier-froisse.jpg",
+  "nom": "grok/papier-froisse",
+  "role": "404",
+  "page": "404",
+  "emplacement": "404 · en tête de page",
+  "priorite": "Conseillée",
+  "zone_texte": "gauche",
+  "beaute": 4,
+  "alt": "Une boule de papier vierge froissée sur un bureau clair",
+  "consigne_scene": "A single crumpled ball of blank white recycled paper resting on a pale oak desk, soft side light from the right, long gentle shadow, a gentle touch of humour, the left half of the frame empty, nothing else"
+ }
+]

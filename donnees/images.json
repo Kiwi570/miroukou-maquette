@@ -1,0 +1,6453 @@
+{
+  "logo": {
+    "nom": "logo",
+    "source": "recu/logo.jpg",
+    "role": "logo",
+    "alt": "Miroukou, papeterie design et illustrations",
+    "grok": false,
+    "mention": null,
+    "beaute": null,
+    "empreinte": "b4e95f1c18682b27",
+    "ratio": null,
+    "largeurs": [
+      240,
+      480
+    ],
+    "mobile": null,
+    "cadrage": null,
+    "sujet": null,
+    "zones_calmes": null,
+    "zone_texte": null,
+    "recadrage": null,
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "logo-240.webp",
+      "logo-480.webp"
+    ],
+    "poids": {
+      "logo-240.webp": 2388,
+      "logo-480.webp": 6104
+    },
+    "media": "c.media({ nom: 'logo', alt: \"Miroukou, papeterie design et illustrations\", sizes: '240px' })"
+  },
+  "label-imprimvert": {
+    "nom": "label-imprimvert",
+    "source": "recu/logo-6.jpg",
+    "role": "logo-client",
+    "alt": "Label Imprim'vert",
+    "grok": false,
+    "mention": null,
+    "beaute": null,
+    "empreinte": "2065836583650632",
+    "ratio": null,
+    "largeurs": [
+      160,
+      320
+    ],
+    "mobile": null,
+    "cadrage": null,
+    "sujet": null,
+    "zones_calmes": null,
+    "zone_texte": null,
+    "recadrage": null,
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "label-imprimvert-160.webp",
+      "label-imprimvert-320.webp"
+    ],
+    "poids": {
+      "label-imprimvert-160.webp": 842,
+      "label-imprimvert-320.webp": 1736
+    },
+    "media": "c.media({ nom: 'label-imprimvert', alt: \"Label Imprim'vert\", sizes: '160px' })"
+  },
+  "label-marque-alsace": {
+    "nom": "label-marque-alsace",
+    "source": "recu/logo-5.jpg",
+    "role": "logo-client",
+    "alt": "Marque Alsace",
+    "grok": false,
+    "mention": null,
+    "beaute": null,
+    "empreinte": "b3c52371c2ce26e2",
+    "ratio": null,
+    "largeurs": [],
+    "mobile": null,
+    "cadrage": null,
+    "sujet": null,
+    "zones_calmes": null,
+    "zone_texte": null,
+    "recadrage": null,
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [],
+    "poids": {},
+    "media": "c.media({ nom: 'label-marque-alsace', alt: \"Marque Alsace\", sizes: '160px' })"
+  },
+  "label-artisan": {
+    "nom": "label-artisan",
+    "source": "recu/miroukou-cadeau-entreprise-durable.jpg",
+    "role": "logo-client",
+    "alt": "Label Artisan",
+    "grok": false,
+    "mention": null,
+    "beaute": null,
+    "empreinte": "64bd0899f8a6e220",
+    "ratio": null,
+    "largeurs": [
+      160,
+      320
+    ],
+    "mobile": null,
+    "cadrage": null,
+    "sujet": null,
+    "zones_calmes": null,
+    "zone_texte": null,
+    "recadrage": null,
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "label-artisan-160.webp",
+      "label-artisan-320.webp"
+    ],
+    "poids": {
+      "label-artisan-160.webp": 1606,
+      "label-artisan-320.webp": 3448
+    },
+    "media": "c.media({ nom: 'label-artisan', alt: \"Label Artisan\", sizes: '160px' })"
+  },
+  "couverture-renard": {
+    "nom": "couverture-renard",
+    "source": "recu/renard-est-patronyme-severine.jpg",
+    "role": "produit",
+    "alt": "Couverture du grand carnet Renard : un renard roux assis, collection Esprit Art Nouveau",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "9cb2c7d9f03bde57",
+    "ratio": "1:1",
+    "largeurs": [
+      640,
+      1080
+    ],
+    "mobile": null,
+    "cadrage": "50% 50%",
+    "sujet": {
+      "x": 23.3,
+      "y": 13.1,
+      "l": 54.7,
+      "h": 80.1
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.67,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0.61,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.59,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.42,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1080,
+      "height": 1080,
+      "source": [
+        1080,
+        1080
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "1080 px de large"
+    ],
+    "avertissements": [],
+    "fichiers": [
+      "couverture-renard-640.webp",
+      "couverture-renard-1080.webp"
+    ],
+    "poids": {
+      "couverture-renard-640.webp": 14258,
+      "couverture-renard-1080.webp": 28374
+    },
+    "media": "c.media({ nom: 'couverture-renard', alt: \"Couverture du grand carnet Renard : un renard roux assis, collection Esprit Art Nouveau\", sizes: '(max-width: 760px) 50vw, 25vw', ratio: '1 / 1' })"
+  },
+  "couverture-chouette": {
+    "nom": "couverture-chouette",
+    "source": "recu/chouette-est-synonyme-chance.jpg",
+    "role": "produit",
+    "alt": "Couverture du grand carnet Chouette : une chouette aux ailes rouges et vertes sur fond vert d'eau",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "8753862c50af74f4",
+    "ratio": "1:1",
+    "largeurs": [
+      640,
+      1080
+    ],
+    "mobile": null,
+    "cadrage": "50% 50%",
+    "sujet": {
+      "x": 19.8,
+      "y": 13.4,
+      "l": 59.5,
+      "h": 65.3
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.75,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.65,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0.65,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.64,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1080,
+      "height": 1080,
+      "source": [
+        1080,
+        1080
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "1080 px de large"
+    ],
+    "avertissements": [],
+    "fichiers": [
+      "couverture-chouette-640.webp",
+      "couverture-chouette-1080.webp"
+    ],
+    "poids": {
+      "couverture-chouette-640.webp": 14024,
+      "couverture-chouette-1080.webp": 27898
+    },
+    "media": "c.media({ nom: 'couverture-chouette', alt: \"Couverture du grand carnet Chouette : une chouette aux ailes rouges et vertes sur fond vert d'eau\", sizes: '(max-width: 760px) 50vw, 25vw', ratio: '1 / 1' })"
+  },
+  "couverture-seiches": {
+    "nom": "couverture-seiches",
+    "source": "recu/trio-seiches-etre-libre.jpg",
+    "role": "produit",
+    "alt": "Couverture du grand carnet Seiches : trois seiches dorées sur fond bleu nuit, « Être libre »",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "a526ed787ca367bb",
+    "ratio": "1:1",
+    "largeurs": [
+      640,
+      1080
+    ],
+    "mobile": null,
+    "cadrage": "50% 50%",
+    "sujet": {
+      "x": 26.1,
+      "y": 10.9,
+      "l": 46,
+      "h": 55.3
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.91,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.82,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.7,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.64,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1080,
+      "height": 1080,
+      "source": [
+        1080,
+        1080
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "1080 px de large"
+    ],
+    "avertissements": [],
+    "fichiers": [
+      "couverture-seiches-640.webp",
+      "couverture-seiches-1080.webp"
+    ],
+    "poids": {
+      "couverture-seiches-640.webp": 10018,
+      "couverture-seiches-1080.webp": 18672
+    },
+    "media": "c.media({ nom: 'couverture-seiches', alt: \"Couverture du grand carnet Seiches : trois seiches dorées sur fond bleu nuit, « Être libre »\", sizes: '(max-width: 760px) 50vw, 25vw', ratio: '1 / 1' })"
+  },
+  "couverture-poissons": {
+    "nom": "couverture-poissons",
+    "source": "recu/duo-poissons-nager-plein.jpg",
+    "role": "produit",
+    "alt": "Couverture du grand carnet Poissons : des rangées de poissons bleus, « Nager en plein bonheur »",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "6587fc800f533e8b",
+    "ratio": "1:1",
+    "largeurs": [
+      640,
+      1080
+    ],
+    "mobile": null,
+    "cadrage": "50% 50%",
+    "sujet": {
+      "x": 22.1,
+      "y": 45.6,
+      "l": 48.5,
+      "h": 47.1
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.43,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.4,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.4,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.35,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1080,
+      "height": 1080,
+      "source": [
+        1080,
+        1080
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "1080 px de large"
+    ],
+    "avertissements": [],
+    "fichiers": [
+      "couverture-poissons-640.webp",
+      "couverture-poissons-1080.webp"
+    ],
+    "poids": {
+      "couverture-poissons-640.webp": 35894,
+      "couverture-poissons-1080.webp": 81128
+    },
+    "media": "c.media({ nom: 'couverture-poissons', alt: \"Couverture du grand carnet Poissons : des rangées de poissons bleus, « Nager en plein bonheur »\", sizes: '(max-width: 760px) 50vw, 25vw', ratio: '1 / 1' })"
+  },
+  "dessin-lion": {
+    "nom": "dessin-lion",
+    "source": "recu/beau-lion-feu-inspiree.jpg",
+    "role": "galerie",
+    "alt": "Dessin du lion de feu, collection Esprit Art Nouveau",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "95f25ed9b0b909a9",
+    "ratio": "1:1",
+    "largeurs": [
+      480,
+      640,
+      960
+    ],
+    "mobile": null,
+    "cadrage": "50% 50%",
+    "sujet": {
+      "x": 19.8,
+      "y": 16.8,
+      "l": 52,
+      "h": 64.4
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.48,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0.47,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.45,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.36,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 850,
+      "height": 850,
+      "source": [
+        850,
+        850
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "850 px de large"
+    ],
+    "avertissements": [
+      "agrandie 1,13 fois (source de 850 px après recadrage)"
+    ],
+    "fichiers": [
+      "dessin-lion-480.webp",
+      "dessin-lion-640.webp",
+      "dessin-lion-960.webp"
+    ],
+    "poids": {
+      "dessin-lion-480.webp": 16228,
+      "dessin-lion-640.webp": 23876,
+      "dessin-lion-960.webp": 37884
+    },
+    "media": "c.media({ nom: 'dessin-lion', alt: \"Dessin du lion de feu, collection Esprit Art Nouveau\", sizes: '(max-width: 760px) 100vw, 50vw', ratio: '1 / 1' })"
+  },
+  "dessin-tortue": {
+    "nom": "dessin-tortue",
+    "source": "recu/belle-tortue-mer-plongeant.jpg",
+    "role": "galerie",
+    "alt": "Dessin de la tortue de mer, « Partir à l'aventure »",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "09fb4a3eaa4592ad",
+    "ratio": "1:1",
+    "largeurs": [
+      480,
+      640,
+      960
+    ],
+    "mobile": null,
+    "cadrage": "50% 50%",
+    "sujet": {
+      "x": 16,
+      "y": 23,
+      "l": 67.7,
+      "h": 45.7
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.89,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.76,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0.76,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.74,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1000,
+      "height": 1000,
+      "source": [
+        1000,
+        1000
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "1000 px de large"
+    ],
+    "avertissements": [],
+    "fichiers": [
+      "dessin-tortue-480.webp",
+      "dessin-tortue-640.webp",
+      "dessin-tortue-960.webp"
+    ],
+    "poids": {
+      "dessin-tortue-480.webp": 7612,
+      "dessin-tortue-640.webp": 12092,
+      "dessin-tortue-960.webp": 21914
+    },
+    "media": "c.media({ nom: 'dessin-tortue', alt: \"Dessin de la tortue de mer, « Partir à l'aventure »\", sizes: '(max-width: 760px) 100vw, 50vw', ratio: '1 / 1' })"
+  },
+  "dessin-mesange": {
+    "nom": "dessin-mesange",
+    "source": "recu/mesange-bleue-est-petit.jpg",
+    "role": "galerie",
+    "alt": "Dessin de la mésange bleue sur fond rouge corail",
+    "grok": false,
+    "mention": null,
+    "beaute": 5,
+    "empreinte": "595d49264aad04b9",
+    "ratio": "1:1",
+    "largeurs": [
+      480,
+      640,
+      960
+    ],
+    "mobile": null,
+    "cadrage": "50% 50%",
+    "sujet": {
+      "x": 8,
+      "y": 20.1,
+      "l": 71.4,
+      "h": 61.6
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.79,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.75,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.71,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.67,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1000,
+      "height": 1000,
+      "source": [
+        1000,
+        1000
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "1000 px de large"
+    ],
+    "avertissements": [],
+    "fichiers": [
+      "dessin-mesange-480.webp",
+      "dessin-mesange-640.webp",
+      "dessin-mesange-960.webp"
+    ],
+    "poids": {
+      "dessin-mesange-480.webp": 7956,
+      "dessin-mesange-640.webp": 12396,
+      "dessin-mesange-960.webp": 23308
+    },
+    "media": "c.media({ nom: 'dessin-mesange', alt: \"Dessin de la mésange bleue sur fond rouge corail\", sizes: '(max-width: 760px) 100vw, 50vw', ratio: '1 / 1' })"
+  },
+  "badge-persan": {
+    "nom": "badge-persan",
+    "source": "recu/collection-trombinoscope-2.jpg",
+    "role": "galerie",
+    "alt": "Badge du Trombinoscope : un chat persan noir et blanc sur fond vert",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "bd213114109b4575",
+    "ratio": "1:1",
+    "largeurs": [
+      480,
+      640,
+      960
+    ],
+    "mobile": null,
+    "cadrage": "50% 50%",
+    "sujet": {
+      "x": 10.4,
+      "y": 9.7,
+      "l": 80.5,
+      "h": 80.5
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.53,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.37,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.36,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.33,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1000,
+      "height": 1000,
+      "source": [
+        1000,
+        1000
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "1000 px de large"
+    ],
+    "avertissements": [],
+    "fichiers": [
+      "badge-persan-480.webp",
+      "badge-persan-640.webp",
+      "badge-persan-960.webp"
+    ],
+    "poids": {
+      "badge-persan-480.webp": 9490,
+      "badge-persan-640.webp": 14264,
+      "badge-persan-960.webp": 27350
+    },
+    "media": "c.media({ nom: 'badge-persan', alt: \"Badge du Trombinoscope : un chat persan noir et blanc sur fond vert\", sizes: '(max-width: 760px) 100vw, 50vw', ratio: '1 / 1' })"
+  },
+  "dessin-miroukou-fleurs": {
+    "nom": "dessin-miroukou-fleurs",
+    "source": "recu/boutique.jpg",
+    "role": "galerie",
+    "alt": "Miroukou, le chat blanc, assis sur une palissade parmi des fleurs roses",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "51c8c905b8a3b926",
+    "ratio": "1:1",
+    "largeurs": [
+      480,
+      640
+    ],
+    "mobile": null,
+    "cadrage": "50% 45%",
+    "sujet": {
+      "x": 7.3,
+      "y": 4.3,
+      "l": 84.3,
+      "h": 75.1
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.6,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.45,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.4,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.38,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 54,
+      "top": 0,
+      "width": 639,
+      "height": 639,
+      "source": [
+        746,
+        639
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "largeurs retirées (source trop petite) : 960",
+      "746 px de large"
+    ],
+    "avertissements": [],
+    "fichiers": [
+      "dessin-miroukou-fleurs-480.webp",
+      "dessin-miroukou-fleurs-640.webp"
+    ],
+    "poids": {
+      "dessin-miroukou-fleurs-480.webp": 11496,
+      "dessin-miroukou-fleurs-640.webp": 14960
+    },
+    "media": "c.media({ nom: 'dessin-miroukou-fleurs', alt: \"Miroukou, le chat blanc, assis sur une palissade parmi des fleurs roses\", cadrage: '50% 45%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '1 / 1' })"
+  },
+  "dessin-maison-cigognes": {
+    "nom": "dessin-maison-cigognes",
+    "source": "recu/maison-bleue-colombages-deux.jpg",
+    "role": "galerie",
+    "alt": "Dessin d'une maison alsacienne bleue à colombages avec un nid de cigognes",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "4b2e983072628590",
+    "ratio": "1:1",
+    "largeurs": [
+      480,
+      640,
+      960
+    ],
+    "mobile": null,
+    "cadrage": "50% 50%",
+    "sujet": {
+      "x": 9.6,
+      "y": 14.8,
+      "l": 74.6,
+      "h": 75.5
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.47,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.31,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.17,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.09,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 900,
+      "height": 900,
+      "source": [
+        900,
+        900
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "900 px de large"
+    ],
+    "avertissements": [
+      "agrandie 1,07 fois (source de 900 px après recadrage)"
+    ],
+    "fichiers": [
+      "dessin-maison-cigognes-480.webp",
+      "dessin-maison-cigognes-640.webp",
+      "dessin-maison-cigognes-960.webp"
+    ],
+    "poids": {
+      "dessin-maison-cigognes-480.webp": 25506,
+      "dessin-maison-cigognes-640.webp": 38780,
+      "dessin-maison-cigognes-960.webp": 64118
+    },
+    "media": "c.media({ nom: 'dessin-maison-cigognes', alt: \"Dessin d'une maison alsacienne bleue à colombages avec un nid de cigognes\", sizes: '(max-width: 760px) 100vw, 50vw', ratio: '1 / 1' })"
+  },
+  "vernis-gros-plan": {
+    "nom": "vernis-gros-plan",
+    "source": "recu/presence-vernis-3d-dessin.jpg",
+    "role": "galerie",
+    "alt": "Gros plan du vernis en relief : les cœurs et le nom Miroukou brillent sur la couverture mate du cahier",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "e9c25e9a6e111ff0",
+    "ratio": "4:3",
+    "largeurs": [
+      480,
+      640,
+      960
+    ],
+    "mobile": null,
+    "cadrage": "45% 50%",
+    "sujet": {
+      "x": 9.8,
+      "y": 37.4,
+      "l": 85.7,
+      "h": 61.7
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.67,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.44,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.43,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.24,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 97,
+      "width": 800,
+      "height": 600,
+      "source": [
+        800,
+        722
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "800 px de large"
+    ],
+    "avertissements": [
+      "agrandie 1,2 fois (source de 800 px après recadrage)"
+    ],
+    "fichiers": [
+      "vernis-gros-plan-480.webp",
+      "vernis-gros-plan-640.webp",
+      "vernis-gros-plan-960.webp"
+    ],
+    "poids": {
+      "vernis-gros-plan-480.webp": 11508,
+      "vernis-gros-plan-640.webp": 17018,
+      "vernis-gros-plan-960.webp": 30900
+    },
+    "media": "c.media({ nom: 'vernis-gros-plan', alt: \"Gros plan du vernis en relief : les cœurs et le nom Miroukou brillent sur la couverture mate du cahier\", cadrage: '45% 50%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 3' })"
+  },
+  "carnet-ouvert-chouette": {
+    "nom": "carnet-ouvert-chouette",
+    "source": "recu/grand-carnet-dos-dessin.jpg",
+    "role": "galerie",
+    "alt": "Grand carnet Chouette ouvert à plat, la reliure et le dos imprimé",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "a09d719ed000adbd",
+    "ratio": "3:2",
+    "largeurs": [
+      480,
+      640,
+      960
+    ],
+    "mobile": null,
+    "cadrage": "50% 48%",
+    "sujet": {
+      "x": 0,
+      "y": 11.1,
+      "l": 97.7,
+      "h": 81.2
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.62,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0.62,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.51,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.4,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 114,
+      "top": 0,
+      "width": 975,
+      "height": 650,
+      "source": [
+        1093,
+        650
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "1093 px de large"
+    ],
+    "avertissements": [],
+    "fichiers": [
+      "carnet-ouvert-chouette-480.webp",
+      "carnet-ouvert-chouette-640.webp",
+      "carnet-ouvert-chouette-960.webp"
+    ],
+    "poids": {
+      "carnet-ouvert-chouette-480.webp": 5858,
+      "carnet-ouvert-chouette-640.webp": 8726,
+      "carnet-ouvert-chouette-960.webp": 17012
+    },
+    "media": "c.media({ nom: 'carnet-ouvert-chouette', alt: \"Grand carnet Chouette ouvert à plat, la reliure et le dos imprimé\", cadrage: '50% 48%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '3 / 2' })"
+  },
+  "miroukou-photo": {
+    "nom": "miroukou-photo",
+    "source": "recu/severine-illustratrice.jpg",
+    "role": "ouverture",
+    "alt": "Miroukou, la chatte blanche de Séverine, blottie dans une couverture bleu nuit",
+    "grok": false,
+    "mention": null,
+    "beaute": 5,
+    "empreinte": "7acf6693c6d7447c",
+    "ratio": "16:9",
+    "largeurs": [
+      640,
+      1280,
+      1920
+    ],
+    "mobile": {
+      "ratio": "4:5",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "50% 45%"
+    },
+    "cadrage": "50% 50%",
+    "sujet": {
+      "x": 25,
+      "y": 48.4,
+      "l": 42.6,
+      "h": 49.6
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.53,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.53,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.52,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.46,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 253,
+      "width": 1500,
+      "height": 844,
+      "source": [
+        1500,
+        1500
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,28 fois (source de 1500 px après recadrage)"
+    ],
+    "fichiers": [
+      "miroukou-photo-640.webp",
+      "miroukou-photo-1280.webp",
+      "miroukou-photo-1920.webp",
+      "miroukou-photo-mobile-640.webp",
+      "miroukou-photo-mobile-1080.webp"
+    ],
+    "poids": {
+      "miroukou-photo-640.webp": 21108,
+      "miroukou-photo-1280.webp": 62852,
+      "miroukou-photo-1920.webp": 104186,
+      "miroukou-photo-mobile-640.webp": 37552,
+      "miroukou-photo-mobile-1080.webp": 84400
+    },
+    "media": "c.media({ nom: 'miroukou-photo', alt: \"Miroukou, la chatte blanche de Séverine, blottie dans une couverture bleu nuit\", cadrageMobile: '50% 45%', sizes: '100vw', priorite: true })"
+  },
+  "miroukou-carre": {
+    "nom": "miroukou-carre",
+    "source": "recu/severine-illustratrice.jpg",
+    "role": "galerie",
+    "alt": "Miroukou, la chatte blanche de Séverine, les yeux mi-clos dans une couverture bleu nuit",
+    "grok": false,
+    "mention": null,
+    "beaute": 5,
+    "empreinte": "9f38fddf6161a33c",
+    "ratio": "1:1",
+    "largeurs": [
+      640,
+      1080,
+      1500
+    ],
+    "mobile": null,
+    "cadrage": "50% 50%",
+    "sujet": {
+      "x": 25,
+      "y": 44.1,
+      "l": 42.6,
+      "h": 27.9
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.53,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.53,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.52,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.46,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1500,
+      "height": 1500,
+      "source": [
+        1500,
+        1500
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "miroukou-carre-640.webp",
+      "miroukou-carre-1080.webp",
+      "miroukou-carre-1500.webp"
+    ],
+    "poids": {
+      "miroukou-carre-640.webp": 28908,
+      "miroukou-carre-1080.webp": 67532,
+      "miroukou-carre-1500.webp": 112484
+    },
+    "media": "c.media({ nom: 'miroukou-carre', alt: \"Miroukou, la chatte blanche de Séverine, les yeux mi-clos dans une couverture bleu nuit\", sizes: '(max-width: 760px) 100vw, 50vw', ratio: '1 / 1' })"
+  },
+  "severine-portrait": {
+    "nom": "severine-portrait",
+    "source": "recu/propos.jpg",
+    "role": "portrait",
+    "alt": "Séverine Vos, l'illustratrice, avec des moustaches de chat dessinées",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "4dff227082b21807",
+    "ratio": "1:1",
+    "largeurs": [
+      480,
+      640,
+      784
+    ],
+    "mobile": null,
+    "cadrage": "50% 45%",
+    "sujet": {
+      "x": 10.7,
+      "y": 6,
+      "l": 80.6,
+      "h": 86.2
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.06,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 1,
+      "top": 0,
+      "width": 749,
+      "height": 749,
+      "source": [
+        750,
+        749
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "750 px de large"
+    ],
+    "avertissements": [],
+    "fichiers": [
+      "severine-portrait-480.webp",
+      "severine-portrait-640.webp",
+      "severine-portrait-784.webp"
+    ],
+    "poids": {
+      "severine-portrait-480.webp": 79138,
+      "severine-portrait-640.webp": 134380,
+      "severine-portrait-784.webp": 175460
+    },
+    "media": "c.media({ nom: 'severine-portrait', alt: \"Séverine Vos, l'illustratrice, avec des moustaches de chat dessinées\", cadrage: '50% 45%', sizes: '(max-width: 760px) 100vw, 40vw', ratio: '1 / 1' })"
+  },
+  "nina-velours": {
+    "nom": "nina-velours",
+    "source": "recu/vous-avez-besoin-dessin.jpg",
+    "role": "galerie",
+    "alt": "Nina et Velours : deux chiens dessinés pour deux associations, sur fonds bleu et rose",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "e9df4311f6d902ae",
+    "ratio": "2:1",
+    "largeurs": [
+      640,
+      1280,
+      1700
+    ],
+    "mobile": null,
+    "cadrage": "50% 50%",
+    "sujet": {
+      "x": 3.3,
+      "y": 22.1,
+      "l": 78.3,
+      "h": 61.5
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.55,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.36,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.2,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.1,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 5,
+      "width": 1708,
+      "height": 854,
+      "source": [
+        1708,
+        864
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "nina-velours-640.webp",
+      "nina-velours-1280.webp",
+      "nina-velours-1700.webp"
+    ],
+    "poids": {
+      "nina-velours-640.webp": 12928,
+      "nina-velours-1280.webp": 33428,
+      "nina-velours-1700.webp": 47882
+    },
+    "media": "c.media({ nom: 'nina-velours', alt: \"Nina et Velours : deux chiens dessinés pour deux associations, sur fonds bleu et rose\", sizes: '(max-width: 760px) 100vw, 50vw', ratio: '2 / 1' })"
+  },
+  "proman-dessin": {
+    "nom": "proman-dessin",
+    "source": "recu/dessin-carnet-proman-strasbourg.jpg",
+    "role": "galerie",
+    "alt": "Illustration épurée de l'homme au travail pour l'agence PROMAN Strasbourg",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "0320ce827f29eefc",
+    "ratio": "3:4",
+    "largeurs": [
+      480,
+      640,
+      960
+    ],
+    "mobile": null,
+    "cadrage": "50% 50%",
+    "sujet": {
+      "x": 21.9,
+      "y": 30.3,
+      "l": 20.7,
+      "h": 50.4
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.8,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0.8,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.69,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.68,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 49,
+      "width": 1000,
+      "height": 1333,
+      "source": [
+        1000,
+        1430
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "proman-dessin-480.webp",
+      "proman-dessin-640.webp",
+      "proman-dessin-960.webp"
+    ],
+    "poids": {
+      "proman-dessin-480.webp": 14930,
+      "proman-dessin-640.webp": 22304,
+      "proman-dessin-960.webp": 37418
+    },
+    "media": "c.media({ nom: 'proman-dessin', alt: \"Illustration épurée de l'homme au travail pour l'agence PROMAN Strasbourg\", sizes: '(max-width: 760px) 100vw, 50vw', ratio: '3 / 4' })"
+  },
+  "proman-carnet": {
+    "nom": "proman-carnet",
+    "source": "recu/carnet-proman-strasbourg.jpg",
+    "role": "galerie",
+    "alt": "Les carnets A6 PROMAN offerts en cadeaux d'entreprise",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "f6f90855aafaa487",
+    "ratio": "3:4",
+    "largeurs": [
+      480,
+      640,
+      960
+    ],
+    "mobile": null,
+    "cadrage": "50% 50%",
+    "sujet": {
+      "x": 5.3,
+      "y": 2.5,
+      "l": 91.2,
+      "h": 97.5
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.47,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.44,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.44,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0.42,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 19,
+      "width": 750,
+      "height": 1000,
+      "source": [
+        750,
+        1154
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,28 fois (source de 750 px après recadrage)"
+    ],
+    "fichiers": [
+      "proman-carnet-480.webp",
+      "proman-carnet-640.webp",
+      "proman-carnet-960.webp"
+    ],
+    "poids": {
+      "proman-carnet-480.webp": 14870,
+      "proman-carnet-640.webp": 24256,
+      "proman-carnet-960.webp": 45000
+    },
+    "media": "c.media({ nom: 'proman-carnet', alt: \"Les carnets A6 PROMAN offerts en cadeaux d'entreprise\", sizes: '(max-width: 760px) 100vw, 50vw', ratio: '3 / 4' })"
+  },
+  "piton-logo": {
+    "nom": "piton-logo",
+    "source": "recu/logo-christophe-piton-coaching.jpg",
+    "role": "logo-client",
+    "alt": "Logotype créé pour Christophe Piton Coaching",
+    "grok": false,
+    "mention": null,
+    "beaute": null,
+    "empreinte": "5f9add2d0758ba65",
+    "ratio": null,
+    "largeurs": [
+      160,
+      320
+    ],
+    "mobile": null,
+    "cadrage": null,
+    "sujet": null,
+    "zones_calmes": null,
+    "zone_texte": null,
+    "recadrage": null,
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "piton-logo-160.webp",
+      "piton-logo-320.webp"
+    ],
+    "poids": {
+      "piton-logo-160.webp": 5362,
+      "piton-logo-320.webp": 12720
+    },
+    "media": "c.media({ nom: 'piton-logo', alt: \"Logotype créé pour Christophe Piton Coaching\", sizes: '160px' })"
+  },
+  "humains-nous-pages": {
+    "nom": "humains-nous-pages",
+    "source": "recu/livre-humains-nous-3.jpg",
+    "role": "galerie",
+    "alt": "Pages du livre « Les humains et nous » avec une illustration en noir et blanc",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "790b4600cf85d78d",
+    "ratio": "1:1",
+    "largeurs": [
+      480,
+      640,
+      960
+    ],
+    "mobile": null,
+    "cadrage": "50% 50%",
+    "sujet": {
+      "x": 0.1,
+      "y": 5.8,
+      "l": 88.2,
+      "h": 94.2
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.3,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0.26,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.18,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.13,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1080,
+      "height": 1080,
+      "source": [
+        1080,
+        1080
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "1080 px de large"
+    ],
+    "avertissements": [],
+    "fichiers": [
+      "humains-nous-pages-480.webp",
+      "humains-nous-pages-640.webp",
+      "humains-nous-pages-960.webp"
+    ],
+    "poids": {
+      "humains-nous-pages-480.webp": 22968,
+      "humains-nous-pages-640.webp": 37704,
+      "humains-nous-pages-960.webp": 74528
+    },
+    "media": "c.media({ nom: 'humains-nous-pages', alt: \"Pages du livre « Les humains et nous » avec une illustration en noir et blanc\", sizes: '(max-width: 760px) 100vw, 50vw', ratio: '1 / 1' })"
+  },
+  "humains-nous-couverture": {
+    "nom": "humains-nous-couverture",
+    "source": "recu/livre-humains-nous.jpg",
+    "role": "produit",
+    "alt": "Couverture du livre de fables « Les humains et nous »",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "9ae453a0a74b92cb",
+    "ratio": "4:3",
+    "largeurs": [
+      480,
+      640,
+      800
+    ],
+    "mobile": null,
+    "cadrage": "14% 66%",
+    "sujet": {
+      "x": 7.4,
+      "y": 56.5,
+      "l": 12.6,
+      "h": 22.3
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.42,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.3,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.3,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.28,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 865,
+      "height": 649,
+      "source": [
+        874,
+        649
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "874 px de large"
+    ],
+    "avertissements": [],
+    "fichiers": [
+      "humains-nous-couverture-480.webp",
+      "humains-nous-couverture-640.webp",
+      "humains-nous-couverture-800.webp"
+    ],
+    "poids": {
+      "humains-nous-couverture-480.webp": 25074,
+      "humains-nous-couverture-640.webp": 37910,
+      "humains-nous-couverture-800.webp": 52662
+    },
+    "media": "c.media({ nom: 'humains-nous-couverture', alt: \"Couverture du livre de fables « Les humains et nous »\", cadrage: '14% 66%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '4 / 3' })"
+  },
+  "offre-10": {
+    "nom": "offre-10",
+    "source": "recu/cadeaux-entreprise-fabriques-france.jpg",
+    "role": "carte-service",
+    "alt": "Sélection de l'offre à 10 € : carte postale, cahier et enveloppe",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "d5e812de1c0f43af",
+    "ratio": "4:3",
+    "largeurs": [
+      480,
+      640,
+      1168
+    ],
+    "mobile": null,
+    "cadrage": "50% 50%",
+    "sujet": {
+      "x": 10.6,
+      "y": 0,
+      "l": 62.1,
+      "h": 94.2
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.64,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.52,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0.47,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.43,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 380,
+      "width": 800,
+      "height": 600,
+      "source": [
+        800,
+        1000
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "800 px de large"
+    ],
+    "avertissements": [
+      "agrandie 1,46 fois (source de 800 px après recadrage)"
+    ],
+    "fichiers": [
+      "offre-10-480.webp",
+      "offre-10-640.webp",
+      "offre-10-1168.webp"
+    ],
+    "poids": {
+      "offre-10-480.webp": 13046,
+      "offre-10-640.webp": 20048,
+      "offre-10-1168.webp": 41084
+    },
+    "media": "c.media({ nom: 'offre-10', alt: \"Sélection de l'offre à 10 € : carte postale, cahier et enveloppe\", sizes: '(max-width: 760px) 100vw, 33vw', ratio: '4 / 3' })"
+  },
+  "offre-17": {
+    "nom": "offre-17",
+    "source": "recu/cadeaux-entreprise-fabriques-france-2.jpg",
+    "role": "carte-service",
+    "alt": "Sélection de l'offre à 17 € : cartes renard et tortue, carnet et notes",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "127fa6941085d3a4",
+    "ratio": "4:3",
+    "largeurs": [
+      480,
+      640,
+      1168
+    ],
+    "mobile": null,
+    "cadrage": "50% 50%",
+    "sujet": {
+      "x": 7.9,
+      "y": 0,
+      "l": 63.8,
+      "h": 89
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.63,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.44,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.43,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.29,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 380,
+      "width": 800,
+      "height": 600,
+      "source": [
+        800,
+        1000
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "800 px de large"
+    ],
+    "avertissements": [
+      "agrandie 1,46 fois (source de 800 px après recadrage)"
+    ],
+    "fichiers": [
+      "offre-17-480.webp",
+      "offre-17-640.webp",
+      "offre-17-1168.webp"
+    ],
+    "poids": {
+      "offre-17-480.webp": 13056,
+      "offre-17-640.webp": 19062,
+      "offre-17-1168.webp": 36860
+    },
+    "media": "c.media({ nom: 'offre-17', alt: \"Sélection de l'offre à 17 € : cartes renard et tortue, carnet et notes\", sizes: '(max-width: 760px) 100vw, 33vw', ratio: '4 / 3' })"
+  },
+  "offre-30": {
+    "nom": "offre-30",
+    "source": "recu/cadeaux-entreprise-fabriques-france-3.jpg",
+    "role": "carte-service",
+    "alt": "Sélection de l'offre à 30 € : carnets, cartes et notes adhésives",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "aa2c7754cb58e0d5",
+    "ratio": "4:3",
+    "largeurs": [
+      480,
+      640,
+      1168
+    ],
+    "mobile": null,
+    "cadrage": "50% 50%",
+    "sujet": {
+      "x": 4.5,
+      "y": 0,
+      "l": 84.9,
+      "h": 95.2
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.54,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.37,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.22,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.13,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 380,
+      "width": 800,
+      "height": 600,
+      "source": [
+        800,
+        1000
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "800 px de large"
+    ],
+    "avertissements": [
+      "agrandie 1,46 fois (source de 800 px après recadrage)"
+    ],
+    "fichiers": [
+      "offre-30-480.webp",
+      "offre-30-640.webp",
+      "offre-30-1168.webp"
+    ],
+    "poids": {
+      "offre-30-480.webp": 20220,
+      "offre-30-640.webp": 30418,
+      "offre-30-1168.webp": 57862
+    },
+    "media": "c.media({ nom: 'offre-30', alt: \"Sélection de l'offre à 30 € : carnets, cartes et notes adhésives\", sizes: '(max-width: 760px) 100vw, 33vw', ratio: '4 / 3' })"
+  },
+  "stand-expo": {
+    "nom": "stand-expo",
+    "source": "recu/photo-expos-ventes.jpg",
+    "role": "galerie",
+    "alt": "Le stand Miroukou en exposition-vente : cartes, carnets et badges sur une table",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "bf57ca700f19b227",
+    "ratio": "16:9",
+    "largeurs": [
+      480,
+      640,
+      960
+    ],
+    "mobile": null,
+    "cadrage": "48% 25%",
+    "sujet": {
+      "x": 22.4,
+      "y": 9.9,
+      "l": 53.5,
+      "h": 46.9
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.25,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.16,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.13,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.1,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1080,
+      "height": 608,
+      "source": [
+        1080,
+        608
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "1080 px de large"
+    ],
+    "avertissements": [],
+    "fichiers": [
+      "stand-expo-480.webp",
+      "stand-expo-640.webp",
+      "stand-expo-960.webp"
+    ],
+    "poids": {
+      "stand-expo-480.webp": 31694,
+      "stand-expo-640.webp": 53260,
+      "stand-expo-960.webp": 98808
+    },
+    "media": "c.media({ nom: 'stand-expo', alt: \"Le stand Miroukou en exposition-vente : cartes, carnets et badges sur une table\", cadrage: '48% 25%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '16 / 9' })"
+  },
+  "p-coffret-noel-inedits": {
+    "nom": "p-coffret-noel-inedits",
+    "source": "recu/coffret-noel-inedits.jpg",
+    "role": "produit",
+    "alt": "Coffret de Noël avec des inédits",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "c8df0c14eb8bf996",
+    "ratio": "1:1",
+    "largeurs": [
+      320,
+      640
+    ],
+    "mobile": null,
+    "cadrage": "44% 44%",
+    "sujet": {
+      "x": 1.7,
+      "y": 10.7,
+      "l": 79.5,
+      "h": 70
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.47,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0.33,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.3,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.27,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 800,
+      "height": 800,
+      "source": [
+        800,
+        800
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "800 px de large"
+    ],
+    "avertissements": [],
+    "fichiers": [
+      "p-coffret-noel-inedits-320.webp",
+      "p-coffret-noel-inedits-640.webp"
+    ],
+    "poids": {
+      "p-coffret-noel-inedits-320.webp": 14576,
+      "p-coffret-noel-inedits-640.webp": 41672
+    },
+    "media": "c.media({ nom: 'p-coffret-noel-inedits', alt: \"Coffret de Noël avec des inédits\", cadrage: '44% 44%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '1 / 1' })"
+  },
+  "p-coffret-noel-3": {
+    "nom": "p-coffret-noel-3",
+    "source": "recu/coffret-noel-3-articles.jpg",
+    "role": "produit",
+    "alt": "Coffret de Noël 3 articles",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "3ef8b99a3401f5bf",
+    "ratio": "1:1",
+    "largeurs": [
+      320,
+      640
+    ],
+    "mobile": null,
+    "cadrage": "56% 41%",
+    "sujet": {
+      "x": 2.2,
+      "y": 2.5,
+      "l": 91.6,
+      "h": 88.7
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.37,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.29,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0.28,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.23,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 800,
+      "height": 800,
+      "source": [
+        800,
+        800
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "800 px de large"
+    ],
+    "avertissements": [],
+    "fichiers": [
+      "p-coffret-noel-3-320.webp",
+      "p-coffret-noel-3-640.webp"
+    ],
+    "poids": {
+      "p-coffret-noel-3-320.webp": 9298,
+      "p-coffret-noel-3-640.webp": 27092
+    },
+    "media": "c.media({ nom: 'p-coffret-noel-3', alt: \"Coffret de Noël 3 articles\", cadrage: '56% 41%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '1 / 1' })"
+  },
+  "p-coffret-carre-notes": {
+    "nom": "p-coffret-carre-notes",
+    "source": "recu/coffret-carre-notes-adhesives.jpg",
+    "role": "produit",
+    "alt": "Coffret carré de notes adhésives",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "3f5f23adcc16f125",
+    "ratio": "1:1",
+    "largeurs": [
+      320,
+      640
+    ],
+    "mobile": null,
+    "cadrage": "40% 43%",
+    "sujet": {
+      "x": 3.4,
+      "y": 8.5,
+      "l": 71.7,
+      "h": 78.5
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.66,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0.64,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.61,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.52,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 800,
+      "height": 800,
+      "source": [
+        800,
+        800
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "800 px de large"
+    ],
+    "avertissements": [],
+    "fichiers": [
+      "p-coffret-carre-notes-320.webp",
+      "p-coffret-carre-notes-640.webp"
+    ],
+    "poids": {
+      "p-coffret-carre-notes-320.webp": 5390,
+      "p-coffret-carre-notes-640.webp": 15276
+    },
+    "media": "c.media({ nom: 'p-coffret-carre-notes', alt: \"Coffret carré de notes adhésives\", cadrage: '40% 43%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '1 / 1' })"
+  },
+  "p-grand-carnet-renard": {
+    "nom": "p-grand-carnet-renard",
+    "source": "recu/grand-carnet-face-dessin-5.jpg",
+    "role": "produit",
+    "alt": "Grand carnet Renard",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "2d1abc99a870f2b0",
+    "ratio": "1:1",
+    "largeurs": [
+      320,
+      640
+    ],
+    "mobile": null,
+    "cadrage": "48% 46%",
+    "sujet": {
+      "x": 6,
+      "y": 5,
+      "l": 83.9,
+      "h": 92.4
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.44,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.43,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.3,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.29,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 999,
+      "height": 999,
+      "source": [
+        1000,
+        999
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "1000 px de large"
+    ],
+    "avertissements": [],
+    "fichiers": [
+      "p-grand-carnet-renard-320.webp",
+      "p-grand-carnet-renard-640.webp"
+    ],
+    "poids": {
+      "p-grand-carnet-renard-320.webp": 7578,
+      "p-grand-carnet-renard-640.webp": 20708
+    },
+    "media": "c.media({ nom: 'p-grand-carnet-renard', alt: \"Grand carnet Renard\", cadrage: '48% 46%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '1 / 1' })"
+  },
+  "p-grand-carnet-chouette": {
+    "nom": "p-grand-carnet-chouette",
+    "source": "recu/grand-carnet-face-dessin-4.jpg",
+    "role": "produit",
+    "alt": "Grand carnet Chouette",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "d973b40ffaceb5a6",
+    "ratio": "1:1",
+    "largeurs": [
+      320,
+      640
+    ],
+    "mobile": null,
+    "cadrage": "54% 41%",
+    "sujet": {
+      "x": 4.5,
+      "y": 7.2,
+      "l": 92.3,
+      "h": 82.7
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.43,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.37,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.36,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.34,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 1,
+      "top": 0,
+      "width": 999,
+      "height": 999,
+      "source": [
+        1000,
+        999
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "1000 px de large"
+    ],
+    "avertissements": [],
+    "fichiers": [
+      "p-grand-carnet-chouette-320.webp",
+      "p-grand-carnet-chouette-640.webp"
+    ],
+    "poids": {
+      "p-grand-carnet-chouette-320.webp": 8504,
+      "p-grand-carnet-chouette-640.webp": 24802
+    },
+    "media": "c.media({ nom: 'p-grand-carnet-chouette', alt: \"Grand carnet Chouette\", cadrage: '54% 41%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '1 / 1' })"
+  },
+  "p-grand-carnet-chat": {
+    "nom": "p-grand-carnet-chat",
+    "source": "recu/grand-carnet-face-dessin-3.jpg",
+    "role": "produit",
+    "alt": "Grand carnet Chat, rose sur fond bleu nuit",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "f4e85adb2a3dc8ba",
+    "ratio": "1:1",
+    "largeurs": [
+      320,
+      640
+    ],
+    "mobile": null,
+    "cadrage": "51% 46%",
+    "sujet": {
+      "x": 6.4,
+      "y": 0.5,
+      "l": 85.6,
+      "h": 91.6
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.39,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.35,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.28,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.26,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1000,
+      "height": 1000,
+      "source": [
+        1000,
+        1001
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "1000 px de large"
+    ],
+    "avertissements": [],
+    "fichiers": [
+      "p-grand-carnet-chat-320.webp",
+      "p-grand-carnet-chat-640.webp"
+    ],
+    "poids": {
+      "p-grand-carnet-chat-320.webp": 6482,
+      "p-grand-carnet-chat-640.webp": 19282
+    },
+    "media": "c.media({ nom: 'p-grand-carnet-chat', alt: \"Grand carnet Chat, rose sur fond bleu nuit\", cadrage: '51% 46%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '1 / 1' })"
+  },
+  "p-petit-carnet-renard": {
+    "nom": "p-petit-carnet-renard",
+    "source": "recu/carnet-poche-face-dessin-4.jpg",
+    "role": "produit",
+    "alt": "Petit carnet Renard",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "2b8799f40c70b316",
+    "ratio": "1:1",
+    "largeurs": [
+      320,
+      640
+    ],
+    "mobile": null,
+    "cadrage": "55% 43%",
+    "sujet": {
+      "x": 5.6,
+      "y": 1.2,
+      "l": 86.8,
+      "h": 95.1
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.44,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.38,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.36,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.3,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 1,
+      "top": 0,
+      "width": 999,
+      "height": 999,
+      "source": [
+        1000,
+        999
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "1000 px de large"
+    ],
+    "avertissements": [],
+    "fichiers": [
+      "p-petit-carnet-renard-320.webp",
+      "p-petit-carnet-renard-640.webp"
+    ],
+    "poids": {
+      "p-petit-carnet-renard-320.webp": 7124,
+      "p-petit-carnet-renard-640.webp": 19414
+    },
+    "media": "c.media({ nom: 'p-petit-carnet-renard', alt: \"Petit carnet Renard\", cadrage: '55% 43%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '1 / 1' })"
+  },
+  "p-petit-carnet-chouette": {
+    "nom": "p-petit-carnet-chouette",
+    "source": "recu/carnet-poche-face-dessin-5.jpg",
+    "role": "produit",
+    "alt": "Petit carnet Chouette",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "32ecc59a990799d1",
+    "ratio": "1:1",
+    "largeurs": [
+      320,
+      640
+    ],
+    "mobile": null,
+    "cadrage": "47% 40%",
+    "sujet": {
+      "x": 6.3,
+      "y": 10,
+      "l": 80.7,
+      "h": 65.6
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.59,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0.58,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.55,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.53,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 999,
+      "height": 999,
+      "source": [
+        1000,
+        999
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "1000 px de large"
+    ],
+    "avertissements": [],
+    "fichiers": [
+      "p-petit-carnet-chouette-320.webp",
+      "p-petit-carnet-chouette-640.webp"
+    ],
+    "poids": {
+      "p-petit-carnet-chouette-320.webp": 6854,
+      "p-petit-carnet-chouette-640.webp": 19808
+    },
+    "media": "c.media({ nom: 'p-petit-carnet-chouette', alt: \"Petit carnet Chouette\", cadrage: '47% 40%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '1 / 1' })"
+  },
+  "p-boite-5-renard": {
+    "nom": "p-boite-5-renard",
+    "source": "recu/boite-5-articles-modele.jpg",
+    "role": "produit",
+    "alt": "Boîte 5 articles Renard : carnets, notes, carte et autocollant",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "aceef174e4fd0158",
+    "ratio": "1:1",
+    "largeurs": [
+      320,
+      640
+    ],
+    "mobile": null,
+    "cadrage": "46% 43%",
+    "sujet": {
+      "x": 16.2,
+      "y": 16.2,
+      "l": 58.8,
+      "h": 60.4
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.29,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.29,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.28,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.19,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1000,
+      "height": 1000,
+      "source": [
+        1000,
+        1001
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "1000 px de large"
+    ],
+    "avertissements": [],
+    "fichiers": [
+      "p-boite-5-renard-320.webp",
+      "p-boite-5-renard-640.webp"
+    ],
+    "poids": {
+      "p-boite-5-renard-320.webp": 10622,
+      "p-boite-5-renard-640.webp": 27786
+    },
+    "media": "c.media({ nom: 'p-boite-5-renard', alt: \"Boîte 5 articles Renard : carnets, notes, carte et autocollant\", cadrage: '46% 43%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '1 / 1' })"
+  },
+  "p-boite-5-chouette": {
+    "nom": "p-boite-5-chouette",
+    "source": "recu/boite-5-articles-papeterie.jpg",
+    "role": "produit",
+    "alt": "Boîte 5 articles Chouette",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "c367ebbc4a052bf7",
+    "ratio": "1:1",
+    "largeurs": [
+      320,
+      640
+    ],
+    "mobile": null,
+    "cadrage": "51% 42%",
+    "sujet": {
+      "x": 17.4,
+      "y": 14.7,
+      "l": 58.6,
+      "h": 50
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.55,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.47,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.46,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0.45,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 20,
+      "top": 0,
+      "width": 980,
+      "height": 980,
+      "source": [
+        1000,
+        980
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "1000 px de large"
+    ],
+    "avertissements": [],
+    "fichiers": [
+      "p-boite-5-chouette-320.webp",
+      "p-boite-5-chouette-640.webp"
+    ],
+    "poids": {
+      "p-boite-5-chouette-320.webp": 9852,
+      "p-boite-5-chouette-640.webp": 25696
+    },
+    "media": "c.media({ nom: 'p-boite-5-chouette', alt: \"Boîte 5 articles Chouette\", cadrage: '51% 42%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '1 / 1' })"
+  },
+  "p-boite-4-chat": {
+    "nom": "p-boite-4-chat",
+    "source": "recu/boite-5-articles-chouette.jpg",
+    "role": "produit",
+    "alt": "Boîte 4 articles Chat",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "49776c0e11827c80",
+    "ratio": "1:1",
+    "largeurs": [
+      320,
+      640
+    ],
+    "mobile": null,
+    "cadrage": "38% 47%",
+    "sujet": {
+      "x": 7.3,
+      "y": 2,
+      "l": 90.5,
+      "h": 93.6
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.14,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.1,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.07,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.03,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1000,
+      "height": 1000,
+      "source": [
+        1000,
+        1001
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "1000 px de large"
+    ],
+    "avertissements": [],
+    "fichiers": [
+      "p-boite-4-chat-320.webp",
+      "p-boite-4-chat-640.webp"
+    ],
+    "poids": {
+      "p-boite-4-chat-320.webp": 10798,
+      "p-boite-4-chat-640.webp": 32154
+    },
+    "media": "c.media({ nom: 'p-boite-4-chat', alt: \"Boîte 4 articles Chat\", cadrage: '38% 47%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '1 / 1' })"
+  },
+  "p-notes-fleur-sauvage": {
+    "nom": "p-notes-fleur-sauvage",
+    "source": "recu/bloc-notes-adhesives-100.jpg",
+    "role": "produit",
+    "alt": "Bloc de notes adhésives Fleur sauvage",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "3f69b2d9a5a4de6d",
+    "ratio": "1:1",
+    "largeurs": [
+      320,
+      640
+    ],
+    "mobile": null,
+    "cadrage": "52% 54%",
+    "sujet": {
+      "x": 8.2,
+      "y": 20.4,
+      "l": 82.3,
+      "h": 62.9
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.74,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.67,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.64,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.63,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1000,
+      "height": 1000,
+      "source": [
+        1000,
+        1000
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "1000 px de large"
+    ],
+    "avertissements": [],
+    "fichiers": [
+      "p-notes-fleur-sauvage-320.webp",
+      "p-notes-fleur-sauvage-640.webp"
+    ],
+    "poids": {
+      "p-notes-fleur-sauvage-320.webp": 2644,
+      "p-notes-fleur-sauvage-640.webp": 7140
+    },
+    "media": "c.media({ nom: 'p-notes-fleur-sauvage', alt: \"Bloc de notes adhésives Fleur sauvage\", cadrage: '52% 54%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '1 / 1' })"
+  },
+  "p-cartes-art-nouveau": {
+    "nom": "p-cartes-art-nouveau",
+    "source": "recu/lot-trois-cartes-postales.jpg",
+    "role": "produit",
+    "alt": "Lot de trois cartes postales Esprit Art Nouveau",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "aff07c61ffcbd99e",
+    "ratio": "1:1",
+    "largeurs": [
+      320,
+      640
+    ],
+    "mobile": null,
+    "cadrage": "53% 55%",
+    "sujet": {
+      "x": 4.2,
+      "y": 1.3,
+      "l": 88.5,
+      "h": 92.9
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.48,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.46,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0.31,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.29,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 1,
+      "width": 1000,
+      "height": 1000,
+      "source": [
+        1000,
+        1001
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "1000 px de large"
+    ],
+    "avertissements": [],
+    "fichiers": [
+      "p-cartes-art-nouveau-320.webp",
+      "p-cartes-art-nouveau-640.webp"
+    ],
+    "poids": {
+      "p-cartes-art-nouveau-320.webp": 8338,
+      "p-cartes-art-nouveau-640.webp": 24660
+    },
+    "media": "c.media({ nom: 'p-cartes-art-nouveau', alt: \"Lot de trois cartes postales Esprit Art Nouveau\", cadrage: '53% 55%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '1 / 1' })"
+  },
+  "p-bo-renard": {
+    "nom": "p-bo-renard",
+    "source": "recu/boucles-oreilles-renard.jpg",
+    "role": "produit",
+    "alt": "Boucles d'oreilles Renard",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "10e43edeea4a3e4a",
+    "ratio": "1:1",
+    "largeurs": [
+      320,
+      640
+    ],
+    "mobile": null,
+    "cadrage": "50% 51%",
+    "sujet": {
+      "x": 19.5,
+      "y": 32,
+      "l": 59.4,
+      "h": 38.8
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.9,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.86,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.72,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.7,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 700,
+      "height": 700,
+      "source": [
+        700,
+        700
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "700 px de large"
+    ],
+    "avertissements": [],
+    "fichiers": [
+      "p-bo-renard-320.webp",
+      "p-bo-renard-640.webp"
+    ],
+    "poids": {
+      "p-bo-renard-320.webp": 3688,
+      "p-bo-renard-640.webp": 10206
+    },
+    "media": "c.media({ nom: 'p-bo-renard', alt: \"Boucles d'oreilles Renard\", cadrage: '50% 51%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '1 / 1' })"
+  },
+  "p-bo-chouette": {
+    "nom": "p-bo-chouette",
+    "source": "recu/boucles-oreilles-chouette.jpg",
+    "role": "produit",
+    "alt": "Boucles d'oreilles Chouette",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "829faa99c9e9ea87",
+    "ratio": "1:1",
+    "largeurs": [
+      320,
+      640
+    ],
+    "mobile": null,
+    "cadrage": "48% 51%",
+    "sujet": {
+      "x": 19.8,
+      "y": 35.7,
+      "l": 56,
+      "h": 34.3
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.92,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.89,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.74,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.71,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 700,
+      "height": 700,
+      "source": [
+        700,
+        700
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "700 px de large"
+    ],
+    "avertissements": [],
+    "fichiers": [
+      "p-bo-chouette-320.webp",
+      "p-bo-chouette-640.webp"
+    ],
+    "poids": {
+      "p-bo-chouette-320.webp": 3404,
+      "p-bo-chouette-640.webp": 10184
+    },
+    "media": "c.media({ nom: 'p-bo-chouette', alt: \"Boucles d'oreilles Chouette\", cadrage: '48% 51%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '1 / 1' })"
+  },
+  "p-bo-lion": {
+    "nom": "p-bo-lion",
+    "source": "recu/boucles-oreilles-tete-lion.jpg",
+    "role": "produit",
+    "alt": "Boucles d'oreilles Tête de lion",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "dd423704a05b44bc",
+    "ratio": "1:1",
+    "largeurs": [
+      320,
+      640
+    ],
+    "mobile": null,
+    "cadrage": "64% 52%",
+    "sujet": {
+      "x": 57.5,
+      "y": 40.5,
+      "l": 26,
+      "h": 27.3
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.88,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.73,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.62,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.57,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 8,
+      "top": 0,
+      "width": 692,
+      "height": 692,
+      "source": [
+        700,
+        692
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "700 px de large"
+    ],
+    "avertissements": [],
+    "fichiers": [
+      "p-bo-lion-320.webp",
+      "p-bo-lion-640.webp"
+    ],
+    "poids": {
+      "p-bo-lion-320.webp": 5770,
+      "p-bo-lion-640.webp": 14856
+    },
+    "media": "c.media({ nom: 'p-bo-lion', alt: \"Boucles d'oreilles Tête de lion\", cadrage: '64% 52%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '1 / 1' })"
+  },
+  "p-autocollant-renard": {
+    "nom": "p-autocollant-renard",
+    "source": "recu/autocollant-rond-chouette.png",
+    "role": "produit",
+    "alt": "Autocollant rond Renard",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "894520fe1b3ee358",
+    "ratio": "1:1",
+    "largeurs": [
+      320,
+      640
+    ],
+    "mobile": null,
+    "cadrage": "51% 47%",
+    "sujet": {
+      "x": 28,
+      "y": 16.5,
+      "l": 45.8,
+      "h": 79.4
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.71,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.63,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0.62,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.49,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 915,
+      "height": 915,
+      "source": [
+        915,
+        915
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "915 px de large"
+    ],
+    "avertissements": [],
+    "fichiers": [
+      "p-autocollant-renard-320.webp",
+      "p-autocollant-renard-640.webp"
+    ],
+    "poids": {
+      "p-autocollant-renard-320.webp": 11740,
+      "p-autocollant-renard-640.webp": 26558
+    },
+    "media": "c.media({ nom: 'p-autocollant-renard', alt: \"Autocollant rond Renard\", cadrage: '51% 47%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '1 / 1' })"
+  },
+  "p-grand-carnet-seiches": {
+    "nom": "p-grand-carnet-seiches",
+    "source": "recu/grand-carnet-face-dessin.jpg",
+    "role": "produit",
+    "alt": "Grand carnet Seiches, bleu nuit, « Être libre »",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "de6a77729fcae713",
+    "ratio": "1:1",
+    "largeurs": [
+      320,
+      640
+    ],
+    "mobile": null,
+    "cadrage": "47% 45%",
+    "sujet": {
+      "x": 3.8,
+      "y": 10.8,
+      "l": 86.6,
+      "h": 73
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.41,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.35,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0.34,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.32,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1000,
+      "height": 1000,
+      "source": [
+        1000,
+        1001
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "1000 px de large"
+    ],
+    "avertissements": [],
+    "fichiers": [
+      "p-grand-carnet-seiches-320.webp",
+      "p-grand-carnet-seiches-640.webp"
+    ],
+    "poids": {
+      "p-grand-carnet-seiches-320.webp": 6954,
+      "p-grand-carnet-seiches-640.webp": 18790
+    },
+    "media": "c.media({ nom: 'p-grand-carnet-seiches', alt: \"Grand carnet Seiches, bleu nuit, « Être libre »\", cadrage: '47% 45%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '1 / 1' })"
+  },
+  "p-grand-carnet-poissons": {
+    "nom": "p-grand-carnet-poissons",
+    "source": "recu/grand-carnet-face-dessin-2.jpg",
+    "role": "produit",
+    "alt": "Grand carnet Poissons, « Nager en plein bonheur »",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "87a3d00f3c9ca5e6",
+    "ratio": "1:1",
+    "largeurs": [
+      320,
+      640
+    ],
+    "mobile": null,
+    "cadrage": "48% 48%",
+    "sujet": {
+      "x": 4.1,
+      "y": 5.1,
+      "l": 90.9,
+      "h": 89.3
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.32,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.21,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.15,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.12,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1000,
+      "height": 1000,
+      "source": [
+        1000,
+        1001
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "1000 px de large"
+    ],
+    "avertissements": [],
+    "fichiers": [
+      "p-grand-carnet-poissons-320.webp",
+      "p-grand-carnet-poissons-640.webp"
+    ],
+    "poids": {
+      "p-grand-carnet-poissons-320.webp": 10648,
+      "p-grand-carnet-poissons-640.webp": 29128
+    },
+    "media": "c.media({ nom: 'p-grand-carnet-poissons', alt: \"Grand carnet Poissons, « Nager en plein bonheur »\", cadrage: '48% 48%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '1 / 1' })"
+  },
+  "p-petit-carnet-poissons": {
+    "nom": "p-petit-carnet-poissons",
+    "source": "recu/carnet-poche-face-dessin-3.jpg",
+    "role": "produit",
+    "alt": "Petit carnet Poissons",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "c09e7cc117661190",
+    "ratio": "1:1",
+    "largeurs": [
+      320,
+      640
+    ],
+    "mobile": null,
+    "cadrage": "47% 48%",
+    "sujet": {
+      "x": 2.8,
+      "y": 15.1,
+      "l": 84.9,
+      "h": 67.2
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.55,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.54,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.46,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.37,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1000,
+      "height": 1000,
+      "source": [
+        1000,
+        1001
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "1000 px de large"
+    ],
+    "avertissements": [],
+    "fichiers": [
+      "p-petit-carnet-poissons-320.webp",
+      "p-petit-carnet-poissons-640.webp"
+    ],
+    "poids": {
+      "p-petit-carnet-poissons-320.webp": 7852,
+      "p-petit-carnet-poissons-640.webp": 22786
+    },
+    "media": "c.media({ nom: 'p-petit-carnet-poissons', alt: \"Petit carnet Poissons\", cadrage: '47% 48%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '1 / 1' })"
+  },
+  "p-cahier-raie-manta": {
+    "nom": "p-cahier-raie-manta",
+    "source": "recu/cahier-face-dessin-representant-5.jpg",
+    "role": "produit",
+    "alt": "Cahier Raie Manta, « Ouvrir la voie »",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "0df2be97e701657a",
+    "ratio": "1:1",
+    "largeurs": [
+      320,
+      640
+    ],
+    "mobile": null,
+    "cadrage": "51% 50%",
+    "sujet": {
+      "x": 14.7,
+      "y": 7.8,
+      "l": 78.4,
+      "h": 84.2
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.48,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.46,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0.41,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.4,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 27,
+      "width": 800,
+      "height": 800,
+      "source": [
+        800,
+        871
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "800 px de large"
+    ],
+    "avertissements": [],
+    "fichiers": [
+      "p-cahier-raie-manta-320.webp",
+      "p-cahier-raie-manta-640.webp"
+    ],
+    "poids": {
+      "p-cahier-raie-manta-320.webp": 5364,
+      "p-cahier-raie-manta-640.webp": 14244
+    },
+    "media": "c.media({ nom: 'p-cahier-raie-manta', alt: \"Cahier Raie Manta, « Ouvrir la voie »\", cadrage: '51% 50%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '1 / 1' })"
+  },
+  "p-boite-4-seiches": {
+    "nom": "p-boite-4-seiches",
+    "source": "recu/boite-carton-contenant-4.jpg",
+    "role": "produit",
+    "alt": "Boîte 4 articles Seiches",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "4135278a4fc53b5d",
+    "ratio": "1:1",
+    "largeurs": [
+      320,
+      640
+    ],
+    "mobile": null,
+    "cadrage": "50% 48%",
+    "sujet": {
+      "x": 8.9,
+      "y": 10,
+      "l": 85.2,
+      "h": 78.7
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.3,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.29,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.21,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.21,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1000,
+      "height": 1000,
+      "source": [
+        1000,
+        1001
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "1000 px de large"
+    ],
+    "avertissements": [],
+    "fichiers": [
+      "p-boite-4-seiches-320.webp",
+      "p-boite-4-seiches-640.webp"
+    ],
+    "poids": {
+      "p-boite-4-seiches-320.webp": 7452,
+      "p-boite-4-seiches-640.webp": 19446
+    },
+    "media": "c.media({ nom: 'p-boite-4-seiches', alt: \"Boîte 4 articles Seiches\", cadrage: '50% 48%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '1 / 1' })"
+  },
+  "p-boite-4-poissons": {
+    "nom": "p-boite-4-poissons",
+    "source": "recu/boite-carton-contenant-4-2.jpg",
+    "role": "produit",
+    "alt": "Boîte 4 articles Poissons",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "654a96cbd5b45037",
+    "ratio": "1:1",
+    "largeurs": [
+      320,
+      640
+    ],
+    "mobile": null,
+    "cadrage": "54% 46%",
+    "sujet": {
+      "x": 32.4,
+      "y": 22.1,
+      "l": 44.1,
+      "h": 56
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.23,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.21,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.14,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.12,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 999,
+      "height": 999,
+      "source": [
+        999,
+        1000
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "999 px de large"
+    ],
+    "avertissements": [],
+    "fichiers": [
+      "p-boite-4-poissons-320.webp",
+      "p-boite-4-poissons-640.webp"
+    ],
+    "poids": {
+      "p-boite-4-poissons-320.webp": 15808,
+      "p-boite-4-poissons-640.webp": 43808
+    },
+    "media": "c.media({ nom: 'p-boite-4-poissons', alt: \"Boîte 4 articles Poissons\", cadrage: '54% 46%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '1 / 1' })"
+  },
+  "p-pochette-mouette": {
+    "nom": "p-pochette-mouette",
+    "source": "recu/pochette-3-articles-mouette-2.jpg",
+    "role": "produit",
+    "alt": "Pochette Mouette, « Réaliser ses rêves », éléments vernis en relief",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "6b7df4417046783c",
+    "ratio": "1:1",
+    "largeurs": [
+      320,
+      640
+    ],
+    "mobile": null,
+    "cadrage": "45% 43%",
+    "sujet": {
+      "x": 13.4,
+      "y": 19.7,
+      "l": 67.6,
+      "h": 73.9
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.66,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.57,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.51,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.48,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1000,
+      "height": 1000,
+      "source": [
+        1000,
+        1001
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "1000 px de large"
+    ],
+    "avertissements": [],
+    "fichiers": [
+      "p-pochette-mouette-320.webp",
+      "p-pochette-mouette-640.webp"
+    ],
+    "poids": {
+      "p-pochette-mouette-320.webp": 4632,
+      "p-pochette-mouette-640.webp": 12292
+    },
+    "media": "c.media({ nom: 'p-pochette-mouette', alt: \"Pochette Mouette, « Réaliser ses rêves », éléments vernis en relief\", cadrage: '45% 43%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '1 / 1' })"
+  },
+  "p-notes-pieuvre": {
+    "nom": "p-notes-pieuvre",
+    "source": "recu/bloc-notes-adhesives-50.jpg",
+    "role": "produit",
+    "alt": "Bloc de notes adhésives Pieuvre, « Carpe Diem »",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "8c1a3f7fdadce2c1",
+    "ratio": "1:1",
+    "largeurs": [
+      320,
+      640
+    ],
+    "mobile": null,
+    "cadrage": "44% 54%",
+    "sujet": {
+      "x": 16,
+      "y": 29.1,
+      "l": 60.4,
+      "h": 50.7
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.85,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.72,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.66,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.64,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 1,
+      "width": 1000,
+      "height": 1000,
+      "source": [
+        1000,
+        1001
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "1000 px de large"
+    ],
+    "avertissements": [],
+    "fichiers": [
+      "p-notes-pieuvre-320.webp",
+      "p-notes-pieuvre-640.webp"
+    ],
+    "poids": {
+      "p-notes-pieuvre-320.webp": 2902,
+      "p-notes-pieuvre-640.webp": 9150
+    },
+    "media": "c.media({ nom: 'p-notes-pieuvre', alt: \"Bloc de notes adhésives Pieuvre, « Carpe Diem »\", cadrage: '44% 54%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '1 / 1' })"
+  },
+  "p-carte-tortue": {
+    "nom": "p-carte-tortue",
+    "source": "recu/pochette-3-articles-mouette.jpg",
+    "role": "produit",
+    "alt": "Carte postale vernie Tortue de mer, « Partir à l'aventure »",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "2bb798b332352707",
+    "ratio": "1:1",
+    "largeurs": [
+      320,
+      640
+    ],
+    "mobile": null,
+    "cadrage": "46% 52%",
+    "sujet": {
+      "x": 23.9,
+      "y": 20.1,
+      "l": 49.7,
+      "h": 68.6
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.77,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0.76,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.73,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.72,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 800,
+      "height": 800,
+      "source": [
+        800,
+        800
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "800 px de large"
+    ],
+    "avertissements": [],
+    "fichiers": [
+      "p-carte-tortue-320.webp",
+      "p-carte-tortue-640.webp"
+    ],
+    "poids": {
+      "p-carte-tortue-320.webp": 4092,
+      "p-carte-tortue-640.webp": 13166
+    },
+    "media": "c.media({ nom: 'p-carte-tortue', alt: \"Carte postale vernie Tortue de mer, « Partir à l'aventure »\", cadrage: '46% 52%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '1 / 1' })"
+  },
+  "p-carte-mouettes": {
+    "nom": "p-carte-mouettes",
+    "source": "recu/carte-postale-vernie-mouettes.jpg",
+    "role": "produit",
+    "alt": "Carte postale vernie Mouettes",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "d7b6eb26c8ea69b6",
+    "ratio": "1:1",
+    "largeurs": [
+      320,
+      640
+    ],
+    "mobile": null,
+    "cadrage": "47% 43%",
+    "sujet": {
+      "x": 17.5,
+      "y": 14.5,
+      "l": 62.6,
+      "h": 63.6
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.78,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.75,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.71,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.7,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 800,
+      "height": 800,
+      "source": [
+        800,
+        800
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "800 px de large"
+    ],
+    "avertissements": [],
+    "fichiers": [
+      "p-carte-mouettes-320.webp",
+      "p-carte-mouettes-640.webp"
+    ],
+    "poids": {
+      "p-carte-mouettes-320.webp": 4460,
+      "p-carte-mouettes-640.webp": 11608
+    },
+    "media": "c.media({ nom: 'p-carte-mouettes', alt: \"Carte postale vernie Mouettes\", cadrage: '47% 43%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '1 / 1' })"
+  },
+  "p-bo-seiches": {
+    "nom": "p-bo-seiches",
+    "source": "recu/boucles-oreilles-seiches.jpg",
+    "role": "produit",
+    "alt": "Boucles d'oreilles Seiches",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "bb8c29e5356a99f2",
+    "ratio": "1:1",
+    "largeurs": [
+      320,
+      640
+    ],
+    "mobile": null,
+    "cadrage": "48% 51%",
+    "sujet": {
+      "x": 18.9,
+      "y": 36.6,
+      "l": 56.7,
+      "h": 34.4
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.91,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.76,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.67,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.64,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 800,
+      "height": 800,
+      "source": [
+        800,
+        800
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "800 px de large"
+    ],
+    "avertissements": [],
+    "fichiers": [
+      "p-bo-seiches-320.webp",
+      "p-bo-seiches-640.webp"
+    ],
+    "poids": {
+      "p-bo-seiches-320.webp": 3340,
+      "p-bo-seiches-640.webp": 9612
+    },
+    "media": "c.media({ nom: 'p-bo-seiches', alt: \"Boucles d'oreilles Seiches\", cadrage: '48% 51%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '1 / 1' })"
+  },
+  "p-bo-tortue": {
+    "nom": "p-bo-tortue",
+    "source": "recu/boucles-oreilles-pieuvre.jpg",
+    "role": "produit",
+    "alt": "Boucles d'oreilles Tortue de mer",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "a6f439efe3959f32",
+    "ratio": "1:1",
+    "largeurs": [
+      320,
+      640
+    ],
+    "mobile": null,
+    "cadrage": "50% 53%",
+    "sujet": {
+      "x": 20.2,
+      "y": 26,
+      "l": 57.2,
+      "h": 52.8
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.83,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.75,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.73,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.72,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 800,
+      "height": 800,
+      "source": [
+        800,
+        800
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "800 px de large"
+    ],
+    "avertissements": [],
+    "fichiers": [
+      "p-bo-tortue-320.webp",
+      "p-bo-tortue-640.webp"
+    ],
+    "poids": {
+      "p-bo-tortue-320.webp": 3784,
+      "p-bo-tortue-640.webp": 10218
+    },
+    "media": "c.media({ nom: 'p-bo-tortue', alt: \"Boucles d'oreilles Tortue de mer\", cadrage: '50% 53%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '1 / 1' })"
+  },
+  "p-petit-carnet-grive": {
+    "nom": "p-petit-carnet-grive",
+    "source": "recu/carnet-poche-face-dessin.jpg",
+    "role": "produit",
+    "alt": "Petit carnet Grive musicienne, rose",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "b225b466cc3dd0fe",
+    "ratio": "1:1",
+    "largeurs": [
+      320,
+      640
+    ],
+    "mobile": null,
+    "cadrage": "47% 44%",
+    "sujet": {
+      "x": 10.6,
+      "y": 24.8,
+      "l": 59.8,
+      "h": 51.8
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.71,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.62,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.47,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.46,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1000,
+      "height": 1000,
+      "source": [
+        1000,
+        1001
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "1000 px de large"
+    ],
+    "avertissements": [],
+    "fichiers": [
+      "p-petit-carnet-grive-320.webp",
+      "p-petit-carnet-grive-640.webp"
+    ],
+    "poids": {
+      "p-petit-carnet-grive-320.webp": 6024,
+      "p-petit-carnet-grive-640.webp": 18224
+    },
+    "media": "c.media({ nom: 'p-petit-carnet-grive', alt: \"Petit carnet Grive musicienne, rose\", cadrage: '47% 44%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '1 / 1' })"
+  },
+  "p-cahier-mesange": {
+    "nom": "p-cahier-mesange",
+    "source": "recu/cahier-face-dessin-representant-2.jpg",
+    "role": "produit",
+    "alt": "Cahier Mésange bleue, rouge corail",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "0f1ee02597a09572",
+    "ratio": "1:1",
+    "largeurs": [
+      320,
+      640
+    ],
+    "mobile": null,
+    "cadrage": "50% 44%",
+    "sujet": {
+      "x": 4.7,
+      "y": 10.2,
+      "l": 89.7,
+      "h": 89.8
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.6,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.58,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.57,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.56,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 26,
+      "width": 800,
+      "height": 800,
+      "source": [
+        800,
+        899
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "800 px de large"
+    ],
+    "avertissements": [],
+    "fichiers": [
+      "p-cahier-mesange-320.webp",
+      "p-cahier-mesange-640.webp"
+    ],
+    "poids": {
+      "p-cahier-mesange-320.webp": 5388,
+      "p-cahier-mesange-640.webp": 15444
+    },
+    "media": "c.media({ nom: 'p-cahier-mesange', alt: \"Cahier Mésange bleue, rouge corail\", cadrage: '50% 44%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '1 / 1' })"
+  },
+  "p-cahier-rouge-gorge": {
+    "nom": "p-cahier-rouge-gorge",
+    "source": "recu/cahier-face-dessin-representant-4.jpg",
+    "role": "produit",
+    "alt": "Cahier Rouge-gorge, turquoise",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "b68a2ccc06a8277f",
+    "ratio": "1:1",
+    "largeurs": [
+      320,
+      640
+    ],
+    "mobile": null,
+    "cadrage": "51% 43%",
+    "sujet": {
+      "x": 8.8,
+      "y": 8.1,
+      "l": 74.8,
+      "h": 84.9
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.68,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.66,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.66,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.65,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 20,
+      "top": 0,
+      "width": 780,
+      "height": 780,
+      "source": [
+        800,
+        780
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "800 px de large"
+    ],
+    "avertissements": [],
+    "fichiers": [
+      "p-cahier-rouge-gorge-320.webp",
+      "p-cahier-rouge-gorge-640.webp"
+    ],
+    "poids": {
+      "p-cahier-rouge-gorge-320.webp": 4162,
+      "p-cahier-rouge-gorge-640.webp": 10608
+    },
+    "media": "c.media({ nom: 'p-cahier-rouge-gorge', alt: \"Cahier Rouge-gorge, turquoise\", cadrage: '51% 43%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '1 / 1' })"
+  },
+  "p-cahier-cigogne": {
+    "nom": "p-cahier-cigogne",
+    "source": "recu/cahier-face-dessin-representant-3.jpg",
+    "role": "produit",
+    "alt": "Cahier Cigogne, bleu",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "e5ed2c44061f2a73",
+    "ratio": "1:1",
+    "largeurs": [
+      320,
+      640
+    ],
+    "mobile": null,
+    "cadrage": "51% 50%",
+    "sujet": {
+      "x": 13.9,
+      "y": 15.2,
+      "l": 77.4,
+      "h": 77.3
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.6,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0.6,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.51,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.46,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 81,
+      "width": 800,
+      "height": 800,
+      "source": [
+        800,
+        891
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "800 px de large"
+    ],
+    "avertissements": [],
+    "fichiers": [
+      "p-cahier-cigogne-320.webp",
+      "p-cahier-cigogne-640.webp"
+    ],
+    "poids": {
+      "p-cahier-cigogne-320.webp": 6342,
+      "p-cahier-cigogne-640.webp": 17132
+    },
+    "media": "c.media({ nom: 'p-cahier-cigogne', alt: \"Cahier Cigogne, bleu\", cadrage: '51% 50%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '1 / 1' })"
+  },
+  "p-notes-cigogne": {
+    "nom": "p-notes-cigogne",
+    "source": "recu/notes-adhesives-cigogne-alsace.jpg",
+    "role": "produit",
+    "alt": "Notes adhésives Cigogne Alsace",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "9dd94bad9caf760c",
+    "ratio": "1:1",
+    "largeurs": [
+      320,
+      640
+    ],
+    "mobile": null,
+    "cadrage": "37% 51%",
+    "sujet": {
+      "x": 2.3,
+      "y": 5.7,
+      "l": 93.8,
+      "h": 88
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.7,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.64,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.56,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.47,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1080,
+      "height": 1080,
+      "source": [
+        1080,
+        1080
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "1080 px de large"
+    ],
+    "avertissements": [],
+    "fichiers": [
+      "p-notes-cigogne-320.webp",
+      "p-notes-cigogne-640.webp"
+    ],
+    "poids": {
+      "p-notes-cigogne-320.webp": 2740,
+      "p-notes-cigogne-640.webp": 7434
+    },
+    "media": "c.media({ nom: 'p-notes-cigogne', alt: \"Notes adhésives Cigogne Alsace\", cadrage: '37% 51%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '1 / 1' })"
+  },
+  "p-cartes-oiseaux": {
+    "nom": "p-cartes-oiseaux",
+    "source": "recu/notes-adhesives-cigogne-alsace-2.jpg",
+    "role": "produit",
+    "alt": "Lot de trois cartes Oiseaux : cigogne, troglodyte, grimpereau",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "5da92a2fe692291d",
+    "ratio": "1:1",
+    "largeurs": [
+      320,
+      640
+    ],
+    "mobile": null,
+    "cadrage": "48% 42%",
+    "sujet": {
+      "x": 4.4,
+      "y": 0.1,
+      "l": 91.1,
+      "h": 99.9
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.45,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.34,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.3,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.2,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 115,
+      "width": 800,
+      "height": 800,
+      "source": [
+        800,
+        928
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "800 px de large"
+    ],
+    "avertissements": [],
+    "fichiers": [
+      "p-cartes-oiseaux-320.webp",
+      "p-cartes-oiseaux-640.webp"
+    ],
+    "poids": {
+      "p-cartes-oiseaux-320.webp": 9236,
+      "p-cartes-oiseaux-640.webp": 28120
+    },
+    "media": "c.media({ nom: 'p-cartes-oiseaux', alt: \"Lot de trois cartes Oiseaux : cigogne, troglodyte, grimpereau\", cadrage: '48% 42%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '1 / 1' })"
+  },
+  "p-carte-grimpereau": {
+    "nom": "p-carte-grimpereau",
+    "source": "recu/lot-3-cartes-postales-2.jpg",
+    "role": "produit",
+    "alt": "Carte postale vernie Grimpereau",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "1ae6e96b7354c006",
+    "ratio": "1:1",
+    "largeurs": [
+      320,
+      640
+    ],
+    "mobile": null,
+    "cadrage": "46% 40%",
+    "sujet": {
+      "x": 18.6,
+      "y": 14.2,
+      "l": 64.5,
+      "h": 85.6
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.49,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.45,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.27,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.22,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 800,
+      "height": 800,
+      "source": [
+        800,
+        800
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "800 px de large"
+    ],
+    "avertissements": [],
+    "fichiers": [
+      "p-carte-grimpereau-320.webp",
+      "p-carte-grimpereau-640.webp"
+    ],
+    "poids": {
+      "p-carte-grimpereau-320.webp": 16738,
+      "p-carte-grimpereau-640.webp": 67888
+    },
+    "media": "c.media({ nom: 'p-carte-grimpereau', alt: \"Carte postale vernie Grimpereau\", cadrage: '46% 40%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '1 / 1' })"
+  },
+  "p-carte-troglodyte": {
+    "nom": "p-carte-troglodyte",
+    "source": "recu/carte-postale-vernie-grimpereau.jpg",
+    "role": "produit",
+    "alt": "Carte postale vernie Troglodyte mignon",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "9a46fb74282ef4a0",
+    "ratio": "1:1",
+    "largeurs": [
+      320,
+      640
+    ],
+    "mobile": null,
+    "cadrage": "40% 51%",
+    "sujet": {
+      "x": 12.3,
+      "y": 11.4,
+      "l": 63.3,
+      "h": 72.7
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.74,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.7,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.57,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0.55,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 800,
+      "height": 800,
+      "source": [
+        800,
+        800
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "800 px de large"
+    ],
+    "avertissements": [],
+    "fichiers": [
+      "p-carte-troglodyte-320.webp",
+      "p-carte-troglodyte-640.webp"
+    ],
+    "poids": {
+      "p-carte-troglodyte-320.webp": 5830,
+      "p-carte-troglodyte-640.webp": 18610
+    },
+    "media": "c.media({ nom: 'p-carte-troglodyte', alt: \"Carte postale vernie Troglodyte mignon\", cadrage: '40% 51%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '1 / 1' })"
+  },
+  "p-planche-hibou": {
+    "nom": "p-planche-hibou",
+    "source": "recu/carte-postale-vernie-cigogne.jpg",
+    "role": "produit",
+    "alt": "Planche à colorier Hibou Grand Duc",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "d35fc5f1d1b9221f",
+    "ratio": "1:1",
+    "largeurs": [
+      320,
+      640
+    ],
+    "mobile": null,
+    "cadrage": "51% 47%",
+    "sujet": {
+      "x": 9.6,
+      "y": 5,
+      "l": 78.8,
+      "h": 95
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.28,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.26,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.25,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0.25,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 720,
+      "height": 720,
+      "source": [
+        720,
+        850
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "720 px de large"
+    ],
+    "avertissements": [],
+    "fichiers": [
+      "p-planche-hibou-320.webp",
+      "p-planche-hibou-640.webp"
+    ],
+    "poids": {
+      "p-planche-hibou-320.webp": 8956,
+      "p-planche-hibou-640.webp": 27596
+    },
+    "media": "c.media({ nom: 'p-planche-hibou', alt: \"Planche à colorier Hibou Grand Duc\", cadrage: '51% 47%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '1 / 1' })"
+  },
+  "p-bo-mesange": {
+    "nom": "p-bo-mesange",
+    "source": "recu/boucles-oreilles-mesange.jpg",
+    "role": "produit",
+    "alt": "Boucles d'oreilles Mésange",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "37c3484967f7153b",
+    "ratio": "1:1",
+    "largeurs": [
+      320,
+      640
+    ],
+    "mobile": null,
+    "cadrage": "54% 51%",
+    "sujet": {
+      "x": 29.1,
+      "y": 34.9,
+      "l": 52.6,
+      "h": 40.2
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.92,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.76,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.71,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.62,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 700,
+      "height": 700,
+      "source": [
+        700,
+        700
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "700 px de large"
+    ],
+    "avertissements": [],
+    "fichiers": [
+      "p-bo-mesange-320.webp",
+      "p-bo-mesange-640.webp"
+    ],
+    "poids": {
+      "p-bo-mesange-320.webp": 4090,
+      "p-bo-mesange-640.webp": 20050
+    },
+    "media": "c.media({ nom: 'p-bo-mesange', alt: \"Boucles d'oreilles Mésange\", cadrage: '54% 51%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '1 / 1' })"
+  },
+  "p-bo-rouge-gorge": {
+    "nom": "p-bo-rouge-gorge",
+    "source": "recu/petit-carnet-grive-musicienne.jpg",
+    "role": "produit",
+    "alt": "Boucles d'oreilles Rouge-gorge",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "cabb18afbbbc3e80",
+    "ratio": "1:1",
+    "largeurs": [
+      320,
+      640
+    ],
+    "mobile": null,
+    "cadrage": "50% 58%",
+    "sujet": {
+      "x": 19.4,
+      "y": 44.9,
+      "l": 64.8,
+      "h": 34.1
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.66,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.62,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.55,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.54,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1000,
+      "height": 1000,
+      "source": [
+        1000,
+        1000
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "1000 px de large"
+    ],
+    "avertissements": [],
+    "fichiers": [
+      "p-bo-rouge-gorge-320.webp",
+      "p-bo-rouge-gorge-640.webp"
+    ],
+    "poids": {
+      "p-bo-rouge-gorge-320.webp": 4978,
+      "p-bo-rouge-gorge-640.webp": 14246
+    },
+    "media": "c.media({ nom: 'p-bo-rouge-gorge', alt: \"Boucles d'oreilles Rouge-gorge\", cadrage: '50% 58%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '1 / 1' })"
+  },
+  "p-bo-troglodyte": {
+    "nom": "p-bo-troglodyte",
+    "source": "recu/boucles-oreilles-oiseau-troglodyte.jpg",
+    "role": "produit",
+    "alt": "Boucles d'oreilles Troglodyte mignon",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "f4bb13af9b341cf8",
+    "ratio": "1:1",
+    "largeurs": [
+      320,
+      640
+    ],
+    "mobile": null,
+    "cadrage": "47% 55%",
+    "sujet": {
+      "x": 11.9,
+      "y": 38.4,
+      "l": 73.1,
+      "h": 47.3
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.73,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.5,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.43,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.41,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1000,
+      "height": 1000,
+      "source": [
+        1000,
+        1000
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "1000 px de large"
+    ],
+    "avertissements": [],
+    "fichiers": [
+      "p-bo-troglodyte-320.webp",
+      "p-bo-troglodyte-640.webp"
+    ],
+    "poids": {
+      "p-bo-troglodyte-320.webp": 5690,
+      "p-bo-troglodyte-640.webp": 16848
+    },
+    "media": "c.media({ nom: 'p-bo-troglodyte', alt: \"Boucles d'oreilles Troglodyte mignon\", cadrage: '47% 55%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '1 / 1' })"
+  },
+  "p-badge-siamois": {
+    "nom": "p-badge-siamois",
+    "source": "recu/serie-badges-toutous-minous-2.jpg",
+    "role": "produit",
+    "alt": "Badge Siamois",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "947f1a14f147af47",
+    "ratio": "1:1",
+    "largeurs": [
+      320,
+      640
+    ],
+    "mobile": null,
+    "cadrage": "47% 50%",
+    "sujet": {
+      "x": 10.5,
+      "y": 17.9,
+      "l": 72.1,
+      "h": 64.9
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.58,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.54,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.54,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.39,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 800,
+      "height": 800,
+      "source": [
+        800,
+        800
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "800 px de large"
+    ],
+    "avertissements": [],
+    "fichiers": [
+      "p-badge-siamois-320.webp",
+      "p-badge-siamois-640.webp"
+    ],
+    "poids": {
+      "p-badge-siamois-320.webp": 6356,
+      "p-badge-siamois-640.webp": 17402
+    },
+    "media": "c.media({ nom: 'p-badge-siamois', alt: \"Badge Siamois\", cadrage: '47% 50%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '1 / 1' })"
+  },
+  "p-badge-shiba": {
+    "nom": "p-badge-shiba",
+    "source": "recu/serie-badges-toutous-minous-3.jpg",
+    "role": "produit",
+    "alt": "Badge Shiba",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "615e0010184da95f",
+    "ratio": "1:1",
+    "largeurs": [
+      320,
+      640
+    ],
+    "mobile": null,
+    "cadrage": "49% 53%",
+    "sujet": {
+      "x": 11.5,
+      "y": 17.7,
+      "l": 73.4,
+      "h": 72
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.61,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.58,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.48,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.48,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 800,
+      "height": 800,
+      "source": [
+        800,
+        800
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "800 px de large"
+    ],
+    "avertissements": [],
+    "fichiers": [
+      "p-badge-shiba-320.webp",
+      "p-badge-shiba-640.webp"
+    ],
+    "poids": {
+      "p-badge-shiba-320.webp": 6008,
+      "p-badge-shiba-640.webp": 15096
+    },
+    "media": "c.media({ nom: 'p-badge-shiba', alt: \"Badge Shiba\", cadrage: '49% 53%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '1 / 1' })"
+  },
+  "p-badge-teckel": {
+    "nom": "p-badge-teckel",
+    "source": "recu/serie-badges-toutous-minous-4.jpg",
+    "role": "produit",
+    "alt": "Badge Teckel",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "1014aa37c67f424f",
+    "ratio": "1:1",
+    "largeurs": [
+      320,
+      640
+    ],
+    "mobile": null,
+    "cadrage": "49% 52%",
+    "sujet": {
+      "x": 11.1,
+      "y": 21.9,
+      "l": 73.4,
+      "h": 64.8
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.66,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.56,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.55,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.47,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 800,
+      "height": 800,
+      "source": [
+        800,
+        800
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "800 px de large"
+    ],
+    "avertissements": [],
+    "fichiers": [
+      "p-badge-teckel-320.webp",
+      "p-badge-teckel-640.webp"
+    ],
+    "poids": {
+      "p-badge-teckel-320.webp": 4068,
+      "p-badge-teckel-640.webp": 11070
+    },
+    "media": "c.media({ nom: 'p-badge-teckel', alt: \"Badge Teckel\", cadrage: '49% 52%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '1 / 1' })"
+  },
+  "p-badge-labrador": {
+    "nom": "p-badge-labrador",
+    "source": "recu/collection-trombinoscope-4.jpg",
+    "role": "produit",
+    "alt": "Badge Labrador",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "29d829a9e96ccd9f",
+    "ratio": "1:1",
+    "largeurs": [
+      320,
+      640
+    ],
+    "mobile": null,
+    "cadrage": "50% 49%",
+    "sujet": {
+      "x": 8.8,
+      "y": 10.2,
+      "l": 83.7,
+      "h": 80.9
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.31,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.3,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.27,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.25,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1000,
+      "height": 1000,
+      "source": [
+        1000,
+        1000
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "1000 px de large"
+    ],
+    "avertissements": [],
+    "fichiers": [
+      "p-badge-labrador-320.webp",
+      "p-badge-labrador-640.webp"
+    ],
+    "poids": {
+      "p-badge-labrador-320.webp": 5972,
+      "p-badge-labrador-640.webp": 14088
+    },
+    "media": "c.media({ nom: 'p-badge-labrador', alt: \"Badge Labrador\", cadrage: '50% 49%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '1 / 1' })"
+  },
+  "p-badge-chat-noir": {
+    "nom": "p-badge-chat-noir",
+    "source": "recu/collection-trombinoscope-5.jpg",
+    "role": "produit",
+    "alt": "Badge Chat noir",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "eb00eac1df8f2716",
+    "ratio": "1:1",
+    "largeurs": [
+      320,
+      640
+    ],
+    "mobile": null,
+    "cadrage": "51% 49%",
+    "sujet": {
+      "x": 11.5,
+      "y": 10.1,
+      "l": 79.8,
+      "h": 80.2
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.37,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.34,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.26,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.25,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1000,
+      "height": 1000,
+      "source": [
+        1000,
+        1000
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "1000 px de large"
+    ],
+    "avertissements": [],
+    "fichiers": [
+      "p-badge-chat-noir-320.webp",
+      "p-badge-chat-noir-640.webp"
+    ],
+    "poids": {
+      "p-badge-chat-noir-320.webp": 6334,
+      "p-badge-chat-noir-640.webp": 15256
+    },
+    "media": "c.media({ nom: 'p-badge-chat-noir', alt: \"Badge Chat noir\", cadrage: '51% 49%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '1 / 1' })"
+  },
+  "p-badge-chartreux": {
+    "nom": "p-badge-chartreux",
+    "source": "recu/collection-trombinoscope-6.jpg",
+    "role": "produit",
+    "alt": "Badge Chartreux",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "f532802b65a12053",
+    "ratio": "1:1",
+    "largeurs": [
+      320,
+      640
+    ],
+    "mobile": null,
+    "cadrage": "50% 48%",
+    "sujet": {
+      "x": 11.2,
+      "y": 9.8,
+      "l": 78.2,
+      "h": 78.2
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.42,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.41,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.39,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.38,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1000,
+      "height": 1000,
+      "source": [
+        1000,
+        1000
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "1000 px de large"
+    ],
+    "avertissements": [],
+    "fichiers": [
+      "p-badge-chartreux-320.webp",
+      "p-badge-chartreux-640.webp"
+    ],
+    "poids": {
+      "p-badge-chartreux-320.webp": 5634,
+      "p-badge-chartreux-640.webp": 13974
+    },
+    "media": "c.media({ nom: 'p-badge-chartreux', alt: \"Badge Chartreux\", cadrage: '50% 48%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '1 / 1' })"
+  },
+  "p-badge-ecaille": {
+    "nom": "p-badge-ecaille",
+    "source": "recu/collection-trombinoscope-3.jpg",
+    "role": "produit",
+    "alt": "Badge Écaille de tortue",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "09438227e858402d",
+    "ratio": "1:1",
+    "largeurs": [
+      320,
+      640
+    ],
+    "mobile": null,
+    "cadrage": "50% 49%",
+    "sujet": {
+      "x": 12.5,
+      "y": 10.4,
+      "l": 76.5,
+      "h": 76.8
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.44,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.42,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.4,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.4,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1000,
+      "height": 1000,
+      "source": [
+        1000,
+        1000
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "1000 px de large"
+    ],
+    "avertissements": [],
+    "fichiers": [
+      "p-badge-ecaille-320.webp",
+      "p-badge-ecaille-640.webp"
+    ],
+    "poids": {
+      "p-badge-ecaille-320.webp": 5318,
+      "p-badge-ecaille-640.webp": 12588
+    },
+    "media": "c.media({ nom: 'p-badge-ecaille', alt: \"Badge Écaille de tortue\", cadrage: '50% 49%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '1 / 1' })"
+  },
+  "p-broches-minous": {
+    "nom": "p-broches-minous",
+    "source": "recu/lot-4-broches-metal.jpg",
+    "role": "produit",
+    "alt": "Série de quatre broches Les Minous",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "f4dac6d8e48cecaf",
+    "ratio": "1:1",
+    "largeurs": [
+      320,
+      640
+    ],
+    "mobile": null,
+    "cadrage": "50% 43%",
+    "sujet": {
+      "x": 0,
+      "y": 25.5,
+      "l": 100,
+      "h": 63.6
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.17,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.02,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 219,
+      "top": 0,
+      "width": 563,
+      "height": 563,
+      "source": [
+        1000,
+        563
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "1000 px de large"
+    ],
+    "avertissements": [
+      "agrandie 1,14 fois (source de 563 px après recadrage)"
+    ],
+    "fichiers": [
+      "p-broches-minous-320.webp",
+      "p-broches-minous-640.webp"
+    ],
+    "poids": {
+      "p-broches-minous-320.webp": 11370,
+      "p-broches-minous-640.webp": 27522
+    },
+    "media": "c.media({ nom: 'p-broches-minous', alt: \"Série de quatre broches Les Minous\", cadrage: '50% 43%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '1 / 1' })"
+  },
+  "p-broches-toutous": {
+    "nom": "p-broches-toutous",
+    "source": "recu/lot-4-broches-metal-2.jpg",
+    "role": "produit",
+    "alt": "Série de quatre broches Les toutous",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "a09ad1a3d76a6929",
+    "ratio": "1:1",
+    "largeurs": [
+      320,
+      640
+    ],
+    "mobile": null,
+    "cadrage": "50% 48%",
+    "sujet": {
+      "x": 0,
+      "y": 22.1,
+      "l": 100,
+      "h": 67.1
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.16,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.1,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 251,
+      "top": 0,
+      "width": 539,
+      "height": 539,
+      "source": [
+        1000,
+        539
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "1000 px de large"
+    ],
+    "avertissements": [
+      "agrandie 1,19 fois (source de 539 px après recadrage)"
+    ],
+    "fichiers": [
+      "p-broches-toutous-320.webp",
+      "p-broches-toutous-640.webp"
+    ],
+    "poids": {
+      "p-broches-toutous-320.webp": 10780,
+      "p-broches-toutous-640.webp": 25464
+    },
+    "media": "c.media({ nom: 'p-broches-toutous', alt: \"Série de quatre broches Les toutous\", cadrage: '50% 48%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '1 / 1' })"
+  },
+  "p-duo-basset": {
+    "nom": "p-duo-basset",
+    "source": "recu/collection-trombinoscope-8.jpg",
+    "role": "produit",
+    "alt": "Duo boucles d'oreilles et badge Basset",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "f4778326b88171b4",
+    "ratio": "1:1",
+    "largeurs": [
+      320,
+      640
+    ],
+    "mobile": null,
+    "cadrage": "50% 50%",
+    "sujet": {
+      "x": 19.6,
+      "y": 0,
+      "l": 56.3,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.7,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.58,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.51,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0.42,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 86,
+      "width": 452,
+      "height": 452,
+      "source": [
+        452,
+        800
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "452 px de large"
+    ],
+    "avertissements": [
+      "agrandie 1,42 fois (source de 452 px après recadrage)"
+    ],
+    "fichiers": [
+      "p-duo-basset-320.webp",
+      "p-duo-basset-640.webp"
+    ],
+    "poids": {
+      "p-duo-basset-320.webp": 6532,
+      "p-duo-basset-640.webp": 15184
+    },
+    "media": "c.media({ nom: 'p-duo-basset', alt: \"Duo boucles d'oreilles et badge Basset\", sizes: '(max-width: 760px) 50vw, 25vw', ratio: '1 / 1' })"
+  },
+  "p-duo-bouledogue": {
+    "nom": "p-duo-bouledogue",
+    "source": "recu/collection-trombinoscope-10.jpg",
+    "role": "produit",
+    "alt": "Duo boucles d'oreilles et badge Bouledogue",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "2e489fc6311e1944",
+    "ratio": "1:1",
+    "largeurs": [
+      320,
+      640
+    ],
+    "mobile": null,
+    "cadrage": "49% 50%",
+    "sujet": {
+      "x": 14.1,
+      "y": 0,
+      "l": 64.8,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.44,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.43,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.38,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0.35,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 71,
+      "width": 434,
+      "height": 434,
+      "source": [
+        434,
+        800
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "434 px de large"
+    ],
+    "avertissements": [
+      "agrandie 1,47 fois (source de 434 px après recadrage)"
+    ],
+    "fichiers": [
+      "p-duo-bouledogue-320.webp",
+      "p-duo-bouledogue-640.webp"
+    ],
+    "poids": {
+      "p-duo-bouledogue-320.webp": 6756,
+      "p-duo-bouledogue-640.webp": 15830
+    },
+    "media": "c.media({ nom: 'p-duo-bouledogue', alt: \"Duo boucles d'oreilles et badge Bouledogue\", cadrage: '49% 50%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '1 / 1' })"
+  },
+  "p-petit-carnet-minous": {
+    "nom": "p-petit-carnet-minous",
+    "source": "recu/petit-carnet-minous.jpg",
+    "role": "produit",
+    "alt": "Petit carnet Les minous",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "656861bee099d75d",
+    "ratio": "1:1",
+    "largeurs": [
+      320,
+      640
+    ],
+    "mobile": null,
+    "cadrage": "55% 50%",
+    "sujet": {
+      "x": 10.3,
+      "y": 6.4,
+      "l": 86.2,
+      "h": 87.4
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.64,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.61,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.45,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.3,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 700,
+      "height": 700,
+      "source": [
+        700,
+        700
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "700 px de large"
+    ],
+    "avertissements": [],
+    "fichiers": [
+      "p-petit-carnet-minous-320.webp",
+      "p-petit-carnet-minous-640.webp"
+    ],
+    "poids": {
+      "p-petit-carnet-minous-320.webp": 7050,
+      "p-petit-carnet-minous-640.webp": 19594
+    },
+    "media": "c.media({ nom: 'p-petit-carnet-minous', alt: \"Petit carnet Les minous\", cadrage: '55% 50%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '1 / 1' })"
+  },
+  "p-bo-teckel": {
+    "nom": "p-bo-teckel",
+    "source": "recu/boucles-oreilles-chien-teckel.jpg",
+    "role": "produit",
+    "alt": "Boucles d'oreilles Chien teckel",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "7958705a17b1da08",
+    "ratio": "1:1",
+    "largeurs": [
+      320,
+      640
+    ],
+    "mobile": null,
+    "cadrage": "51% 53%",
+    "sujet": {
+      "x": 21,
+      "y": 26.2,
+      "l": 58.8,
+      "h": 55.5
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.85,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.62,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.57,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.57,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 700,
+      "height": 700,
+      "source": [
+        700,
+        700
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "700 px de large"
+    ],
+    "avertissements": [],
+    "fichiers": [
+      "p-bo-teckel-320.webp",
+      "p-bo-teckel-640.webp"
+    ],
+    "poids": {
+      "p-bo-teckel-320.webp": 4266,
+      "p-bo-teckel-640.webp": 14844
+    },
+    "media": "c.media({ nom: 'p-bo-teckel', alt: \"Boucles d'oreilles Chien teckel\", cadrage: '51% 53%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '1 / 1' })"
+  },
+  "p-cahier-miroukou": {
+    "nom": "p-cahier-miroukou",
+    "source": "recu/cahier-face-dessin-representant.jpg",
+    "role": "produit",
+    "alt": "Cahier chat Miroukou",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "2520d46362772218",
+    "ratio": "1:1",
+    "largeurs": [
+      320,
+      640
+    ],
+    "mobile": null,
+    "cadrage": "50% 50%",
+    "sujet": {
+      "x": 9.3,
+      "y": 14.2,
+      "l": 79.3,
+      "h": 78.3
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.71,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.68,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.65,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.63,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 27,
+      "width": 800,
+      "height": 800,
+      "source": [
+        800,
+        853
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "800 px de large"
+    ],
+    "avertissements": [],
+    "fichiers": [
+      "p-cahier-miroukou-320.webp",
+      "p-cahier-miroukou-640.webp"
+    ],
+    "poids": {
+      "p-cahier-miroukou-320.webp": 4914,
+      "p-cahier-miroukou-640.webp": 13902
+    },
+    "media": "c.media({ nom: 'p-cahier-miroukou', alt: \"Cahier chat Miroukou\", sizes: '(max-width: 760px) 50vw, 25vw', ratio: '1 / 1' })"
+  },
+  "p-marque-page-miroukou": {
+    "nom": "p-marque-page-miroukou",
+    "source": "recu/marque-page-recto-verso.jpg",
+    "role": "produit",
+    "alt": "Marque-page recto verso chat Miroukou",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "b35b2b2d0fe32112",
+    "ratio": "1:1",
+    "largeurs": [
+      320,
+      640
+    ],
+    "mobile": null,
+    "cadrage": "50% 46%",
+    "sujet": {
+      "x": 12.6,
+      "y": 4.4,
+      "l": 74.2,
+      "h": 91.2
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.66,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.63,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.62,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.58,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 16,
+      "top": 0,
+      "width": 784,
+      "height": 784,
+      "source": [
+        800,
+        784
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "800 px de large"
+    ],
+    "avertissements": [],
+    "fichiers": [
+      "p-marque-page-miroukou-320.webp",
+      "p-marque-page-miroukou-640.webp"
+    ],
+    "poids": {
+      "p-marque-page-miroukou-320.webp": 4044,
+      "p-marque-page-miroukou-640.webp": 11534
+    },
+    "media": "c.media({ nom: 'p-marque-page-miroukou', alt: \"Marque-page recto verso chat Miroukou\", cadrage: '50% 46%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '1 / 1' })"
+  },
+  "p-bo-miroukou": {
+    "nom": "p-bo-miroukou",
+    "source": "recu/boucles-oreilles-chat-miroukou.jpg",
+    "role": "produit",
+    "alt": "Boucles d'oreilles chat Miroukou",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "80950663fc4a0885",
+    "ratio": "1:1",
+    "largeurs": [
+      320,
+      640
+    ],
+    "mobile": null,
+    "cadrage": "45% 55%",
+    "sujet": {
+      "x": 16.6,
+      "y": 39.1,
+      "l": 59.2,
+      "h": 34.2
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.91,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.81,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.76,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.75,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 800,
+      "height": 800,
+      "source": [
+        800,
+        800
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "800 px de large"
+    ],
+    "avertissements": [],
+    "fichiers": [
+      "p-bo-miroukou-320.webp",
+      "p-bo-miroukou-640.webp"
+    ],
+    "poids": {
+      "p-bo-miroukou-320.webp": 3876,
+      "p-bo-miroukou-640.webp": 10448
+    },
+    "media": "c.media({ nom: 'p-bo-miroukou', alt: \"Boucles d'oreilles chat Miroukou\", cadrage: '45% 55%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '1 / 1' })"
+  },
+  "p-stylo": {
+    "nom": "p-stylo",
+    "source": "recu/stylo.jpg",
+    "role": "produit",
+    "alt": "Stylos Miroukou de plusieurs couleurs",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "9bc3818da5b00c28",
+    "ratio": "1:1",
+    "largeurs": [
+      320,
+      640
+    ],
+    "mobile": null,
+    "cadrage": "50% 50%",
+    "sujet": {
+      "x": 8.4,
+      "y": 10.6,
+      "l": 85.8,
+      "h": 84.4
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.3,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.27,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.25,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.14,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 14,
+      "width": 800,
+      "height": 800,
+      "source": [
+        800,
+        828
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "800 px de large"
+    ],
+    "avertissements": [],
+    "fichiers": [
+      "p-stylo-320.webp",
+      "p-stylo-640.webp"
+    ],
+    "poids": {
+      "p-stylo-320.webp": 12476,
+      "p-stylo-640.webp": 35582
+    },
+    "media": "c.media({ nom: 'p-stylo', alt: \"Stylos Miroukou de plusieurs couleurs\", sizes: '(max-width: 760px) 50vw, 25vw', ratio: '1 / 1' })"
+  },
+  "p-livre-humains": {
+    "nom": "p-livre-humains",
+    "source": "recu/livre-humains-nous.jpg",
+    "role": "produit",
+    "alt": "Livre de fables Les humains et nous",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "2d60f460f1f11868",
+    "ratio": "1:1",
+    "largeurs": [
+      320,
+      640
+    ],
+    "mobile": null,
+    "cadrage": "19% 66%",
+    "sujet": {
+      "x": 9.8,
+      "y": 56.5,
+      "l": 16.8,
+      "h": 22.3
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.42,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.3,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.3,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.28,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 649,
+      "height": 649,
+      "source": [
+        874,
+        649
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "874 px de large"
+    ],
+    "avertissements": [],
+    "fichiers": [
+      "p-livre-humains-320.webp",
+      "p-livre-humains-640.webp"
+    ],
+    "poids": {
+      "p-livre-humains-320.webp": 15128,
+      "p-livre-humains-640.webp": 43316
+    },
+    "media": "c.media({ nom: 'p-livre-humains', alt: \"Livre de fables Les humains et nous\", cadrage: '19% 66%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '1 / 1' })"
+  },
+  "grok/bureau-nuit": {
+    "nom": "grok/bureau-nuit",
+    "source": "recu/grok/bureau-nuit.jpg",
+    "role": "ouverture",
+    "alt": "Bureau d'illustratrice la nuit : tapis de feutre bleu, crayons et papier vierge sous une lampe",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "fd0879ad1f1dcbcd",
+    "ratio": "16:9",
+    "largeurs": [
+      640,
+      1280,
+      1920
+    ],
+    "mobile": {
+      "ratio": "9:16",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "56% 25%"
+    },
+    "cadrage": "58% 34%",
+    "sujet": {
+      "x": 6.3,
+      "y": 0,
+      "l": 93.7,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.38,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.3,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.17,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.17,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": "gauche",
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1792,
+      "height": 1008,
+      "source": [
+        1792,
+        1008
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,07 fois (source de 1792 px après recadrage)"
+    ],
+    "fichiers": [
+      "grok/bureau-nuit-640.webp",
+      "grok/bureau-nuit-1280.webp",
+      "grok/bureau-nuit-1920.webp",
+      "grok/bureau-nuit-mobile-640.webp",
+      "grok/bureau-nuit-mobile-1080.webp"
+    ],
+    "poids": {
+      "grok/bureau-nuit-640.webp": 46908,
+      "grok/bureau-nuit-1280.webp": 175970,
+      "grok/bureau-nuit-1920.webp": 287282,
+      "grok/bureau-nuit-mobile-640.webp": 122390,
+      "grok/bureau-nuit-mobile-1080.webp": 262080
+    },
+    "media": "c.media({ nom: 'grok/bureau-nuit', alt: \"Bureau d'illustratrice la nuit : tapis de feutre bleu, crayons et papier vierge sous une lampe\", cadrage: '58% 34%', cadrageMobile: '56% 25%', sizes: '100vw', priorite: true })"
+  },
+  "grok/table-atelier": {
+    "nom": "grok/table-atelier",
+    "source": "recu/grok/table-atelier.jpg",
+    "role": "section-fond",
+    "alt": "Table d'atelier en bois clair : feuilles de papier recyclé vierges, crayons et chutes de papier",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "b22c9cec4c58008a",
+    "ratio": "16:9",
+    "largeurs": [
+      640,
+      1280,
+      1920
+    ],
+    "mobile": {
+      "ratio": "9:16",
+      "largeurs": [
+        640
+      ],
+      "cadrage": "50% 43%"
+    },
+    "cadrage": "31% 43%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 96.9,
+      "h": 94.4
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.49,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.19,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.15,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": "droite",
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1792,
+      "height": 1008,
+      "source": [
+        1792,
+        1008
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "version téléphone sans 1080 px (source trop petite)",
+      "agrandie 1,07 fois (source de 1792 px après recadrage)"
+    ],
+    "fichiers": [
+      "grok/table-atelier-640.webp",
+      "grok/table-atelier-1280.webp",
+      "grok/table-atelier-1920.webp",
+      "grok/table-atelier-mobile-640.webp"
+    ],
+    "poids": {
+      "grok/table-atelier-640.webp": 21662,
+      "grok/table-atelier-1280.webp": 78142,
+      "grok/table-atelier-1920.webp": 132964,
+      "grok/table-atelier-mobile-640.webp": 52566
+    },
+    "media": "c.media({ nom: 'grok/table-atelier', alt: \"Table d'atelier en bois clair : feuilles de papier recyclé vierges, crayons et chutes de papier\", cadrage: '31% 43%', cadrageMobile: '50% 43%', sizes: '100vw' })"
+  },
+  "grok/carnet-croquis": {
+    "nom": "grok/carnet-croquis",
+    "source": "recu/grok/carnet-croquis.jpg",
+    "role": "carte-service",
+    "alt": "Carnet de croquis ouvert sur une page vierge, un crayon posé dans la reliure",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "eb65a5b9316649bb",
+    "ratio": "3:2",
+    "largeurs": [
+      480,
+      640,
+      1168
+    ],
+    "mobile": null,
+    "cadrage": "47% 47%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 95.5
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.12,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.11,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.04,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.04,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1728,
+      "height": 1152,
+      "source": [
+        1728,
+        1152
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "grok/carnet-croquis-480.webp",
+      "grok/carnet-croquis-640.webp",
+      "grok/carnet-croquis-1168.webp"
+    ],
+    "poids": {
+      "grok/carnet-croquis-480.webp": 14552,
+      "grok/carnet-croquis-640.webp": 24290,
+      "grok/carnet-croquis-1168.webp": 70782
+    },
+    "media": "c.media({ nom: 'grok/carnet-croquis', alt: \"Carnet de croquis ouvert sur une page vierge, un crayon posé dans la reliure\", cadrage: '47% 47%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '3 / 2' })"
+  },
+  "grok/enveloppes": {
+    "nom": "grok/enveloppes",
+    "source": "recu/grok/enveloppes.jpg",
+    "role": "ouverture",
+    "alt": "Enveloppes kraft et cartes de correspondance vierges éventaillées sur du lin",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "1114a21ea9254971",
+    "ratio": "16:9",
+    "largeurs": [
+      640,
+      1280,
+      1920
+    ],
+    "mobile": {
+      "ratio": "9:16",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "72% 52%"
+    },
+    "cadrage": "65% 51%",
+    "sujet": {
+      "x": 3.1,
+      "y": 5.6,
+      "l": 96.9,
+      "h": 88.9
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.43,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.21,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.07,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": "gauche",
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1792,
+      "height": 1008,
+      "source": [
+        1792,
+        1008
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,07 fois (source de 1792 px après recadrage)"
+    ],
+    "fichiers": [
+      "grok/enveloppes-640.webp",
+      "grok/enveloppes-1280.webp",
+      "grok/enveloppes-1920.webp",
+      "grok/enveloppes-mobile-640.webp",
+      "grok/enveloppes-mobile-1080.webp"
+    ],
+    "poids": {
+      "grok/enveloppes-640.webp": 27846,
+      "grok/enveloppes-1280.webp": 97740,
+      "grok/enveloppes-1920.webp": 159874,
+      "grok/enveloppes-mobile-640.webp": 91838,
+      "grok/enveloppes-mobile-1080.webp": 197394
+    },
+    "media": "c.media({ nom: 'grok/enveloppes', alt: \"Enveloppes kraft et cartes de correspondance vierges éventaillées sur du lin\", cadrage: '65% 51%', cadrageMobile: '72% 52%', sizes: '100vw', priorite: true })"
+  },
+  "grok/papier-froisse": {
+    "nom": "grok/papier-froisse",
+    "source": "recu/grok/papier-froisse.jpg",
+    "role": "404",
+    "alt": "Une boule de papier vierge froissée sur un bureau clair",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "f33475748fcf9544",
+    "ratio": "16:9",
+    "largeurs": [
+      640,
+      1280,
+      1600
+    ],
+    "mobile": {
+      "ratio": "9:16",
+      "largeurs": [
+        640
+      ],
+      "cadrage": "50% 49%"
+    },
+    "cadrage": "74% 49%",
+    "sujet": {
+      "x": 34.4,
+      "y": 0,
+      "l": 65.6,
+      "h": 94.4
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.72,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.38,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.34,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": "gauche",
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1792,
+      "height": 1008,
+      "source": [
+        1792,
+        1008
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "version téléphone sans 1080 px (source trop petite)"
+    ],
+    "fichiers": [
+      "grok/papier-froisse-640.webp",
+      "grok/papier-froisse-1280.webp",
+      "grok/papier-froisse-1600.webp",
+      "grok/papier-froisse-mobile-640.webp"
+    ],
+    "poids": {
+      "grok/papier-froisse-640.webp": 19646,
+      "grok/papier-froisse-1280.webp": 57972,
+      "grok/papier-froisse-1600.webp": 78738,
+      "grok/papier-froisse-mobile-640.webp": 39932
+    },
+    "media": "c.media({ nom: 'grok/papier-froisse', alt: \"Une boule de papier vierge froissée sur un bureau clair\", cadrage: '74% 49%', cadrageMobile: '50% 49%', sizes: '100vw', ratio: '16 / 9' })"
+  }
+}

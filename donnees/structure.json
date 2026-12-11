@@ -1,0 +1,13 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Store",
+  "name": "Miroukou",
+  "url": "https://miroukou-maquette.vercel.app/",
+  "telephone": "+33650183813",
+  "email": "contact@miroukou.fr",
+  "founder": { "@type": "Person", "name": "Séverine Vos" },
+  "foundingDate": "2020-11",
+  "address": { "@type": "PostalAddress", "addressLocality": "Strasbourg", "postalCode": "67000", "addressCountry": "FR" },
+  "description": { "fr": "Marque française de papeterie design et d'illustrations : carnets, cahiers, cartes postales, notes adhésives, badges et bijoux illustrés à la main par Séverine Vos, imprimés en France sur papier recyclé." },
+  "sameAs": []
+}

@@ -1,0 +1,488 @@
+{
+ "explication": "Maquettes favorites de l'utilisateur : le niveau et le style visés, sur l'accueil ET les pages intérieures, avec le moment de chaque accueil (ce que le visiteur y voit ou y essaie). Jamais à copier (ni leur idée, ni leur mise en page) : même harmonie, même fluidité, même soin, et un moment à soi.",
+ "activite": [
+  "commerce"
+ ],
+ "metier": "papeterie illustrée illustratrice carnets",
+ "besoin": [],
+ "ton": [
+  "doux"
+ ],
+ "univers": [],
+ "ambiance": [],
+ "concept": [],
+ "depot": "miroukou-maquette",
+ "favorites_dans_la_bibliotheque": 22,
+ "favorites": [
+  {
+   "rang": 1,
+   "maquette": "vizrok-maquette",
+   "client": "boutique de vêtements de sport, accessoires et nutrition d'une marque fabriquée à la demande",
+   "metier": "vêtements de sport",
+   "pourquoi": "Vêtements de sport : noir et vert néon, capitales, produits sur fond noir.",
+   "proche": [
+    "même activité"
+   ],
+   "lumiere": "mixte",
+   "note_maquette": 86,
+   "en_ligne": "https://vizrok-maquette.vercel.app",
+   "moment": {
+    "nom": "Quatre disques, dix-huit pièces",
+    "famille": "geste",
+    "famille_2": null,
+    "forme": "defilement",
+    "voit": "Le visiteur charge la barre de musculation en défilant : chacun des quatre disques de fonte ouvre une collection.",
+    "comprend": "Il comprend le catalogue d'un coup d'œil : quatre collections, dix-huit pièces.",
+    "ensuite": "Il peut ensuite ouvrir une pièce et l'ajouter au panier.",
+    "mecanique": "section épinglée, disques qui glissent sur la barre, panneau de la collection qui change",
+    "images": [
+     "moments/vizrok-maquette/collections-1.jpg",
+     "moments/vizrok-maquette/collections-2.jpg"
+    ],
+    "fiche": "sections/vizrok-maquette/collections.json",
+    "video": "medias/vizrok-maquette/collections-p720.mp4"
+   },
+   "vues": [
+    {
+     "page": "accueil",
+     "role": "ouverture",
+     "id": "vizrok-maquette/debut",
+     "note_section": 5,
+     "titre": "Built to Perform.",
+     "capture": "medias/vizrok-maquette/debut-p1440.jpg",
+     "video": "medias/vizrok-maquette/debut-p720.mp4",
+     "fiche": "sections/vizrok-maquette/debut.json",
+     "en_ligne": "https://vizrok-maquette.vercel.app"
+    },
+    {
+     "page": "accueil",
+     "role": "produits",
+     "id": "vizrok-maquette/collections",
+     "note_section": 5,
+     "titre": "Quatre disques, dix-huit pièces.",
+     "capture": "medias/vizrok-maquette/collections-p1440.jpg",
+     "video": "medias/vizrok-maquette/collections-p720.mp4",
+     "fiche": "sections/vizrok-maquette/collections.json",
+     "en_ligne": "https://vizrok-maquette.vercel.app"
+    },
+    {
+     "page": "boutique",
+     "role": "ouverture",
+     "id": "vizrok-maquette/boutique-debut",
+     "note_section": 4,
+     "titre": "Boutique",
+     "capture": "medias/vizrok-maquette/boutique-debut-p1440.jpg",
+     "video": "medias/vizrok-maquette/boutique-debut-p720.mp4",
+     "fiche": "sections/vizrok-maquette/boutique-debut.json",
+     "en_ligne": "https://vizrok-maquette.vercel.app/boutique"
+    },
+    {
+     "page": "nutrition",
+     "role": "produits",
+     "id": "vizrok-maquette/nutrition-gamme",
+     "note_section": 5,
+     "titre": "Cinq produits, un shaker.",
+     "capture": "medias/vizrok-maquette/nutrition-gamme-p1440.jpg",
+     "video": "medias/vizrok-maquette/nutrition-gamme-p720.mp4",
+     "fiche": "sections/vizrok-maquette/nutrition-gamme.json",
+     "en_ligne": "https://vizrok-maquette.vercel.app/nutrition"
+    }
+   ],
+   "cases": [
+    {
+     "page": "accueil",
+     "role": "ouverture",
+     "id": "vizrok-maquette/debut",
+     "note_section": 5,
+     "titre": "Built to Perform.",
+     "capture": "medias/vizrok-maquette/debut-p1440.jpg",
+     "video": "medias/vizrok-maquette/debut-p720.mp4",
+     "fiche": "sections/vizrok-maquette/debut.json",
+     "en_ligne": "https://vizrok-maquette.vercel.app"
+    },
+    {
+     "moment": true,
+     "capture": "moments/vizrok-maquette/collections-1.jpg",
+     "legende": "le moment · 1/2"
+    },
+    {
+     "moment": true,
+     "capture": "moments/vizrok-maquette/collections-2.jpg",
+     "legende": "le moment · 2/2"
+    },
+    {
+     "page": "boutique",
+     "role": "ouverture",
+     "id": "vizrok-maquette/boutique-debut",
+     "note_section": 4,
+     "titre": "Boutique",
+     "capture": "medias/vizrok-maquette/boutique-debut-p1440.jpg",
+     "video": "medias/vizrok-maquette/boutique-debut-p720.mp4",
+     "fiche": "sections/vizrok-maquette/boutique-debut.json",
+     "en_ligne": "https://vizrok-maquette.vercel.app/boutique"
+    },
+    {
+     "page": "nutrition",
+     "role": "produits",
+     "id": "vizrok-maquette/nutrition-gamme",
+     "note_section": 5,
+     "titre": "Cinq produits, un shaker.",
+     "capture": "medias/vizrok-maquette/nutrition-gamme-p1440.jpg",
+     "video": "medias/vizrok-maquette/nutrition-gamme-p720.mp4",
+     "fiche": "sections/vizrok-maquette/nutrition-gamme.json",
+     "en_ligne": "https://vizrok-maquette.vercel.app/nutrition"
+    }
+   ]
+  },
+  {
+   "rang": 2,
+   "maquette": "chateau-haut-piquat-maquette",
+   "client": "château viticole en Lussac Saint-Émilion : vins, boutique en ligne, visites et événements, site bilingue",
+   "metier": "château viticole, vigneron",
+   "pourquoi": "Château viticole : calcaire et argile, Fraunces, bouteilles sur blocs de pierre, coupe géologique, boutique filtrable.",
+   "proche": [
+    "même activité"
+   ],
+   "lumiere": "mixte",
+   "note_maquette": 86,
+   "en_ligne": "https://chateau-haut-piquat-maquette.vercel.app",
+   "moment": {
+    "nom": "Sous la vigne, le calcaire",
+    "famille": "derriere-dessous",
+    "famille_2": null,
+    "forme": "defilement",
+    "voit": "Le visiteur descend en défilant le long d'une coupe du sol, du feuillage de la vigne aux couches de calcaire.",
+    "comprend": "Il comprend le terroir par ce qu'on ne voit pas : 39 à 79 m de calcaire à astéries, cotes de profondeur à l'appui.",
+    "ensuite": "Il peut ensuite visiter la cave et la boutique.",
+    "mecanique": "longue coupe épinglée, rendu WebGL, cotes qui défilent",
+    "images": [
+     "moments/chateau-haut-piquat-maquette/terroir-1.jpg",
+     "moments/chateau-haut-piquat-maquette/terroir-2.jpg"
+    ],
+    "fiche": "sections/chateau-haut-piquat-maquette/terroir.json",
+    "video": "medias/chateau-haut-piquat-maquette/terroir-p720.mp4"
+   },
+   "vues": [
+    {
+     "page": "accueil",
+     "role": "ouverture",
+     "id": "chateau-haut-piquat-maquette/hero",
+     "note_section": 4,
+     "titre": "Château Haut-Piquat",
+     "capture": "medias/chateau-haut-piquat-maquette/hero-p1440.jpg",
+     "video": "medias/chateau-haut-piquat-maquette/hero-p720.mp4",
+     "fiche": "sections/chateau-haut-piquat-maquette/hero.json",
+     "en_ligne": "https://chateau-haut-piquat-maquette.vercel.app"
+    },
+    {
+     "page": "accueil",
+     "role": "manifeste",
+     "id": "chateau-haut-piquat-maquette/terroir",
+     "note_section": 5,
+     "titre": "Sous la vigne, le calcaireBeneath the vines, limestone",
+     "capture": "medias/chateau-haut-piquat-maquette/terroir-p1440.jpg",
+     "video": "medias/chateau-haut-piquat-maquette/terroir-p720.mp4",
+     "fiche": "sections/chateau-haut-piquat-maquette/terroir.json",
+     "en_ligne": "https://chateau-haut-piquat-maquette.vercel.app"
+    },
+    {
+     "page": "oenotourisme",
+     "role": "ouverture",
+     "id": "chateau-haut-piquat-maquette/oenotourisme-ohero",
+     "note_section": 5,
+     "titre": "Passer l’archeThrough the arch",
+     "capture": "medias/chateau-haut-piquat-maquette/oenotourisme-ohero-p1440.jpg",
+     "video": "medias/chateau-haut-piquat-maquette/oenotourisme-ohero-p720.mp4",
+     "fiche": "sections/chateau-haut-piquat-maquette/oenotourisme-ohero.json",
+     "en_ligne": "https://chateau-haut-piquat-maquette.vercel.app/oenotourisme"
+    },
+    {
+     "page": "vins",
+     "role": "produits",
+     "id": "chateau-haut-piquat-maquette/vins-cave",
+     "note_section": 5,
+     "titre": "Le tour de la caveA tour of the cellar",
+     "capture": "medias/chateau-haut-piquat-maquette/vins-cave-p1440.jpg",
+     "video": "medias/chateau-haut-piquat-maquette/vins-cave-p720.mp4",
+     "fiche": "sections/chateau-haut-piquat-maquette/vins-cave.json",
+     "en_ligne": "https://chateau-haut-piquat-maquette.vercel.app/vins"
+    }
+   ],
+   "cases": [
+    {
+     "page": "accueil",
+     "role": "ouverture",
+     "id": "chateau-haut-piquat-maquette/hero",
+     "note_section": 4,
+     "titre": "Château Haut-Piquat",
+     "capture": "medias/chateau-haut-piquat-maquette/hero-p1440.jpg",
+     "video": "medias/chateau-haut-piquat-maquette/hero-p720.mp4",
+     "fiche": "sections/chateau-haut-piquat-maquette/hero.json",
+     "en_ligne": "https://chateau-haut-piquat-maquette.vercel.app"
+    },
+    {
+     "moment": true,
+     "capture": "moments/chateau-haut-piquat-maquette/terroir-1.jpg",
+     "legende": "le moment · 1/2"
+    },
+    {
+     "moment": true,
+     "capture": "moments/chateau-haut-piquat-maquette/terroir-2.jpg",
+     "legende": "le moment · 2/2"
+    },
+    {
+     "page": "oenotourisme",
+     "role": "ouverture",
+     "id": "chateau-haut-piquat-maquette/oenotourisme-ohero",
+     "note_section": 5,
+     "titre": "Passer l’archeThrough the arch",
+     "capture": "medias/chateau-haut-piquat-maquette/oenotourisme-ohero-p1440.jpg",
+     "video": "medias/chateau-haut-piquat-maquette/oenotourisme-ohero-p720.mp4",
+     "fiche": "sections/chateau-haut-piquat-maquette/oenotourisme-ohero.json",
+     "en_ligne": "https://chateau-haut-piquat-maquette.vercel.app/oenotourisme"
+    },
+    {
+     "page": "vins",
+     "role": "produits",
+     "id": "chateau-haut-piquat-maquette/vins-cave",
+     "note_section": 5,
+     "titre": "Le tour de la caveA tour of the cellar",
+     "capture": "medias/chateau-haut-piquat-maquette/vins-cave-p1440.jpg",
+     "video": "medias/chateau-haut-piquat-maquette/vins-cave-p720.mp4",
+     "fiche": "sections/chateau-haut-piquat-maquette/vins-cave.json",
+     "en_ligne": "https://chateau-haut-piquat-maquette.vercel.app/vins"
+    }
+   ]
+  },
+  {
+   "rang": 3,
+   "maquette": "les-plus-hautes-eaux-maquette",
+   "client": "compagnie de théâtre gestuel et clown pour tous publics, tournée dans le Grand Ouest",
+   "metier": "compagnie de théâtre",
+   "pourquoi": "Compagnie de théâtre : nuit bleue, photos bichromes qui reprennent couleur sous une nappe d'eau WebGL, échelle de crue.",
+   "proche": [],
+   "lumiere": "sombre",
+   "note_maquette": 90,
+   "en_ligne": "https://les-plus-hautes-eaux-maquette.vercel.app",
+   "moment": {
+    "nom": "La montée des eaux",
+    "famille": "matiere-vivante",
+    "famille_2": null,
+    "forme": "defilement-et-main",
+    "voit": "Le visiteur fait monter une nappe d'eau sur une photo de scène en deux tons : l'eau lui rend ses couleurs, et un clic fait des ronds.",
+    "comprend": "Il comprend le nom de la compagnie, tiré de la crue de 1910 (8,62 m).",
+    "ensuite": "Il peut ensuite voir la prochaine représentation, affichée en carte.",
+    "mecanique": "nappe d'eau WebGL (OGL) avec caustiques, liée au défilement, repli CSS ; module revelation-a-l-encre",
+    "images": [
+     "moments/les-plus-hautes-eaux-maquette/haut-1.jpg",
+     "moments/les-plus-hautes-eaux-maquette/haut-2.jpg"
+    ],
+    "fiche": "sections/les-plus-hautes-eaux-maquette/haut.json",
+    "video": "medias/les-plus-hautes-eaux-maquette/haut-p720.mp4"
+   },
+   "vues": [
+    {
+     "page": "accueil",
+     "role": "ouverture",
+     "id": "les-plus-hautes-eaux-maquette/haut",
+     "note_section": 5,
+     "titre": "Héros sous la montée des eaux",
+     "capture": "medias/les-plus-hautes-eaux-maquette/haut-p1440.jpg",
+     "video": "medias/les-plus-hautes-eaux-maquette/haut-p720.mp4",
+     "fiche": "sections/les-plus-hautes-eaux-maquette/haut.json",
+     "en_ligne": "https://les-plus-hautes-eaux-maquette.vercel.app"
+    },
+    {
+     "page": "accueil",
+     "role": "manifeste",
+     "id": "les-plus-hautes-eaux-maquette/crue-1910",
+     "note_section": 4,
+     "titre": "L'origine du nom, 1910",
+     "capture": "medias/les-plus-hautes-eaux-maquette/crue-1910-p1440.jpg",
+     "video": "medias/les-plus-hautes-eaux-maquette/crue-1910-p720.mp4",
+     "fiche": "sections/les-plus-hautes-eaux-maquette/crue-1910.json",
+     "en_ligne": "https://les-plus-hautes-eaux-maquette.vercel.app"
+    },
+    {
+     "page": "spectacles/carnet-de-routes",
+     "role": "ouverture",
+     "id": "les-plus-hautes-eaux-maquette/spectacles-carnet-de-routes-f-hero",
+     "note_section": 4,
+     "titre": "Tête de fiche spectacle",
+     "capture": "medias/les-plus-hautes-eaux-maquette/spectacles-carnet-de-routes-f-hero-p1440.jpg",
+     "video": "medias/les-plus-hautes-eaux-maquette/spectacles-carnet-de-routes-f-hero-p720.mp4",
+     "fiche": "sections/les-plus-hautes-eaux-maquette/spectacles-carnet-de-routes-f-hero.json",
+     "en_ligne": "https://les-plus-hautes-eaux-maquette.vercel.app/spectacles/carnet-de-routes"
+    },
+    {
+     "page": "agenda",
+     "role": "agenda",
+     "id": "les-plus-hautes-eaux-maquette/agenda-t-venir",
+     "note_section": 4,
+     "titre": "Prochaines représentations",
+     "capture": "medias/les-plus-hautes-eaux-maquette/agenda-t-venir-p1440.jpg",
+     "video": "medias/les-plus-hautes-eaux-maquette/agenda-t-venir-p720.mp4",
+     "fiche": "sections/les-plus-hautes-eaux-maquette/agenda-t-venir.json",
+     "en_ligne": "https://les-plus-hautes-eaux-maquette.vercel.app/agenda"
+    }
+   ],
+   "cases": [
+    {
+     "page": "accueil",
+     "role": "manifeste",
+     "id": "les-plus-hautes-eaux-maquette/crue-1910",
+     "note_section": 4,
+     "titre": "L'origine du nom, 1910",
+     "capture": "medias/les-plus-hautes-eaux-maquette/crue-1910-p1440.jpg",
+     "video": "medias/les-plus-hautes-eaux-maquette/crue-1910-p720.mp4",
+     "fiche": "sections/les-plus-hautes-eaux-maquette/crue-1910.json",
+     "en_ligne": "https://les-plus-hautes-eaux-maquette.vercel.app"
+    },
+    {
+     "moment": true,
+     "capture": "moments/les-plus-hautes-eaux-maquette/haut-1.jpg",
+     "legende": "le moment · 1/2"
+    },
+    {
+     "moment": true,
+     "capture": "moments/les-plus-hautes-eaux-maquette/haut-2.jpg",
+     "legende": "le moment · 2/2"
+    },
+    {
+     "page": "spectacles/carnet-de-routes",
+     "role": "ouverture",
+     "id": "les-plus-hautes-eaux-maquette/spectacles-carnet-de-routes-f-hero",
+     "note_section": 4,
+     "titre": "Tête de fiche spectacle",
+     "capture": "medias/les-plus-hautes-eaux-maquette/spectacles-carnet-de-routes-f-hero-p1440.jpg",
+     "video": "medias/les-plus-hautes-eaux-maquette/spectacles-carnet-de-routes-f-hero-p720.mp4",
+     "fiche": "sections/les-plus-hautes-eaux-maquette/spectacles-carnet-de-routes-f-hero.json",
+     "en_ligne": "https://les-plus-hautes-eaux-maquette.vercel.app/spectacles/carnet-de-routes"
+    },
+    {
+     "page": "agenda",
+     "role": "agenda",
+     "id": "les-plus-hautes-eaux-maquette/agenda-t-venir",
+     "note_section": 4,
+     "titre": "Prochaines représentations",
+     "capture": "medias/les-plus-hautes-eaux-maquette/agenda-t-venir-p1440.jpg",
+     "video": "medias/les-plus-hautes-eaux-maquette/agenda-t-venir-p720.mp4",
+     "fiche": "sections/les-plus-hautes-eaux-maquette/agenda-t-venir.json",
+     "en_ligne": "https://les-plus-hautes-eaux-maquette.vercel.app/agenda"
+    }
+   ]
+  },
+  {
+   "rang": 4,
+   "maquette": "skapelys-maquette",
+   "client": "agence web indépendante à Bourg-en-Bresse : création, refonte, référencement, maintenance et dépannage de sites WordPress pour artisans et commerçants",
+   "metier": "agence web",
+   "pourquoi": "Agence web : bleu nuit et jaune, net et efficace.",
+   "proche": [],
+   "lumiere": "mixte",
+   "note_maquette": 80,
+   "en_ligne": "https://skapelys-maquette.vercel.app",
+   "moment": {
+    "nom": "Le site qui se construit",
+    "famille": "geste",
+    "famille_2": null,
+    "forme": "seul",
+    "voit": "Le visiteur voit le site d'un client se construire dans une fenêtre de navigateur, sur un plan de chantier dont la grille se déforme.",
+    "comprend": "Il comprend ce que fait l'agence : un site monté pièce par pièce, comme un chantier.",
+    "ensuite": "Il peut ensuite voir les offres et leurs prix (One Page 690 €, Sur mesure 990 €).",
+    "mecanique": "grille de plan en WebGL, fenêtre de navigateur dont les blocs se posent, réticule de chantier au pointeur",
+    "images": [
+     "moments/skapelys-maquette/ouverture-1.jpg"
+    ],
+    "fiche": "sections/skapelys-maquette/ouverture.json",
+    "video": null
+   },
+   "vues": [
+    {
+     "page": "accueil",
+     "role": "ouverture",
+     "id": "skapelys-maquette/ouverture",
+     "note_section": 3,
+     "titre": "Agence web à Bourg-en-Bresse",
+     "capture": "medias/skapelys-maquette/ouverture-p1440.jpg",
+     "video": null,
+     "fiche": "sections/skapelys-maquette/ouverture.json",
+     "en_ligne": "https://skapelys-maquette.vercel.app"
+    },
+    {
+     "page": "accueil",
+     "role": "étapes",
+     "id": "skapelys-maquette/methode",
+     "note_section": 3,
+     "titre": "Comment se passe votre projet ?",
+     "capture": "medias/skapelys-maquette/methode-p1440.jpg",
+     "video": null,
+     "fiche": "sections/skapelys-maquette/methode.json",
+     "en_ligne": "https://skapelys-maquette.vercel.app"
+    },
+    {
+     "page": "creation-site-web-bourg-en-bresse",
+     "role": "ouverture",
+     "id": "skapelys-maquette/creation-site-web-bourg-en-bresse-ouverture",
+     "note_section": 3,
+     "titre": "Création de site internet à Bourg-en-Bresse",
+     "capture": "medias/skapelys-maquette/creation-site-web-bourg-en-bresse-ouverture-p1440.jpg",
+     "video": null,
+     "fiche": "sections/skapelys-maquette/creation-site-web-bourg-en-bresse-ouverture.json",
+     "en_ligne": "https://skapelys-maquette.vercel.app/creation-site-web-bourg-en-bresse"
+    },
+    {
+     "page": "refonte-site-internet-bourg-en-bresse",
+     "role": "outil-interactif",
+     "id": "skapelys-maquette/refonte-site-internet-bourg-en-bresse-avant-apres",
+     "note_section": 4,
+     "titre": "Site vieillissant : ce que la refonte change.",
+     "capture": "medias/skapelys-maquette/refonte-site-internet-bourg-en-bresse-avant-apres-p1440.jpg",
+     "video": null,
+     "fiche": "sections/skapelys-maquette/refonte-site-internet-bourg-en-bresse-avant-apres.json",
+     "en_ligne": "https://skapelys-maquette.vercel.app/refonte-site-internet-bourg-en-bresse"
+    }
+   ],
+   "cases": [
+    {
+     "page": "accueil",
+     "role": "étapes",
+     "id": "skapelys-maquette/methode",
+     "note_section": 3,
+     "titre": "Comment se passe votre projet ?",
+     "capture": "medias/skapelys-maquette/methode-p1440.jpg",
+     "video": null,
+     "fiche": "sections/skapelys-maquette/methode.json",
+     "en_ligne": "https://skapelys-maquette.vercel.app"
+    },
+    {
+     "moment": true,
+     "capture": "moments/skapelys-maquette/ouverture-1.jpg",
+     "legende": "le moment · 1/1"
+    },
+    {
+     "page": "creation-site-web-bourg-en-bresse",
+     "role": "ouverture",
+     "id": "skapelys-maquette/creation-site-web-bourg-en-bresse-ouverture",
+     "note_section": 3,
+     "titre": "Création de site internet à Bourg-en-Bresse",
+     "capture": "medias/skapelys-maquette/creation-site-web-bourg-en-bresse-ouverture-p1440.jpg",
+     "video": null,
+     "fiche": "sections/skapelys-maquette/creation-site-web-bourg-en-bresse-ouverture.json",
+     "en_ligne": "https://skapelys-maquette.vercel.app/creation-site-web-bourg-en-bresse"
+    },
+    {
+     "page": "refonte-site-internet-bourg-en-bresse",
+     "role": "outil-interactif",
+     "id": "skapelys-maquette/refonte-site-internet-bourg-en-bresse-avant-apres",
+     "note_section": 4,
+     "titre": "Site vieillissant : ce que la refonte change.",
+     "capture": "medias/skapelys-maquette/refonte-site-internet-bourg-en-bresse-avant-apres-p1440.jpg",
+     "video": null,
+     "fiche": "sections/skapelys-maquette/refonte-site-internet-bourg-en-bresse-avant-apres.json",
+     "en_ligne": "https://skapelys-maquette.vercel.app/refonte-site-internet-bourg-en-bresse"
+    }
+   ]
+  }
+ ]
+}

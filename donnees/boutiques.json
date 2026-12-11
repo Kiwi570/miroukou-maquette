@@ -1,0 +1,10 @@
+[
+  { "nom": "Midori, Art Japonais", "adresse": "8 rue du Coq", "ville": "67000 Strasbourg", "lon": 7.7505, "lat": 48.5818, "groupe": "strasbourg" },
+  { "nom": "Office de Tourisme de Strasbourg", "adresse": "17 place de la Cathédrale", "ville": "67000 Strasbourg", "lon": 7.7510, "lat": 48.5820, "groupe": "strasbourg" },
+  { "nom": "Librairie Totem", "adresse": "36 rue Principale", "ville": "67300 Schiltigheim", "lon": 7.7490, "lat": 48.6060, "groupe": "schiltigheim" },
+  { "nom": "L'atelier de Thomas", "adresse": "48 rue Principale", "ville": "67300 Schiltigheim", "lon": 7.7495, "lat": 48.6070, "groupe": "schiltigheim" },
+  { "nom": "Office du tourisme du Sundgau", "adresse": "13 rue du Château", "ville": "68130 Altkirch", "lon": 7.2400, "lat": 47.6230, "groupe": "altkirch" },
+  { "nom": "Créastore", "adresse": "8 place de l'Hôtel de ville", "ville": "54170 Colombey-les-Belles", "lon": 5.8950, "lat": 48.5290, "groupe": "colombey" },
+  { "nom": "Regards Nature, boutique du Jardin Botanique", "adresse": "rue Fusch 3", "ville": "4000 Liège (Belgique)", "lon": 5.5650, "lat": 50.6360, "groupe": "liege" },
+  { "nom": "1 2 3 Soleil", "adresse": "27 rue de Fersen", "ville": "06600 Antibes", "lon": 7.1250, "lat": 43.5810, "groupe": "antibes" }
+]

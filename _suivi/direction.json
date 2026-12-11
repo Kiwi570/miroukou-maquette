@@ -1,0 +1,22 @@
+{
+  "client": "Miroukou",
+  "nom": "A · Papier et lumière",
+  "ambiance": "calm, precious and luminous",
+  "palette": "warm paper white, deep ink blue and a single touch of fox red",
+  "lumiere": "warm light from a desk lamp",
+  "matieres": "recycled paper with visible fibres, wool felt, pale oak, graphite pencils",
+  "saison": "a winter evening",
+  "lieu": "an illustrator's tidy worktable",
+  "sujet": "blank recycled paper sheets and sharpened pencils",
+  "lieux_reels": ["Strasbourg", "Schiltigheim", "Eurométropole", "Alsace", "Altkirch", "Sundgau", "Antibes", "Colombey-les-Belles", "Liège", "Belgique"],
+  "lieu_du_client": [],
+  "polices": { "titres": "Sorts Mill Goudy", "texte": "Nunito Sans" },
+  "couleurs": { "fond": "#F8F6F1", "texte": "#1E2447", "accent": "#C23A26", "second": "#DCEAE5", "nuit": "#1E2447" },
+  "titres": "titres unis ; une ligne en italique à l'ouverture seulement",
+  "moment": {
+    "nom": "Le vernis prend la lumière",
+    "famille": "la matière vivante",
+    "forme": "répond à la main, sur place",
+    "phrase": "Le visiteur promène la lumière d'une lampe (souris ou doigt) sur la couverture du grand carnet Renard : seuls les éléments vernis du dessin s'allument et brillent, le papier reste mat. Il comprend la finition des carnets Miroukou : vernis sélectif 3D et fin pelliculage, encres écologiques, papier recyclé, imprimé en France. Il peut ensuite choisir son carnet (grand 14,00 €, petit 9,50 €) et passer d'un dessin à l'autre : Renard, Chouette, Seiches, Poissons."
+  }
+}

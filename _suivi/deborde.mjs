@@ -1,0 +1,12 @@
+import { demarrerServeur } from '../_audit/serveur.mjs';
+import { createRequire } from 'node:module';
+const { chromium } = createRequire(import.meta.url)('/usr/local/lib/node_modules_global/playwright');
+const [chemin, w] = [process.argv[2], +process.argv[3]];
+const srv = await demarrerServeur(process.cwd());
+const b = await chromium.launch(); const p = await b.newPage({ viewport: { width: w, height: 800 } });
+await p.goto(srv.adresse + chemin); await p.waitForTimeout(3500);
+if (process.argv[4] !== "sans") await p.evaluate(async () => { for (let y = 0; y < document.body.scrollHeight; y += 600) { scrollTo(0, y); await new Promise(r => setTimeout(r, 60)); } });
+console.log(await p.evaluate(() => document.documentElement.scrollWidth));
+await p.waitForTimeout(800);
+console.log(await p.evaluate(() => { const W = document.documentElement.clientWidth; return [...document.querySelectorAll('body *')].filter(e => { const r = e.getBoundingClientRect(); return r.right > W + 1 && r.width > 0; }).slice(0, 12).map(e => e.tagName + '.' + e.className + ' ' + Math.round(e.getBoundingClientRect().right)); }));
+await b.close(); await srv.fermer();

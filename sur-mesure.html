@@ -1,0 +1,321 @@
+<!doctype html>
+<html lang="fr" data-v="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sur mesure et professionnels : Miroukou</title>
+<meta name="description" content="Dessins sur mesure, cadeaux d&#39;entreprise fabriqués en France dès 10 € et dépôt-vente pour les boutiques.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://miroukou-maquette.vercel.app/sur-mesure">
+<style>:root{--fond:#F8F6F1;--texte:#1E2447;--voile-fond:#1E2447;--ouverture-fond:#1E2447;--menu-fond:#1E2447}:root { --entete-h: 72px; --barres-h: 0px; } html { background: var(--fond); color: var(--texte); scrollbar-gutter: stable; } body { margin: 0; background: var(--fond); } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime] { opacity: 0; } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime].vu { opacity: 1; } [data-voile] { position: fixed; inset: 0; z-index: 900; background: var(--voile-fond); transform: translateY(100%); visibility: hidden; pointer-events: none; } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) [data-voile] { transform: none; visibility: visible; } html.secours [data-voile] { visibility: hidden !important; } .ouverture-panneau { position: fixed; inset: 0; z-index: 850; display: none; place-content: center; justify-items: center; background: var(--ouverture-fond, var(--voile-fond)); color: var(--fond); text-align: center; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) .ouverture-panneau { display: grid; } html.defilement-bloque, html.defilement-bloque body, html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie), html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) body, html[data-arrivee="voile"]:not(.voile-leve):not(.secours), html[data-arrivee="voile"]:not(.voile-leve):not(.secours) body { overflow: hidden; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) { background-color: var(--ouverture-fond, var(--voile-fond)); } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) { background-color: var(--voile-fond); }</style>
+<script>(function () {
+var d = document.documentElement, ss = null, ls = null;
+try { ss = window.sessionStorage; ls = window.localStorage; } catch (e) {}
+d.classList.add('js');
+var nav = performance.getEntriesByType ? performance.getEntriesByType('navigation')[0] : null;
+var type = nav ? nav.type : 'navigate';
+var depart = null;
+try { depart = JSON.parse(ss.getItem('socle:depart') || 'null'); ss.removeItem('socle:depart'); } catch (e) {}
+if (depart && !(Date.now() - depart.t < 15000)) depart = null;
+var mode = type === 'back_forward' ? 'retour' : type === 'reload' ? 'intro' : depart ? 'voile' : 'intro';
+d.setAttribute('data-arrivee', mode);
+if (mode === 'voile' && depart.couleur) d.style.setProperty('--voile-fond', depart.couleur);
+if (type === 'reload' && 'scrollRestoration' in history) {
+history.scrollRestoration = 'manual';
+}
+try {
+var choisie = ls && ls.getItem('socle:langue');
+var langue = (d.lang || '').slice(0, 2);
+if (choisie && choisie !== langue && type === 'navigate' && !depart) {
+var alt = document.querySelector('link[rel="alternate"][hreflang="' + choisie + '"]');
+if (alt) location.replace(new URL(alt.href).pathname + location.search + location.hash);
+}
+} catch (e) {}
+setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('secours'); }, 2000);
+})();</script>
+<link rel="preload" href="/assets/polices/sorts-mill-goudy-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/polices/nunito-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/socle.css?v=1">
+<link rel="stylesheet" href="/assets/css/site.css?v=1">
+<style>@font-face{font-family:'Sorts Mill Goudy';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Nunito Sans';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Goudy secours';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Nunito secours';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}</style>
+<link rel="modulepreload" href="/assets/js/site.js?v=1">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<script src="/assets/vendor/gsap.min.js" defer></script>
+<script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
+<script src="/assets/vendor/SplitText.min.js" defer></script>
+<script type="module" src="/assets/js/site.js?v=1"></script>
+<meta name="theme-color" content="#F8F6F1">
+<link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Miroukou">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Sur mesure et professionnels : Miroukou">
+<meta property="og:description" content="Dessins sur mesure, cadeaux d&#39;entreprise fabriqués en France dès 10 € et dépôt-vente pour les boutiques.">
+<meta property="og:url" content="https://miroukou-maquette.vercel.app/sur-mesure">
+<meta property="og:image" content="https://miroukou-maquette.vercel.app/assets/partage/sur-mesure-fr.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Nina et Velours, deux dessins sur mesure de Séverine Vos">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Store","name":"Miroukou","url":"https://miroukou-maquette.vercel.app/","telephone":"+33650183813","email":"contact@miroukou.fr","founder":{"@type":"Person","name":"Séverine Vos"},"foundingDate":"2020-11","address":{"@type":"PostalAddress","addressLocality":"Strasbourg","postalCode":"67000","addressCountry":"FR"},"description":"Marque française de papeterie design et d'illustrations : carnets, cahiers, cartes postales, notes adhésives, badges et bijoux illustrés à la main par Séverine Vos, imprimés en France sur papier recyclé.","sameAs":[]}</script>
+</head>
+<body id="haut">
+<div data-voile data-forme="rideau" aria-hidden="true"><div class="voile-contenu"><img src="/assets/images/logo-clair.svg" alt="" width="112" height="55"><span data-voile-libelle>Sur mesure et pros</span></div></div>
+<div class="ouverture-panneau" data-ouverture aria-hidden="true">
+  <img class="ouverture-logo" src="/assets/images/logo-clair.svg" alt="" width="160" height="78" data-ouverture-objet>
+  <p class="ouverture-nom">Miroukou</p>
+  <span class="ouverture-trait"></span>
+  <p class="ouverture-ligne">Papeterie illustrée, faite à Strasbourg</p>
+</div>
+<a class="evitement" href="#contenu">Aller au contenu</a>
+<header data-entete>
+  <div class="entete-rangee">
+    <a class="entete-logo" href="/" aria-label="Miroukou" data-libelle="Accueil">
+      <img src="/assets/images/logo.svg" alt="" width="164" height="30">
+    </a>
+    <nav data-nav aria-label="Navigation principale">
+      <ul><li><a href="/boutique" data-libelle="La boutique">La boutique</a></li><li><a href="/atelier" data-libelle="L&#39;atelier">L&#39;atelier</a></li><li><a href="/sur-mesure" data-libelle="Sur mesure et pros" aria-current="page">Sur mesure et pros</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li></ul>
+    </nav>
+    <div class="entete-actions">
+      <button type="button" class="panier-bouton" data-panier-ouvrir data-envol-cible aria-controls="panier"><span class="panier-libelle">Panier</span><span class="panier-compte" data-panier-compte>0</span></button>
+      <button type="button" data-menu-bouton aria-controls="menu" aria-expanded="false" data-libelle-ouvrir="Menu" data-libelle-fermer="Fermer"><span data-libelle-bouton>Menu</span></button>
+      <a class="menu-sansjs" href="#menu" data-menu-lien>Menu</a>
+    </div>
+  </div>
+</header>
+<script>/* Avant le premier affichage : rangées de la navigation (même règle que ajusterNav dans assets/js/socle/entete.js)
+   et hauteur réelle de l'en-tête, pour que rien ne saute quand le JavaScript du site prend la main. */
+(function () {
+  var h = document.documentElement, u = document.querySelector('[data-nav] ul'), e = document.querySelector('[data-entete]');
+  if (u) {
+    var deborde = function () { return u.scrollWidth > u.clientWidth + 1; }, c = deborde();
+    if (c && window.matchMedia('(min-width: 900px)').matches) {
+      h.classList.add('nav-deux-rangees'); c = deborde();
+      if (c) { h.classList.add('nav-deux-lignes'); var a = u.querySelector('a'); c = !a || u.getBoundingClientRect().height > a.getBoundingClientRect().height * 2.5; }
+      if (c) h.classList.remove('nav-deux-rangees', 'nav-deux-lignes');
+    }
+    if (c) h.classList.add('nav-compacte');
+  }
+  if (e) h.style.setProperty('--entete-h', Math.round(e.getBoundingClientRect().height) + 'px');
+})();</script>
+<span id="menu-ferme" aria-hidden="true"></span>
+<div id="menu" data-menu role="dialog" aria-modal="true" aria-label="Menu">
+  <p class="menu-sansjs-fermer"><a href="#menu-ferme">Fermer</a></p>
+  <ul><li style="--i:0"><a href="/" class="menu-lien" data-libelle="Accueil">Accueil</a></li><li style="--i:1"><a href="/boutique" class="menu-lien" data-libelle="La boutique">La boutique</a></li><li style="--i:2"><a href="/atelier" class="menu-lien" data-libelle="L&#39;atelier">L&#39;atelier</a></li><li style="--i:3"><a href="/sur-mesure" class="menu-lien" data-libelle="Sur mesure et pros" aria-current="page">Sur mesure et pros</a></li><li style="--i:4"><a href="/contact" class="menu-lien" data-libelle="Contact">Contact</a></li></ul>
+  <p class="menu-contact"><a href="tel:+33650183813">06 50 18 38 13</a> · <a href="mailto:contact@miroukou.fr">contact@miroukou.fr</a></p>
+</div>
+<main id="contenu" tabindex="-1">
+<section class="mesure-ouv ouv" id="debut" aria-labelledby="mesure-titre">
+  <div class="conteneur mesure-ouv-tete">
+    <p class="surtitre" data-ouv>Sur mesure et professionnels</p>
+    <h1 id="mesure-titre"><span data-ouv>Un dessin</span> <span data-ouv>rien que pour vous</span></h1>
+    <div class="mesure-ouv-bas" data-ouv>
+      <p class="chapo masque-ecran-bas">Pour un projet professionnel, associatif ou personnel, Séverine crée un dessin unique dans l&#39;un de ses styles, selon vos goûts.</p>
+      <p class="mesure-actions">
+        <a href="/contact?sujet=dessin" class="bouton" data-libelle="Contact" data-action-principale>Parler de mon projet</a>
+        <span class="mesure-info" data-info-cle>Réponse dans les meilleurs délais · échange direct avec l&#39;artiste</span>
+      </p>
+    </div>
+  </div>
+  <figure class="conteneur mesure-bandeau" data-iris-centre data-ouv>
+    <figure class="media mesure-bandeau-media" data-prioritaire data-effet="bandeau-nina" style="--cadrage:50% 50%;aspect-ratio:1708 / 864">
+  <picture>
+    <img src="/assets/images/nina-velours-1280.webp" srcset="/assets/images/nina-velours-640.webp 640w, /assets/images/nina-velours-1280.webp 1280w, /assets/images/nina-velours-1700.webp 1700w" sizes="(max-width: 760px) 100vw, 1240px" alt="Nina et Velours : deux chiens dessinés pour deux associations, sur fonds bleu et rose" width="1280" height="640" fetchpriority="high" loading="eager" decoding="sync">
+  </picture>
+</figure>
+    <figcaption>Nina et Velours (2025) : deux dessins pour deux associations, déclinés en articles.</figcaption>
+  </figure>
+</section>
+<section class="quoi" id="dessin" aria-labelledby="quoi-titre">
+  <div class="conteneur quoi-grille">
+    <div>
+      <p class="surtitre">Ce qu&#39;elle dessine</p>
+      <h2 id="quoi-titre" data-anime="lignes">Des animaux, des personnages, des logos</h2>
+    </div>
+    <ul class="quoi-liste" data-anime="cascade">
+      <li>Affiches</li><li>Couvertures et illustrations de livres</li><li>Vitrines</li><li>Animaux</li><li>Personnages d&#39;un métier</li><li>Logotypes et identités visuelles</li>
+    </ul>
+  </div>
+</section>
+<section class="references fond-vert" id="references" aria-labelledby="ref-titre">
+  <div class="conteneur">
+    <p class="surtitre">Références</p>
+    <h2 id="ref-titre" data-anime="lignes">Ils lui ont confié un dessin</h2>
+    <ul class="ref-grille" data-anime="cascade">
+      <li class="ref">
+        <figure class="media ref-media" style="--cadrage:50% 50%;aspect-ratio:3 / 4">
+  <picture>
+    <img src="/assets/images/humains-nous-pages-960.webp" srcset="/assets/images/humains-nous-pages-480.webp 480w, /assets/images/humains-nous-pages-640.webp 640w, /assets/images/humains-nous-pages-960.webp 960w" sizes="(max-width: 760px) 92vw, 24vw" alt="Pages du livre « Les humains et nous » avec une illustration en noir et blanc" width="960" height="960" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <p class="ref-annee">2026</p>
+        <h3>Les humains et nous</h3>
+        <p>Un livre de 22 fables modernes de Florian R. Leaune : Séverine en a illustré cinq.</p>
+      </li><li class="ref ref--texte">
+        <div class="ref-pastilles" aria-hidden="true"><span></span><span></span></div>
+        <p class="ref-annee">2025</p>
+        <h3>Nina et Velours</h3>
+        <p>Deux dessins pour deux associations, destinés à des articles dérivés.</p>
+      </li><li class="ref">
+        <figure class="media ref-media" style="--cadrage:50% 50%;aspect-ratio:3 / 4">
+  <picture>
+    <img src="/assets/images/proman-dessin-960.webp" srcset="/assets/images/proman-dessin-480.webp 480w, /assets/images/proman-dessin-640.webp 640w, /assets/images/proman-dessin-960.webp 960w" sizes="(max-width: 760px) 92vw, 24vw" alt="Illustration épurée de l&#39;homme au travail pour l&#39;agence PROMAN Strasbourg" width="960" height="1280" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <p class="ref-annee">2021-2022</p>
+        <h3>PROMAN Strasbourg</h3>
+        <p>Deux illustrations épurées de l&#39;homme au travail, sur des carnets A6 de 50 pages offerts en cadeaux d&#39;entreprise.</p>
+      </li><li class="ref">
+        <figure class="media ref-media" style="--cadrage:50% 50%;aspect-ratio:3 / 4">
+  <picture>
+    <img src="/assets/images/piton-logo-320.webp" srcset="/assets/images/piton-logo-160.webp 160w, /assets/images/piton-logo-320.webp 320w" sizes="(max-width: 760px) 92vw, 24vw" alt="Logotype créé pour Christophe Piton Coaching" width="320" height="437" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <p class="ref-annee">2021</p>
+        <h3>Christophe Piton Coaching</h3>
+        <p>La création du logotype.</p>
+      </li>
+    </ul>
+  </div>
+</section>
+<section class="comment" id="comment" aria-labelledby="comment-titre">
+  <div class="conteneur comment-grille">
+    <figure class="media comment-media" data-grok style="--cadrage:50% 50%;aspect-ratio:3 / 2">
+  <picture>
+    <img src="/assets/images/grok/carnet-croquis-1168.webp" srcset="/assets/images/grok/carnet-croquis-480.webp 480w, /assets/images/grok/carnet-croquis-640.webp 640w, /assets/images/grok/carnet-croquis-1168.webp 1168w" sizes="(max-width: 760px) 92vw, 46vw" alt="Carnet de croquis ouvert sur une page vierge, un crayon posé dans la reliure" width="1168" height="779" loading="lazy" decoding="async">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure>
+    <div>
+      <p class="surtitre">Comment ça se passe</p>
+      <h2 id="comment-titre" data-anime="lignes">Trois échanges, un dessin</h2>
+      <ol class="etapes" data-effet="crayon">
+        <li class="etape"><span class="etape-num" aria-hidden="true">1</span><div><h3>Vous écrivez</h3><span class="etape-trait" aria-hidden="true"></span><p>Par le formulaire ou par e-mail : votre projet, son usage, vos goûts.</p></div></li><li class="etape"><span class="etape-num" aria-hidden="true">2</span><div><h3>Séverine vous répond</h3><span class="etape-trait" aria-hidden="true"></span><p>Un échange direct avec l&#39;artiste, et ses deux portfolios pour choisir un style : animaux ou personnages dynamiques.</p></div></li><li class="etape"><span class="etape-num" aria-hidden="true">3</span><div><h3>Le dessin prend forme</h3><span class="etape-trait" aria-hidden="true"></span><p>Un dessin unique, selon vos goûts, dans l&#39;un de ses styles.</p></div></li>
+      </ol>
+    </div>
+  </div>
+</section>
+<section class="cadeaux fond-nuit" id="cadeaux" aria-labelledby="cadeaux-titre">
+  <div class="conteneur">
+    <div class="cadeaux-tete">
+      <div>
+        <p class="surtitre">Cadeaux d&#39;entreprise</p>
+        <h2 id="cadeaux-titre" data-anime="lignes">Des cadeaux fabriqués en France</h2>
+      </div>
+      <p>Pour les fins d&#39;année, un séminaire, remercier des partenaires ou accueillir de nouveaux salariés. Entreprises, collectivités et structures culturelles.</p>
+    </div>
+    <ul class="offres" data-effet="offres-depliees">
+      <li class="offre" style="--i:0">
+        <figure class="media offre-media" style="--cadrage:50% 72%;aspect-ratio:4 / 3">
+  <picture>
+    <img src="/assets/images/offre-10-1168.webp" srcset="/assets/images/offre-10-480.webp 480w, /assets/images/offre-10-640.webp 640w, /assets/images/offre-10-1168.webp 1168w" sizes="(max-width: 760px) 92vw, 30vw" alt="Sélection de l&#39;offre à 10 € : carte postale, cahier et enveloppe" width="1168" height="876" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <p class="offre-nom">Première offre</p>
+        <p class="offre-prix" data-prix>10 €</p>
+        <p class="offre-texte">Sélection d&#39;articles personnalisable, prix dégressif selon la quantité.</p>
+      </li><li class="offre" style="--i:1">
+        <figure class="media offre-media" style="--cadrage:50% 72%;aspect-ratio:4 / 3">
+  <picture>
+    <img src="/assets/images/offre-17-1168.webp" srcset="/assets/images/offre-17-480.webp 480w, /assets/images/offre-17-640.webp 640w, /assets/images/offre-17-1168.webp 1168w" sizes="(max-width: 760px) 92vw, 30vw" alt="Sélection de l&#39;offre à 17 € : cartes renard et tortue, carnet et notes" width="1168" height="876" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <p class="offre-nom">Deuxième offre</p>
+        <p class="offre-prix" data-prix>17 €</p>
+        <p class="offre-texte">Sélection d&#39;articles personnalisable, prix dégressif selon la quantité.</p>
+      </li><li class="offre" style="--i:2">
+        <figure class="media offre-media" style="--cadrage:50% 72%;aspect-ratio:4 / 3">
+  <picture>
+    <img src="/assets/images/offre-30-1168.webp" srcset="/assets/images/offre-30-480.webp 480w, /assets/images/offre-30-640.webp 640w, /assets/images/offre-30-1168.webp 1168w" sizes="(max-width: 760px) 92vw, 30vw" alt="Sélection de l&#39;offre à 30 € : carnets, cartes et notes adhésives" width="1168" height="876" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <p class="offre-nom">Troisième offre</p>
+        <p class="offre-prix" data-prix>30 €</p>
+        <p class="offre-texte">Sélection d&#39;articles personnalisable, prix dégressif selon la quantité.</p>
+      </li>
+    </ul>
+    <p class="cadeaux-finitions">Finitions : vernis sélectif, relief 3D, toucher peau de pêche. Illustré à la main, imprimé en petites séries.</p>
+    <p><a href="/contact?sujet=cadeaux" class="bouton" data-libelle="Contact">Demander une sélection</a></p>
+  </div>
+</section>
+<section class="revendeurs" id="revendeurs" aria-labelledby="rev-titre">
+  <div class="conteneur rev-grille">
+    <div>
+      <p class="surtitre">Revendeurs</p>
+      <h2 id="rev-titre" data-anime="lignes">Miroukou dans votre boutique</h2>
+      <p class="chapo">Librairie, papeterie ou boutique de créateurs : Séverine vous rend visite à Strasbourg ou dans l&#39;Eurométropole avec un échantillon de tous les articles, puis vous envoie une offre de prix par e-mail.</p>
+      <ul class="conditions" data-anime="cascade">
+        <li><h3>Dépôt-vente</h3><p>Un espace dans votre boutique, sous forme de dépôt-vente.</p></li><li><h3>Minimum 120 €</h3><p>Commande minimale de 120 € pour l&#39;achat.</p></li><li><h3>Livraison offerte dès 150 €</h3><p>En mains propres à Strasbourg quand c&#39;est possible ; ailleurs, en point relais ou en livraison standard.</p></li><li><h3>Paiement à réception</h3><p>Par virement ou par chèque, avec facture.</p></li>
+      </ul>
+      <p><a href="/contact?sujet=revendeur" class="bouton bouton--contour" data-libelle="Contact">Devenir revendeur</a></p>
+    </div>
+    <figure class="rev-visuel">
+      <figure class="media rev-media" data-anime="rideau" style="--cadrage:50% 50%;aspect-ratio:16 / 10">
+  <picture>
+    <img src="/assets/images/stand-expo-960.webp" srcset="/assets/images/stand-expo-480.webp 480w, /assets/images/stand-expo-640.webp 640w, /assets/images/stand-expo-960.webp 960w" sizes="(max-width: 760px) 92vw, 520px" alt="Le stand Miroukou en exposition-vente : cartes, carnets et badges sur une table" width="960" height="540" loading="lazy" decoding="async">
+  </picture>
+</figure>
+      <figcaption class="legende">Le stand Miroukou en exposition-vente.</figcaption>
+    </figure>
+  </div>
+</section>
+<section class="bande" aria-labelledby="mesure-fin-titre">
+  <div class="conteneur bande-grille bande-grille--nuit">
+    <div>
+      <h2 id="mesure-fin-titre" data-anime="lignes">Parlons-en ensemble</h2>
+      <p>Un échange direct et réactif avec Séverine, l&#39;artiste.</p>
+    </div>
+    <p><a href="/contact?sujet=dessin" class="bouton" data-libelle="Contact">Parler de mon projet</a></p>
+  </div>
+</section>
+</main>
+<footer class="pied" id="pied">
+  <div class="conteneur pied-grille">
+    <div class="pied-marque">
+      <img src="/assets/images/logo-clair.svg" alt="" width="112" height="55" loading="lazy">
+      <p class="pied-nom">Miroukou</p>
+      <p>Papeterie design et illustrations, dessinées à la main à Strasbourg et imprimées en France sur papier recyclé.</p>
+    </div>
+    <div>
+      <p class="pied-titre">Contact</p>
+      <p>Atelier à Strasbourg<br><a href="tel:+33650183813">06 50 18 38 13</a><br><a href="mailto:contact@miroukou.fr">contact@miroukou.fr</a></p>
+      <p>Miroukou est sur Facebook, Instagram, Pinterest et LinkedIn.</p>
+    </div>
+    <nav aria-label="Sommaire">
+      <p class="pied-titre">Sommaire</p>
+      <ul><li><a href="/" data-libelle="Accueil">Accueil</a></li><li><a href="/boutique" data-libelle="La boutique">La boutique</a></li><li><a href="/atelier" data-libelle="L&#39;atelier">L&#39;atelier</a></li><li><a href="/sur-mesure" data-libelle="Sur mesure et pros" aria-current="page">Sur mesure et pros</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li><li><a href="#haut" data-sans-transition>Retour en haut</a></li></ul>
+    </nav>
+    <div>
+      <p class="pied-titre">Suivre Miroukou</p>
+      <p>Lettre d&#39;information : 10 % sur votre première commande</p>
+      <p>Paiement par carte (Stripe) ou PayPal</p>
+    </div>
+  </div>
+  <div class="conteneur pied-bas">
+    <p>Mentions légales : à compléter · Politique de confidentialité : à compléter · Conditions générales de vente : à compléter</p>
+    <p>Maquette de démonstration : paiement, panier et formulaires sont simulés, rien n&#39;est envoyé.</p>
+    <p>© Miroukou, Séverine Vos</p>
+  </div>
+</footer>
+<div data-barre-fixe>
+  <a href="/boutique" class="bouton bouton--contour" data-libelle="La boutique">La boutique</a>
+  <button type="button" class="bouton panier-bouton panier-bouton--barre" data-panier-ouvrir data-envol-cible aria-controls="panier">Panier <span class="panier-compte" data-panier-compte>0</span></button>
+</div>
+<div class="panier" id="panier" data-panier role="dialog" aria-modal="true" aria-labelledby="panier-titre" data-recouvrement hidden>
+  <div class="panier-voile" data-panier-fermer></div>
+  <div class="panier-boite">
+    <div class="panier-tete"><h2 id="panier-titre">Votre panier</h2><button type="button" class="panier-fermer" data-panier-fermer>Fermer</button></div>
+    <div class="panier-corps" data-panier-corps></div>
+    <div class="panier-pied">
+      <p class="panier-offert" data-panier-offert>Marque-page Miroukou offert dès 15 € d&#39;achat</p>
+      <p class="panier-total"><span>Total des articles</span><strong data-panier-total>0,00 €</strong></p>
+      <p class="panier-livraison">Frais de port calculés à la commande · France métropolitaine et Belgique</p>
+      <button type="button" class="bouton panier-commander" data-panier-commander>Commander (simulation)</button>
+      <p class="panier-simule" data-panier-simule hidden tabindex="-1">Commande simulée : rien n&#39;a été envoyé ni payé. Sur le vrai site, le paiement se fait par carte (Stripe) ou par PayPal.</p>
+    </div>
+  </div>
+  <p class="visuellement-cache" aria-live="polite" data-panier-annonce></p>
+  <script type="application/json" data-panier-textes>{"vide":"Votre panier est vide : les carnets vous attendent.","retirer":"Retirer","ajoute":"ajouté au panier","offert":"Marque-page Miroukou offert dès 15 € d'achat","offertOk":"Le marque-page Miroukou est offert avec votre commande"}</script>
+</div>
+</body>
+</html>

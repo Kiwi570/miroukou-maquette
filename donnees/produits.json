@@ -1,0 +1,541 @@
+[
+ {
+  "id": "coffret-noel-inedits",
+  "nom": "Coffret de Noël (avec des inédits)",
+  "prix": 28.5,
+  "collection": "noel",
+  "type": "coffrets",
+  "image": "p-coffret-noel-inedits",
+  "avant": 31.5,
+  "alt": "Coffret de Noël avec des inédits"
+ },
+ {
+  "id": "coffret-noel-3",
+  "nom": "Coffret de Noël (3 articles)",
+  "prix": 17,
+  "collection": "noel",
+  "type": "coffrets",
+  "image": "p-coffret-noel-3",
+  "alt": "Coffret de Noël 3 articles"
+ },
+ {
+  "id": "coffret-carre-notes",
+  "nom": "Coffret carré « Les notes adhésives »",
+  "prix": 10,
+  "collection": "noel",
+  "type": "coffrets",
+  "image": "p-coffret-carre-notes",
+  "alt": "Coffret carré de notes adhésives"
+ },
+ {
+  "id": "grand-carnet-renard",
+  "nom": "Grand carnet Renard",
+  "prix": 14,
+  "collection": "art-nouveau",
+  "type": "carnets",
+  "image": "p-grand-carnet-renard",
+  "alt": "Grand carnet Renard"
+ },
+ {
+  "id": "grand-carnet-chouette",
+  "nom": "Grand carnet Chouette",
+  "prix": 14,
+  "collection": "art-nouveau",
+  "type": "carnets",
+  "image": "p-grand-carnet-chouette",
+  "alt": "Grand carnet Chouette"
+ },
+ {
+  "id": "grand-carnet-chat",
+  "nom": "Grand carnet Chat",
+  "prix": 14,
+  "collection": "art-nouveau",
+  "type": "carnets",
+  "image": "p-grand-carnet-chat",
+  "alt": "Grand carnet Chat, rose sur fond bleu nuit"
+ },
+ {
+  "id": "petit-carnet-renard",
+  "nom": "Petit carnet Renard (100 pages)",
+  "prix": 9.5,
+  "collection": "art-nouveau",
+  "type": "carnets",
+  "image": "p-petit-carnet-renard",
+  "alt": "Petit carnet Renard"
+ },
+ {
+  "id": "petit-carnet-chouette",
+  "nom": "Petit carnet Chouette",
+  "prix": 9.5,
+  "collection": "art-nouveau",
+  "type": "carnets",
+  "image": "p-petit-carnet-chouette",
+  "alt": "Petit carnet Chouette"
+ },
+ {
+  "id": "boite-5-renard",
+  "nom": "Boîte 5 articles Renard",
+  "prix": 30,
+  "collection": "art-nouveau",
+  "type": "coffrets",
+  "image": "p-boite-5-renard",
+  "alt": "Boîte 5 articles Renard : carnets, notes, carte et autocollant"
+ },
+ {
+  "id": "boite-5-chouette",
+  "nom": "Boîte 5 articles Chouette",
+  "prix": 30,
+  "collection": "art-nouveau",
+  "type": "coffrets",
+  "image": "p-boite-5-chouette",
+  "alt": "Boîte 5 articles Chouette"
+ },
+ {
+  "id": "boite-4-chat",
+  "nom": "Boîte 4 articles Chat",
+  "prix": 26.5,
+  "collection": "art-nouveau",
+  "type": "coffrets",
+  "image": "p-boite-4-chat",
+  "alt": "Boîte 4 articles Chat"
+ },
+ {
+  "id": "notes-fleur-sauvage",
+  "nom": "Notes adhésives Fleur sauvage (100 feuilles)",
+  "prix": 4,
+  "collection": "art-nouveau",
+  "type": "notes",
+  "image": "p-notes-fleur-sauvage",
+  "alt": "Bloc de notes adhésives Fleur sauvage",
+  "beaute": 3
+ },
+ {
+  "id": "cartes-art-nouveau",
+  "nom": "Lot de 3 cartes postales (chat, renard, chouette)",
+  "prix": 3,
+  "collection": "art-nouveau",
+  "type": "cartes",
+  "image": "p-cartes-art-nouveau",
+  "avant": 4,
+  "alt": "Lot de trois cartes postales Esprit Art Nouveau"
+ },
+ {
+  "id": "bo-renard",
+  "nom": "Boucles d'oreilles Renard",
+  "prix": 12,
+  "collection": "art-nouveau",
+  "type": "bijoux",
+  "image": "p-bo-renard",
+  "alt": "Boucles d'oreilles Renard"
+ },
+ {
+  "id": "bo-chouette",
+  "nom": "Boucles d'oreilles Chouette",
+  "prix": 12,
+  "collection": "art-nouveau",
+  "type": "bijoux",
+  "image": "p-bo-chouette",
+  "alt": "Boucles d'oreilles Chouette"
+ },
+ {
+  "id": "bo-lion",
+  "nom": "Boucles d'oreilles Tête de lion",
+  "prix": 12,
+  "collection": "art-nouveau",
+  "type": "bijoux",
+  "image": "p-bo-lion",
+  "alt": "Boucles d'oreilles Tête de lion"
+ },
+ {
+  "id": "autocollant-renard",
+  "nom": "Autocollant rond Renard",
+  "prix": 2.5,
+  "collection": "art-nouveau",
+  "type": "papeterie",
+  "image": "p-autocollant-renard",
+  "alt": "Autocollant rond Renard"
+ },
+ {
+  "id": "grand-carnet-seiches",
+  "nom": "Grand carnet Seiches",
+  "prix": 14,
+  "collection": "mer",
+  "type": "carnets",
+  "image": "p-grand-carnet-seiches",
+  "alt": "Grand carnet Seiches, bleu nuit, « Être libre »"
+ },
+ {
+  "id": "grand-carnet-poissons",
+  "nom": "Grand carnet Poissons",
+  "prix": 14,
+  "collection": "mer",
+  "type": "carnets",
+  "image": "p-grand-carnet-poissons",
+  "alt": "Grand carnet Poissons, « Nager en plein bonheur »"
+ },
+ {
+  "id": "petit-carnet-poissons",
+  "nom": "Petit carnet Poissons",
+  "prix": 9.5,
+  "collection": "mer",
+  "type": "carnets",
+  "image": "p-petit-carnet-poissons",
+  "alt": "Petit carnet Poissons"
+ },
+ {
+  "id": "cahier-raie-manta",
+  "nom": "Cahier Raie Manta",
+  "prix": 8.5,
+  "collection": "mer",
+  "type": "cahiers",
+  "image": "p-cahier-raie-manta",
+  "alt": "Cahier Raie Manta, « Ouvrir la voie »"
+ },
+ {
+  "id": "boite-4-seiches",
+  "nom": "Boîte 4 articles Seiches",
+  "prix": 26.5,
+  "collection": "mer",
+  "type": "coffrets",
+  "image": "p-boite-4-seiches",
+  "alt": "Boîte 4 articles Seiches"
+ },
+ {
+  "id": "boite-4-poissons",
+  "nom": "Boîte 4 articles Poissons",
+  "prix": 26.5,
+  "collection": "mer",
+  "type": "coffrets",
+  "image": "p-boite-4-poissons",
+  "alt": "Boîte 4 articles Poissons"
+ },
+ {
+  "id": "pochette-mouette",
+  "nom": "Pochette 3 articles Mouette",
+  "prix": 15,
+  "collection": "mer",
+  "type": "coffrets",
+  "image": "p-pochette-mouette",
+  "alt": "Pochette Mouette, « Réaliser ses rêves », éléments vernis en relief"
+ },
+ {
+  "id": "notes-pieuvre",
+  "nom": "Notes adhésives Pieuvre",
+  "prix": 4,
+  "collection": "mer",
+  "type": "notes",
+  "image": "p-notes-pieuvre",
+  "alt": "Bloc de notes adhésives Pieuvre, « Carpe Diem »"
+ },
+ {
+  "id": "carte-tortue",
+  "nom": "Carte postale vernie Tortue de mer",
+  "prix": 3,
+  "collection": "mer",
+  "type": "cartes",
+  "image": "p-carte-tortue",
+  "alt": "Carte postale vernie Tortue de mer, « Partir à l'aventure »"
+ },
+ {
+  "id": "carte-mouettes",
+  "nom": "Carte postale vernie Mouettes",
+  "prix": 3,
+  "collection": "mer",
+  "type": "cartes",
+  "image": "p-carte-mouettes",
+  "alt": "Carte postale vernie Mouettes"
+ },
+ {
+  "id": "bo-seiches",
+  "nom": "Boucles d'oreilles Seiches",
+  "prix": 12,
+  "collection": "mer",
+  "type": "bijoux",
+  "image": "p-bo-seiches",
+  "alt": "Boucles d'oreilles Seiches"
+ },
+ {
+  "id": "bo-tortue",
+  "nom": "Boucles d'oreilles Tortue de mer",
+  "prix": 12,
+  "collection": "mer",
+  "type": "bijoux",
+  "image": "p-bo-tortue",
+  "alt": "Boucles d'oreilles Tortue de mer"
+ },
+ {
+  "id": "petit-carnet-grive",
+  "nom": "Petit carnet Grive musicienne",
+  "prix": 9.5,
+  "collection": "oiseaux",
+  "type": "carnets",
+  "image": "p-petit-carnet-grive",
+  "alt": "Petit carnet Grive musicienne, rose"
+ },
+ {
+  "id": "cahier-mesange",
+  "nom": "Cahier Mésange bleue",
+  "prix": 8.5,
+  "collection": "oiseaux",
+  "type": "cahiers",
+  "image": "p-cahier-mesange",
+  "alt": "Cahier Mésange bleue, rouge corail"
+ },
+ {
+  "id": "cahier-rouge-gorge",
+  "nom": "Cahier Rouge-gorge",
+  "prix": 8.5,
+  "collection": "oiseaux",
+  "type": "cahiers",
+  "image": "p-cahier-rouge-gorge",
+  "alt": "Cahier Rouge-gorge, turquoise"
+ },
+ {
+  "id": "cahier-cigogne",
+  "nom": "Cahier Cigogne (fin de série)",
+  "prix": 8.5,
+  "collection": "oiseaux",
+  "type": "cahiers",
+  "image": "p-cahier-cigogne",
+  "alt": "Cahier Cigogne, bleu"
+ },
+ {
+  "id": "notes-cigogne",
+  "nom": "Notes adhésives Cigogne Alsace",
+  "prix": 4,
+  "collection": "oiseaux",
+  "type": "notes",
+  "image": "p-notes-cigogne",
+  "alt": "Notes adhésives Cigogne Alsace",
+  "beaute": 3
+ },
+ {
+  "id": "cartes-oiseaux",
+  "nom": "Lot de 3 cartes postales Oiseaux",
+  "prix": 7.5,
+  "collection": "oiseaux",
+  "type": "cartes",
+  "image": "p-cartes-oiseaux",
+  "alt": "Lot de trois cartes Oiseaux : cigogne, troglodyte, grimpereau"
+ },
+ {
+  "id": "carte-grimpereau",
+  "nom": "Carte postale vernie Grimpereau",
+  "prix": 3,
+  "collection": "oiseaux",
+  "type": "cartes",
+  "image": "p-carte-grimpereau",
+  "alt": "Carte postale vernie Grimpereau"
+ },
+ {
+  "id": "carte-troglodyte",
+  "nom": "Carte postale vernie Troglodyte",
+  "prix": 3,
+  "collection": "oiseaux",
+  "type": "cartes",
+  "image": "p-carte-troglodyte",
+  "alt": "Carte postale vernie Troglodyte mignon"
+ },
+ {
+  "id": "planche-hibou",
+  "nom": "Planche à colorier Hibou Grand Duc (édition limitée)",
+  "prix": 9,
+  "collection": "oiseaux",
+  "type": "papeterie",
+  "image": "p-planche-hibou",
+  "alt": "Planche à colorier Hibou Grand Duc",
+  "beaute": 3
+ },
+ {
+  "id": "bo-mesange",
+  "nom": "Boucles d'oreilles Mésange",
+  "prix": 12,
+  "collection": "oiseaux",
+  "type": "bijoux",
+  "image": "p-bo-mesange",
+  "alt": "Boucles d'oreilles Mésange"
+ },
+ {
+  "id": "bo-rouge-gorge",
+  "nom": "Boucles d'oreilles Rouge-gorge",
+  "prix": 12,
+  "collection": "oiseaux",
+  "type": "bijoux",
+  "image": "p-bo-rouge-gorge",
+  "alt": "Boucles d'oreilles Rouge-gorge"
+ },
+ {
+  "id": "bo-troglodyte",
+  "nom": "Boucles d'oreilles Troglodyte mignon",
+  "prix": 15,
+  "collection": "oiseaux",
+  "type": "bijoux",
+  "image": "p-bo-troglodyte",
+  "rupture": true,
+  "alt": "Boucles d'oreilles Troglodyte mignon"
+ },
+ {
+  "id": "badge-siamois",
+  "nom": "Badge Siamois",
+  "prix": 3,
+  "collection": "trombinoscope",
+  "type": "badges",
+  "image": "p-badge-siamois",
+  "alt": "Badge Siamois"
+ },
+ {
+  "id": "badge-shiba",
+  "nom": "Badge Shiba",
+  "prix": 3,
+  "collection": "trombinoscope",
+  "type": "badges",
+  "image": "p-badge-shiba",
+  "alt": "Badge Shiba"
+ },
+ {
+  "id": "badge-teckel",
+  "nom": "Badge Teckel",
+  "prix": 3,
+  "collection": "trombinoscope",
+  "type": "badges",
+  "image": "p-badge-teckel",
+  "alt": "Badge Teckel"
+ },
+ {
+  "id": "badge-labrador",
+  "nom": "Badge Labrador",
+  "prix": 3,
+  "collection": "trombinoscope",
+  "type": "badges",
+  "image": "p-badge-labrador",
+  "alt": "Badge Labrador"
+ },
+ {
+  "id": "badge-chat-noir",
+  "nom": "Badge Chat noir",
+  "prix": 3,
+  "collection": "trombinoscope",
+  "type": "badges",
+  "image": "p-badge-chat-noir",
+  "alt": "Badge Chat noir"
+ },
+ {
+  "id": "badge-chartreux",
+  "nom": "Badge Chartreux",
+  "prix": 3,
+  "collection": "trombinoscope",
+  "type": "badges",
+  "image": "p-badge-chartreux",
+  "alt": "Badge Chartreux"
+ },
+ {
+  "id": "badge-ecaille",
+  "nom": "Badge Écaille de tortue",
+  "prix": 3,
+  "collection": "trombinoscope",
+  "type": "badges",
+  "image": "p-badge-ecaille",
+  "alt": "Badge Écaille de tortue"
+ },
+ {
+  "id": "broches-minous",
+  "nom": "Série de 4 broches « Les Minous »",
+  "prix": 10,
+  "collection": "trombinoscope",
+  "type": "badges",
+  "image": "p-broches-minous",
+  "alt": "Série de quatre broches Les Minous"
+ },
+ {
+  "id": "broches-toutous",
+  "nom": "Série de 4 broches « Les toutous »",
+  "prix": 10,
+  "collection": "trombinoscope",
+  "type": "badges",
+  "image": "p-broches-toutous",
+  "alt": "Série de quatre broches Les toutous"
+ },
+ {
+  "id": "duo-basset",
+  "nom": "Duo boucles d'oreilles et badge Basset",
+  "prix": 15,
+  "collection": "trombinoscope",
+  "type": "bijoux",
+  "image": "p-duo-basset",
+  "alt": "Duo boucles d'oreilles et badge Basset"
+ },
+ {
+  "id": "duo-bouledogue",
+  "nom": "Duo boucles d'oreilles et badge Bouledogue",
+  "prix": 15,
+  "collection": "trombinoscope",
+  "type": "bijoux",
+  "image": "p-duo-bouledogue",
+  "alt": "Duo boucles d'oreilles et badge Bouledogue"
+ },
+ {
+  "id": "petit-carnet-minous",
+  "nom": "Petit carnet « Les minous »",
+  "prix": 9.5,
+  "collection": "trombinoscope",
+  "type": "carnets",
+  "image": "p-petit-carnet-minous",
+  "alt": "Petit carnet Les minous"
+ },
+ {
+  "id": "bo-teckel",
+  "nom": "Boucles d'oreilles Chien teckel",
+  "prix": 12,
+  "collection": "trombinoscope",
+  "type": "bijoux",
+  "image": "p-bo-teckel",
+  "rupture": true,
+  "alt": "Boucles d'oreilles Chien teckel"
+ },
+ {
+  "id": "cahier-miroukou",
+  "nom": "Cahier chat Miroukou",
+  "prix": 8.5,
+  "collection": "miroukou",
+  "type": "cahiers",
+  "image": "p-cahier-miroukou",
+  "alt": "Cahier chat Miroukou"
+ },
+ {
+  "id": "marque-page-miroukou",
+  "nom": "Marque-page chat Miroukou",
+  "prix": 2.5,
+  "collection": "miroukou",
+  "type": "papeterie",
+  "image": "p-marque-page-miroukou",
+  "alt": "Marque-page recto verso chat Miroukou"
+ },
+ {
+  "id": "bo-miroukou",
+  "nom": "Boucles d'oreilles chat Miroukou",
+  "prix": 12,
+  "collection": "miroukou",
+  "type": "bijoux",
+  "image": "p-bo-miroukou",
+  "alt": "Boucles d'oreilles chat Miroukou"
+ },
+ {
+  "id": "stylo",
+  "nom": "Stylo Miroukou",
+  "prix": 2,
+  "collection": "hors",
+  "type": "papeterie",
+  "image": "p-stylo",
+  "alt": "Stylos Miroukou de plusieurs couleurs"
+ },
+ {
+  "id": "livre-humains",
+  "nom": "Livre « Les humains et nous »",
+  "prix": 12,
+  "collection": "hors",
+  "type": "livre",
+  "image": "p-livre-humains",
+  "alt": "Livre de fables Les humains et nous",
+  "beaute": 3
+ }
+]

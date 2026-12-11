@@ -1,0 +1,1069 @@
+<!doctype html>
+<html lang="fr" data-v="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>La boutique Miroukou : carnets, cartes, badges et coffrets</title>
+<meta name="description" content="Plus de 60 articles de papeterie illustrée en cinq collections, de 2 € à 30 €, livrés en France et en Belgique.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://miroukou-maquette.vercel.app/boutique">
+<style>:root{--fond:#F8F6F1;--texte:#1E2447;--voile-fond:#1E2447;--ouverture-fond:#1E2447;--menu-fond:#1E2447}:root { --entete-h: 72px; --barres-h: 0px; } html { background: var(--fond); color: var(--texte); scrollbar-gutter: stable; } body { margin: 0; background: var(--fond); } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime] { opacity: 0; } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime].vu { opacity: 1; } [data-voile] { position: fixed; inset: 0; z-index: 900; background: var(--voile-fond); transform: translateY(100%); visibility: hidden; pointer-events: none; } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) [data-voile] { transform: none; visibility: visible; } html.secours [data-voile] { visibility: hidden !important; } .ouverture-panneau { position: fixed; inset: 0; z-index: 850; display: none; place-content: center; justify-items: center; background: var(--ouverture-fond, var(--voile-fond)); color: var(--fond); text-align: center; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) .ouverture-panneau { display: grid; } html.defilement-bloque, html.defilement-bloque body, html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie), html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) body, html[data-arrivee="voile"]:not(.voile-leve):not(.secours), html[data-arrivee="voile"]:not(.voile-leve):not(.secours) body { overflow: hidden; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) { background-color: var(--ouverture-fond, var(--voile-fond)); } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) { background-color: var(--voile-fond); }</style>
+<script>(function () {
+var d = document.documentElement, ss = null, ls = null;
+try { ss = window.sessionStorage; ls = window.localStorage; } catch (e) {}
+d.classList.add('js');
+var nav = performance.getEntriesByType ? performance.getEntriesByType('navigation')[0] : null;
+var type = nav ? nav.type : 'navigate';
+var depart = null;
+try { depart = JSON.parse(ss.getItem('socle:depart') || 'null'); ss.removeItem('socle:depart'); } catch (e) {}
+if (depart && !(Date.now() - depart.t < 15000)) depart = null;
+var mode = type === 'back_forward' ? 'retour' : type === 'reload' ? 'intro' : depart ? 'voile' : 'intro';
+d.setAttribute('data-arrivee', mode);
+if (mode === 'voile' && depart.couleur) d.style.setProperty('--voile-fond', depart.couleur);
+if (type === 'reload' && 'scrollRestoration' in history) {
+history.scrollRestoration = 'manual';
+}
+try {
+var choisie = ls && ls.getItem('socle:langue');
+var langue = (d.lang || '').slice(0, 2);
+if (choisie && choisie !== langue && type === 'navigate' && !depart) {
+var alt = document.querySelector('link[rel="alternate"][hreflang="' + choisie + '"]');
+if (alt) location.replace(new URL(alt.href).pathname + location.search + location.hash);
+}
+} catch (e) {}
+setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('secours'); }, 2000);
+})();</script>
+<link rel="preload" href="/assets/polices/sorts-mill-goudy-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/polices/nunito-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/socle.css?v=1">
+<link rel="stylesheet" href="/assets/css/site.css?v=1">
+<style>@font-face{font-family:'Sorts Mill Goudy';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Nunito Sans';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Goudy secours';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Nunito secours';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}</style>
+<link rel="modulepreload" href="/assets/js/site.js?v=1">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<script src="/assets/vendor/gsap.min.js" defer></script>
+<script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
+<script src="/assets/vendor/SplitText.min.js" defer></script>
+<script type="module" src="/assets/js/site.js?v=1"></script>
+<meta name="theme-color" content="#F8F6F1">
+<link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Miroukou">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="La boutique Miroukou : carnets, cartes, badges et coffrets">
+<meta property="og:description" content="Plus de 60 articles de papeterie illustrée en cinq collections, de 2 € à 30 €, livrés en France et en Belgique.">
+<meta property="og:url" content="https://miroukou-maquette.vercel.app/boutique">
+<meta property="og:image" content="https://miroukou-maquette.vercel.app/assets/partage/boutique-fr.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="La boutique Miroukou : carnets illustrés en éventail">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Store","name":"Miroukou","url":"https://miroukou-maquette.vercel.app/","telephone":"+33650183813","email":"contact@miroukou.fr","founder":{"@type":"Person","name":"Séverine Vos"},"foundingDate":"2020-11","address":{"@type":"PostalAddress","addressLocality":"Strasbourg","postalCode":"67000","addressCountry":"FR"},"description":"Marque française de papeterie design et d'illustrations : carnets, cahiers, cartes postales, notes adhésives, badges et bijoux illustrés à la main par Séverine Vos, imprimés en France sur papier recyclé.","sameAs":[]}</script>
+</head>
+<body id="haut">
+<div data-voile data-forme="rideau" aria-hidden="true"><div class="voile-contenu"><img src="/assets/images/logo-clair.svg" alt="" width="112" height="55"><span data-voile-libelle>La boutique</span></div></div>
+<div class="ouverture-panneau" data-ouverture aria-hidden="true">
+  <img class="ouverture-logo" src="/assets/images/logo-clair.svg" alt="" width="160" height="78" data-ouverture-objet>
+  <p class="ouverture-nom">Miroukou</p>
+  <span class="ouverture-trait"></span>
+  <p class="ouverture-ligne">Papeterie illustrée, faite à Strasbourg</p>
+</div>
+<a class="evitement" href="#contenu">Aller au contenu</a>
+<header data-entete>
+  <div class="entete-rangee">
+    <a class="entete-logo" href="/" aria-label="Miroukou" data-libelle="Accueil">
+      <img src="/assets/images/logo.svg" alt="" width="164" height="30">
+    </a>
+    <nav data-nav aria-label="Navigation principale">
+      <ul><li><a href="/boutique" data-libelle="La boutique" aria-current="page">La boutique</a></li><li><a href="/atelier" data-libelle="L&#39;atelier">L&#39;atelier</a></li><li><a href="/sur-mesure" data-libelle="Sur mesure et pros">Sur mesure et pros</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li></ul>
+    </nav>
+    <div class="entete-actions">
+      <button type="button" class="panier-bouton" data-panier-ouvrir data-envol-cible aria-controls="panier"><span class="panier-libelle">Panier</span><span class="panier-compte" data-panier-compte>0</span></button>
+      <button type="button" data-menu-bouton aria-controls="menu" aria-expanded="false" data-libelle-ouvrir="Menu" data-libelle-fermer="Fermer"><span data-libelle-bouton>Menu</span></button>
+      <a class="menu-sansjs" href="#menu" data-menu-lien>Menu</a>
+    </div>
+  </div>
+</header>
+<script>/* Avant le premier affichage : rangées de la navigation (même règle que ajusterNav dans assets/js/socle/entete.js)
+   et hauteur réelle de l'en-tête, pour que rien ne saute quand le JavaScript du site prend la main. */
+(function () {
+  var h = document.documentElement, u = document.querySelector('[data-nav] ul'), e = document.querySelector('[data-entete]');
+  if (u) {
+    var deborde = function () { return u.scrollWidth > u.clientWidth + 1; }, c = deborde();
+    if (c && window.matchMedia('(min-width: 900px)').matches) {
+      h.classList.add('nav-deux-rangees'); c = deborde();
+      if (c) { h.classList.add('nav-deux-lignes'); var a = u.querySelector('a'); c = !a || u.getBoundingClientRect().height > a.getBoundingClientRect().height * 2.5; }
+      if (c) h.classList.remove('nav-deux-rangees', 'nav-deux-lignes');
+    }
+    if (c) h.classList.add('nav-compacte');
+  }
+  if (e) h.style.setProperty('--entete-h', Math.round(e.getBoundingClientRect().height) + 'px');
+})();</script>
+<span id="menu-ferme" aria-hidden="true"></span>
+<div id="menu" data-menu role="dialog" aria-modal="true" aria-label="Menu">
+  <p class="menu-sansjs-fermer"><a href="#menu-ferme">Fermer</a></p>
+  <ul><li style="--i:0"><a href="/" class="menu-lien" data-libelle="Accueil">Accueil</a></li><li style="--i:1"><a href="/boutique" class="menu-lien" data-libelle="La boutique" aria-current="page">La boutique</a></li><li style="--i:2"><a href="/atelier" class="menu-lien" data-libelle="L&#39;atelier">L&#39;atelier</a></li><li style="--i:3"><a href="/sur-mesure" class="menu-lien" data-libelle="Sur mesure et pros">Sur mesure et pros</a></li><li style="--i:4"><a href="/contact" class="menu-lien" data-libelle="Contact">Contact</a></li></ul>
+  <p class="menu-contact"><a href="tel:+33650183813">06 50 18 38 13</a> · <a href="mailto:contact@miroukou.fr">contact@miroukou.fr</a></p>
+</div>
+<main id="contenu" tabindex="-1">
+<section class="boutique-ouv ecran ouv" id="debut" aria-labelledby="boutique-titre">
+  <div class="conteneur boutique-ouv-grille">
+    <div class="boutique-ouv-texte">
+      <p class="surtitre" data-ouv>La boutique</p>
+      <h1 id="boutique-titre" data-ouv>Cinq collections, plus de 60 articles</h1>
+      <p class="chapo masque-ecran-bas" data-ouv>Des carnets aux boucles d&#39;oreilles, tout est dessiné par Séverine. Prix TTC, livraison en France et en Belgique.</p>
+      <p class="boutique-ouv-actions" data-ouv>
+        <a class="bouton" href="#articles" data-action-principale data-sans-transition>Voir les articles</a>
+        <span class="boutique-info" data-info-cle>De 2,00 € à 30,00 € · marque-page offert dès 15 €</span>
+      </p>
+    </div>
+    <div class="eventail" data-effet="eventail-boutique" aria-hidden="true">
+      <div class="eventail-carnet" style="--i:0"><figure class="media " data-prioritaire style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/p-grand-carnet-chouette-640.webp" srcset="/assets/images/p-grand-carnet-chouette-320.webp 320w, /assets/images/p-grand-carnet-chouette-640.webp 640w" sizes="(max-width: 760px) 40vw, 22vw" alt="" width="640" height="640" fetchpriority="high" loading="eager" decoding="sync">
+  </picture>
+</figure></div><div class="eventail-carnet" style="--i:1" data-iris-centre><figure class="media " data-prioritaire style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/p-grand-carnet-renard-640.webp" srcset="/assets/images/p-grand-carnet-renard-320.webp 320w, /assets/images/p-grand-carnet-renard-640.webp 640w" sizes="(max-width: 760px) 40vw, 22vw" alt="" width="640" height="640" fetchpriority="high" loading="eager" decoding="sync">
+  </picture>
+</figure></div><div class="eventail-carnet" style="--i:2"><figure class="media " data-prioritaire style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/p-grand-carnet-poissons-640.webp" srcset="/assets/images/p-grand-carnet-poissons-320.webp 320w, /assets/images/p-grand-carnet-poissons-640.webp 640w" sizes="(max-width: 760px) 40vw, 22vw" alt="" width="640" height="640" fetchpriority="high" loading="eager" decoding="sync">
+  </picture>
+</figure></div>
+    </div>
+  </div>
+</section>
+<section class="articles" id="articles" aria-labelledby="articles-titre">
+  <div class="filtres" data-filtres>
+    <div class="conteneur filtres-rangee">
+      <h2 id="articles-titre" class="visuellement-cache">Cinq collections, plus de 60 articles</h2>
+      <div class="filtres-groupe" role="group" aria-label="Collection">
+        <button type="button" class="filtre" data-filtre-coll="tout" aria-pressed="true">Tout</button>
+        <button type="button" class="filtre" data-filtre-coll="noel" aria-pressed="false">Noël</button><button type="button" class="filtre" data-filtre-coll="art-nouveau" aria-pressed="false">Esprit Art Nouveau</button><button type="button" class="filtre" data-filtre-coll="mer" aria-pressed="false">Mer</button><button type="button" class="filtre" data-filtre-coll="oiseaux" aria-pressed="false">Les oiseaux</button><button type="button" class="filtre" data-filtre-coll="trombinoscope" aria-pressed="false">Trombinoscope</button><button type="button" class="filtre" data-filtre-coll="miroukou" aria-pressed="false">Miroukou</button><button type="button" class="filtre" data-filtre-coll="hors" aria-pressed="false">Hors collection</button>
+      </div>
+      <div class="filtres-type">
+        <label for="filtre-type">Article</label>
+        <select id="filtre-type" data-filtre-type>
+          <option value="tout">Tout</option>
+          <option value="carnets">Carnets</option><option value="cahiers">Cahiers</option><option value="cartes">Cartes postales</option><option value="notes">Notes adhésives</option><option value="coffrets">Coffrets et boîtes</option><option value="badges">Badges</option><option value="bijoux">Boucles d&#39;oreilles</option><option value="papeterie">Petite papeterie</option><option value="livre">Livre</option>
+        </select>
+      </div>
+      <p class="filtres-compte" aria-live="polite"><strong data-compte>59</strong> articles</p>
+    </div>
+  </div>
+  <div class="conteneur">
+    <ul class="grille-produits" data-anime="cascade" data-grille>
+      <li data-collection="noel" data-type="coffrets"><article class="produit" data-produit="coffret-noel-inedits" data-collection="noel" data-type="coffrets" data-envol-carte>
+  <div class="produit-visuel">
+    <figure class="media produit-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/p-coffret-noel-inedits-640.webp" srcset="/assets/images/p-coffret-noel-inedits-320.webp 320w, /assets/images/p-coffret-noel-inedits-640.webp 640w" sizes="(max-width: 760px) 46vw, 22vw" alt="Coffret de Noël avec des inédits" width="640" height="640" loading="lazy" decoding="async">
+  </picture>
+</figure>
+    <span class="produit-etiquette">-10 %</span>
+  </div>
+  <h3 class="produit-nom">Coffret de Noël (avec des inédits)</h3>
+  <p class="produit-coll">Noël</p>
+  <p class="produit-bas">
+    <span class="produit-prix" data-prix>28,50 € <s><span class="visuellement-cache">au lieu de </span>31,50 €</s></span>
+    <button type="button" class="bouton-ajout" data-ajouter="coffret-noel-inedits" data-nom="Coffret de Noël (avec des inédits)" data-prix="28.5" data-image="/assets/images/p-coffret-noel-inedits-320.webp" aria-label="Ajouter : Coffret de Noël (avec des inédits)">Ajouter</button>
+  </p>
+</article></li><li data-collection="noel" data-type="coffrets"><article class="produit" data-produit="coffret-noel-3" data-collection="noel" data-type="coffrets" data-envol-carte>
+  <div class="produit-visuel">
+    <figure class="media produit-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/p-coffret-noel-3-640.webp" srcset="/assets/images/p-coffret-noel-3-320.webp 320w, /assets/images/p-coffret-noel-3-640.webp 640w" sizes="(max-width: 760px) 46vw, 22vw" alt="Coffret de Noël 3 articles" width="640" height="640" loading="lazy" decoding="async">
+  </picture>
+</figure>
+  </div>
+  <h3 class="produit-nom">Coffret de Noël (3 articles)</h3>
+  <p class="produit-coll">Noël</p>
+  <p class="produit-bas">
+    <span class="produit-prix" data-prix>17,00 €</span>
+    <button type="button" class="bouton-ajout" data-ajouter="coffret-noel-3" data-nom="Coffret de Noël (3 articles)" data-prix="17" data-image="/assets/images/p-coffret-noel-3-320.webp" aria-label="Ajouter : Coffret de Noël (3 articles)">Ajouter</button>
+  </p>
+</article></li><li data-collection="noel" data-type="coffrets"><article class="produit" data-produit="coffret-carre-notes" data-collection="noel" data-type="coffrets" data-envol-carte>
+  <div class="produit-visuel">
+    <figure class="media produit-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/p-coffret-carre-notes-640.webp" srcset="/assets/images/p-coffret-carre-notes-320.webp 320w, /assets/images/p-coffret-carre-notes-640.webp 640w" sizes="(max-width: 760px) 46vw, 22vw" alt="Coffret carré de notes adhésives" width="640" height="640" loading="lazy" decoding="async">
+  </picture>
+</figure>
+  </div>
+  <h3 class="produit-nom">Coffret carré « Les notes adhésives »</h3>
+  <p class="produit-coll">Noël</p>
+  <p class="produit-bas">
+    <span class="produit-prix" data-prix>10,00 €</span>
+    <button type="button" class="bouton-ajout" data-ajouter="coffret-carre-notes" data-nom="Coffret carré « Les notes adhésives »" data-prix="10" data-image="/assets/images/p-coffret-carre-notes-320.webp" aria-label="Ajouter : Coffret carré « Les notes adhésives »">Ajouter</button>
+  </p>
+</article></li><li data-collection="art-nouveau" data-type="carnets"><article class="produit" data-produit="grand-carnet-renard" data-collection="art-nouveau" data-type="carnets" data-envol-carte>
+  <div class="produit-visuel">
+    <figure class="media produit-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/p-grand-carnet-renard-640.webp" srcset="/assets/images/p-grand-carnet-renard-320.webp 320w, /assets/images/p-grand-carnet-renard-640.webp 640w" sizes="(max-width: 760px) 46vw, 22vw" alt="Grand carnet Renard" width="640" height="640" loading="lazy" decoding="async">
+  </picture>
+</figure>
+  </div>
+  <h3 class="produit-nom">Grand carnet Renard</h3>
+  <p class="produit-coll">Esprit Art Nouveau</p>
+  <p class="produit-bas">
+    <span class="produit-prix" data-prix>14,00 €</span>
+    <button type="button" class="bouton-ajout" data-ajouter="grand-carnet-renard" data-nom="Grand carnet Renard" data-prix="14" data-image="/assets/images/p-grand-carnet-renard-320.webp" aria-label="Ajouter : Grand carnet Renard">Ajouter</button>
+  </p>
+</article></li><li data-collection="art-nouveau" data-type="carnets"><article class="produit" data-produit="grand-carnet-chouette" data-collection="art-nouveau" data-type="carnets" data-envol-carte>
+  <div class="produit-visuel">
+    <figure class="media produit-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/p-grand-carnet-chouette-640.webp" srcset="/assets/images/p-grand-carnet-chouette-320.webp 320w, /assets/images/p-grand-carnet-chouette-640.webp 640w" sizes="(max-width: 760px) 46vw, 22vw" alt="Grand carnet Chouette" width="640" height="640" loading="lazy" decoding="async">
+  </picture>
+</figure>
+  </div>
+  <h3 class="produit-nom">Grand carnet Chouette</h3>
+  <p class="produit-coll">Esprit Art Nouveau</p>
+  <p class="produit-bas">
+    <span class="produit-prix" data-prix>14,00 €</span>
+    <button type="button" class="bouton-ajout" data-ajouter="grand-carnet-chouette" data-nom="Grand carnet Chouette" data-prix="14" data-image="/assets/images/p-grand-carnet-chouette-320.webp" aria-label="Ajouter : Grand carnet Chouette">Ajouter</button>
+  </p>
+</article></li><li data-collection="art-nouveau" data-type="carnets"><article class="produit" data-produit="grand-carnet-chat" data-collection="art-nouveau" data-type="carnets" data-envol-carte>
+  <div class="produit-visuel">
+    <figure class="media produit-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/p-grand-carnet-chat-640.webp" srcset="/assets/images/p-grand-carnet-chat-320.webp 320w, /assets/images/p-grand-carnet-chat-640.webp 640w" sizes="(max-width: 760px) 46vw, 22vw" alt="Grand carnet Chat, rose sur fond bleu nuit" width="640" height="640" loading="lazy" decoding="async">
+  </picture>
+</figure>
+  </div>
+  <h3 class="produit-nom">Grand carnet Chat</h3>
+  <p class="produit-coll">Esprit Art Nouveau</p>
+  <p class="produit-bas">
+    <span class="produit-prix" data-prix>14,00 €</span>
+    <button type="button" class="bouton-ajout" data-ajouter="grand-carnet-chat" data-nom="Grand carnet Chat" data-prix="14" data-image="/assets/images/p-grand-carnet-chat-320.webp" aria-label="Ajouter : Grand carnet Chat">Ajouter</button>
+  </p>
+</article></li><li data-collection="art-nouveau" data-type="carnets"><article class="produit" data-produit="petit-carnet-renard" data-collection="art-nouveau" data-type="carnets" data-envol-carte>
+  <div class="produit-visuel">
+    <figure class="media produit-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/p-petit-carnet-renard-640.webp" srcset="/assets/images/p-petit-carnet-renard-320.webp 320w, /assets/images/p-petit-carnet-renard-640.webp 640w" sizes="(max-width: 760px) 46vw, 22vw" alt="Petit carnet Renard" width="640" height="640" loading="lazy" decoding="async">
+  </picture>
+</figure>
+  </div>
+  <h3 class="produit-nom">Petit carnet Renard (100 pages)</h3>
+  <p class="produit-coll">Esprit Art Nouveau</p>
+  <p class="produit-bas">
+    <span class="produit-prix" data-prix>9,50 €</span>
+    <button type="button" class="bouton-ajout" data-ajouter="petit-carnet-renard" data-nom="Petit carnet Renard (100 pages)" data-prix="9.5" data-image="/assets/images/p-petit-carnet-renard-320.webp" aria-label="Ajouter : Petit carnet Renard (100 pages)">Ajouter</button>
+  </p>
+</article></li><li data-collection="art-nouveau" data-type="carnets"><article class="produit" data-produit="petit-carnet-chouette" data-collection="art-nouveau" data-type="carnets" data-envol-carte>
+  <div class="produit-visuel">
+    <figure class="media produit-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/p-petit-carnet-chouette-640.webp" srcset="/assets/images/p-petit-carnet-chouette-320.webp 320w, /assets/images/p-petit-carnet-chouette-640.webp 640w" sizes="(max-width: 760px) 46vw, 22vw" alt="Petit carnet Chouette" width="640" height="640" loading="lazy" decoding="async">
+  </picture>
+</figure>
+  </div>
+  <h3 class="produit-nom">Petit carnet Chouette</h3>
+  <p class="produit-coll">Esprit Art Nouveau</p>
+  <p class="produit-bas">
+    <span class="produit-prix" data-prix>9,50 €</span>
+    <button type="button" class="bouton-ajout" data-ajouter="petit-carnet-chouette" data-nom="Petit carnet Chouette" data-prix="9.5" data-image="/assets/images/p-petit-carnet-chouette-320.webp" aria-label="Ajouter : Petit carnet Chouette">Ajouter</button>
+  </p>
+</article></li><li data-collection="art-nouveau" data-type="coffrets"><article class="produit" data-produit="boite-5-renard" data-collection="art-nouveau" data-type="coffrets" data-envol-carte>
+  <div class="produit-visuel">
+    <figure class="media produit-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/p-boite-5-renard-640.webp" srcset="/assets/images/p-boite-5-renard-320.webp 320w, /assets/images/p-boite-5-renard-640.webp 640w" sizes="(max-width: 760px) 46vw, 22vw" alt="Boîte 5 articles Renard : carnets, notes, carte et autocollant" width="640" height="640" loading="lazy" decoding="async">
+  </picture>
+</figure>
+  </div>
+  <h3 class="produit-nom">Boîte 5 articles Renard</h3>
+  <p class="produit-coll">Esprit Art Nouveau</p>
+  <p class="produit-bas">
+    <span class="produit-prix" data-prix>30,00 €</span>
+    <button type="button" class="bouton-ajout" data-ajouter="boite-5-renard" data-nom="Boîte 5 articles Renard" data-prix="30" data-image="/assets/images/p-boite-5-renard-320.webp" aria-label="Ajouter : Boîte 5 articles Renard">Ajouter</button>
+  </p>
+</article></li><li data-collection="art-nouveau" data-type="coffrets"><article class="produit" data-produit="boite-5-chouette" data-collection="art-nouveau" data-type="coffrets" data-envol-carte>
+  <div class="produit-visuel">
+    <figure class="media produit-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/p-boite-5-chouette-640.webp" srcset="/assets/images/p-boite-5-chouette-320.webp 320w, /assets/images/p-boite-5-chouette-640.webp 640w" sizes="(max-width: 760px) 46vw, 22vw" alt="Boîte 5 articles Chouette" width="640" height="640" loading="lazy" decoding="async">
+  </picture>
+</figure>
+  </div>
+  <h3 class="produit-nom">Boîte 5 articles Chouette</h3>
+  <p class="produit-coll">Esprit Art Nouveau</p>
+  <p class="produit-bas">
+    <span class="produit-prix" data-prix>30,00 €</span>
+    <button type="button" class="bouton-ajout" data-ajouter="boite-5-chouette" data-nom="Boîte 5 articles Chouette" data-prix="30" data-image="/assets/images/p-boite-5-chouette-320.webp" aria-label="Ajouter : Boîte 5 articles Chouette">Ajouter</button>
+  </p>
+</article></li><li data-collection="art-nouveau" data-type="coffrets"><article class="produit" data-produit="boite-4-chat" data-collection="art-nouveau" data-type="coffrets" data-envol-carte>
+  <div class="produit-visuel">
+    <figure class="media produit-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/p-boite-4-chat-640.webp" srcset="/assets/images/p-boite-4-chat-320.webp 320w, /assets/images/p-boite-4-chat-640.webp 640w" sizes="(max-width: 760px) 46vw, 22vw" alt="Boîte 4 articles Chat" width="640" height="640" loading="lazy" decoding="async">
+  </picture>
+</figure>
+  </div>
+  <h3 class="produit-nom">Boîte 4 articles Chat</h3>
+  <p class="produit-coll">Esprit Art Nouveau</p>
+  <p class="produit-bas">
+    <span class="produit-prix" data-prix>26,50 €</span>
+    <button type="button" class="bouton-ajout" data-ajouter="boite-4-chat" data-nom="Boîte 4 articles Chat" data-prix="26.5" data-image="/assets/images/p-boite-4-chat-320.webp" aria-label="Ajouter : Boîte 4 articles Chat">Ajouter</button>
+  </p>
+</article></li><li data-collection="art-nouveau" data-type="notes"><article class="produit" data-produit="notes-fleur-sauvage" data-collection="art-nouveau" data-type="notes" data-envol-carte>
+  <div class="produit-visuel">
+    <figure class="media produit-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/p-notes-fleur-sauvage-640.webp" srcset="/assets/images/p-notes-fleur-sauvage-320.webp 320w, /assets/images/p-notes-fleur-sauvage-640.webp 640w" sizes="(max-width: 760px) 46vw, 22vw" alt="Bloc de notes adhésives Fleur sauvage" width="640" height="640" loading="lazy" decoding="async">
+  </picture>
+</figure>
+  </div>
+  <h3 class="produit-nom">Notes adhésives Fleur sauvage (100 feuilles)</h3>
+  <p class="produit-coll">Esprit Art Nouveau</p>
+  <p class="produit-bas">
+    <span class="produit-prix" data-prix>4,00 €</span>
+    <button type="button" class="bouton-ajout" data-ajouter="notes-fleur-sauvage" data-nom="Notes adhésives Fleur sauvage (100 feuilles)" data-prix="4" data-image="/assets/images/p-notes-fleur-sauvage-320.webp" aria-label="Ajouter : Notes adhésives Fleur sauvage (100 feuilles)">Ajouter</button>
+  </p>
+</article></li><li data-collection="art-nouveau" data-type="cartes"><article class="produit" data-produit="cartes-art-nouveau" data-collection="art-nouveau" data-type="cartes" data-envol-carte>
+  <div class="produit-visuel">
+    <figure class="media produit-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/p-cartes-art-nouveau-640.webp" srcset="/assets/images/p-cartes-art-nouveau-320.webp 320w, /assets/images/p-cartes-art-nouveau-640.webp 640w" sizes="(max-width: 760px) 46vw, 22vw" alt="Lot de trois cartes postales Esprit Art Nouveau" width="640" height="640" loading="lazy" decoding="async">
+  </picture>
+</figure>
+    <span class="produit-etiquette">-25 %</span>
+  </div>
+  <h3 class="produit-nom">Lot de 3 cartes postales (chat, renard, chouette)</h3>
+  <p class="produit-coll">Esprit Art Nouveau</p>
+  <p class="produit-bas">
+    <span class="produit-prix" data-prix>3,00 € <s><span class="visuellement-cache">au lieu de </span>4,00 €</s></span>
+    <button type="button" class="bouton-ajout" data-ajouter="cartes-art-nouveau" data-nom="Lot de 3 cartes postales (chat, renard, chouette)" data-prix="3" data-image="/assets/images/p-cartes-art-nouveau-320.webp" aria-label="Ajouter : Lot de 3 cartes postales (chat, renard, chouette)">Ajouter</button>
+  </p>
+</article></li><li data-collection="art-nouveau" data-type="bijoux"><article class="produit" data-produit="bo-renard" data-collection="art-nouveau" data-type="bijoux" data-envol-carte>
+  <div class="produit-visuel">
+    <figure class="media produit-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/p-bo-renard-640.webp" srcset="/assets/images/p-bo-renard-320.webp 320w, /assets/images/p-bo-renard-640.webp 640w" sizes="(max-width: 760px) 46vw, 22vw" alt="Boucles d&#39;oreilles Renard" width="640" height="640" loading="lazy" decoding="async">
+  </picture>
+</figure>
+  </div>
+  <h3 class="produit-nom">Boucles d&#39;oreilles Renard</h3>
+  <p class="produit-coll">Esprit Art Nouveau</p>
+  <p class="produit-bas">
+    <span class="produit-prix" data-prix>12,00 €</span>
+    <button type="button" class="bouton-ajout" data-ajouter="bo-renard" data-nom="Boucles d&#39;oreilles Renard" data-prix="12" data-image="/assets/images/p-bo-renard-320.webp" aria-label="Ajouter : Boucles d&#39;oreilles Renard">Ajouter</button>
+  </p>
+</article></li><li data-collection="art-nouveau" data-type="bijoux"><article class="produit" data-produit="bo-chouette" data-collection="art-nouveau" data-type="bijoux" data-envol-carte>
+  <div class="produit-visuel">
+    <figure class="media produit-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/p-bo-chouette-640.webp" srcset="/assets/images/p-bo-chouette-320.webp 320w, /assets/images/p-bo-chouette-640.webp 640w" sizes="(max-width: 760px) 46vw, 22vw" alt="Boucles d&#39;oreilles Chouette" width="640" height="640" loading="lazy" decoding="async">
+  </picture>
+</figure>
+  </div>
+  <h3 class="produit-nom">Boucles d&#39;oreilles Chouette</h3>
+  <p class="produit-coll">Esprit Art Nouveau</p>
+  <p class="produit-bas">
+    <span class="produit-prix" data-prix>12,00 €</span>
+    <button type="button" class="bouton-ajout" data-ajouter="bo-chouette" data-nom="Boucles d&#39;oreilles Chouette" data-prix="12" data-image="/assets/images/p-bo-chouette-320.webp" aria-label="Ajouter : Boucles d&#39;oreilles Chouette">Ajouter</button>
+  </p>
+</article></li><li data-collection="art-nouveau" data-type="bijoux"><article class="produit" data-produit="bo-lion" data-collection="art-nouveau" data-type="bijoux" data-envol-carte>
+  <div class="produit-visuel">
+    <figure class="media produit-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/p-bo-lion-640.webp" srcset="/assets/images/p-bo-lion-320.webp 320w, /assets/images/p-bo-lion-640.webp 640w" sizes="(max-width: 760px) 46vw, 22vw" alt="Boucles d&#39;oreilles Tête de lion" width="640" height="640" loading="lazy" decoding="async">
+  </picture>
+</figure>
+  </div>
+  <h3 class="produit-nom">Boucles d&#39;oreilles Tête de lion</h3>
+  <p class="produit-coll">Esprit Art Nouveau</p>
+  <p class="produit-bas">
+    <span class="produit-prix" data-prix>12,00 €</span>
+    <button type="button" class="bouton-ajout" data-ajouter="bo-lion" data-nom="Boucles d&#39;oreilles Tête de lion" data-prix="12" data-image="/assets/images/p-bo-lion-320.webp" aria-label="Ajouter : Boucles d&#39;oreilles Tête de lion">Ajouter</button>
+  </p>
+</article></li><li data-collection="art-nouveau" data-type="papeterie"><article class="produit" data-produit="autocollant-renard" data-collection="art-nouveau" data-type="papeterie" data-envol-carte>
+  <div class="produit-visuel">
+    <figure class="media produit-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/p-autocollant-renard-640.webp" srcset="/assets/images/p-autocollant-renard-320.webp 320w, /assets/images/p-autocollant-renard-640.webp 640w" sizes="(max-width: 760px) 46vw, 22vw" alt="Autocollant rond Renard" width="640" height="640" loading="lazy" decoding="async">
+  </picture>
+</figure>
+  </div>
+  <h3 class="produit-nom">Autocollant rond Renard</h3>
+  <p class="produit-coll">Esprit Art Nouveau</p>
+  <p class="produit-bas">
+    <span class="produit-prix" data-prix>2,50 €</span>
+    <button type="button" class="bouton-ajout" data-ajouter="autocollant-renard" data-nom="Autocollant rond Renard" data-prix="2.5" data-image="/assets/images/p-autocollant-renard-320.webp" aria-label="Ajouter : Autocollant rond Renard">Ajouter</button>
+  </p>
+</article></li><li data-collection="mer" data-type="carnets"><article class="produit" data-produit="grand-carnet-seiches" data-collection="mer" data-type="carnets" data-envol-carte>
+  <div class="produit-visuel">
+    <figure class="media produit-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/p-grand-carnet-seiches-640.webp" srcset="/assets/images/p-grand-carnet-seiches-320.webp 320w, /assets/images/p-grand-carnet-seiches-640.webp 640w" sizes="(max-width: 760px) 46vw, 22vw" alt="Grand carnet Seiches, bleu nuit, « Être libre »" width="640" height="640" loading="lazy" decoding="async">
+  </picture>
+</figure>
+  </div>
+  <h3 class="produit-nom">Grand carnet Seiches</h3>
+  <p class="produit-coll">Mer</p>
+  <p class="produit-bas">
+    <span class="produit-prix" data-prix>14,00 €</span>
+    <button type="button" class="bouton-ajout" data-ajouter="grand-carnet-seiches" data-nom="Grand carnet Seiches" data-prix="14" data-image="/assets/images/p-grand-carnet-seiches-320.webp" aria-label="Ajouter : Grand carnet Seiches">Ajouter</button>
+  </p>
+</article></li><li data-collection="mer" data-type="carnets"><article class="produit" data-produit="grand-carnet-poissons" data-collection="mer" data-type="carnets" data-envol-carte>
+  <div class="produit-visuel">
+    <figure class="media produit-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/p-grand-carnet-poissons-640.webp" srcset="/assets/images/p-grand-carnet-poissons-320.webp 320w, /assets/images/p-grand-carnet-poissons-640.webp 640w" sizes="(max-width: 760px) 46vw, 22vw" alt="Grand carnet Poissons, « Nager en plein bonheur »" width="640" height="640" loading="lazy" decoding="async">
+  </picture>
+</figure>
+  </div>
+  <h3 class="produit-nom">Grand carnet Poissons</h3>
+  <p class="produit-coll">Mer</p>
+  <p class="produit-bas">
+    <span class="produit-prix" data-prix>14,00 €</span>
+    <button type="button" class="bouton-ajout" data-ajouter="grand-carnet-poissons" data-nom="Grand carnet Poissons" data-prix="14" data-image="/assets/images/p-grand-carnet-poissons-320.webp" aria-label="Ajouter : Grand carnet Poissons">Ajouter</button>
+  </p>
+</article></li><li data-collection="mer" data-type="carnets"><article class="produit" data-produit="petit-carnet-poissons" data-collection="mer" data-type="carnets" data-envol-carte>
+  <div class="produit-visuel">
+    <figure class="media produit-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/p-petit-carnet-poissons-640.webp" srcset="/assets/images/p-petit-carnet-poissons-320.webp 320w, /assets/images/p-petit-carnet-poissons-640.webp 640w" sizes="(max-width: 760px) 46vw, 22vw" alt="Petit carnet Poissons" width="640" height="640" loading="lazy" decoding="async">
+  </picture>
+</figure>
+  </div>
+  <h3 class="produit-nom">Petit carnet Poissons</h3>
+  <p class="produit-coll">Mer</p>
+  <p class="produit-bas">
+    <span class="produit-prix" data-prix>9,50 €</span>
+    <button type="button" class="bouton-ajout" data-ajouter="petit-carnet-poissons" data-nom="Petit carnet Poissons" data-prix="9.5" data-image="/assets/images/p-petit-carnet-poissons-320.webp" aria-label="Ajouter : Petit carnet Poissons">Ajouter</button>
+  </p>
+</article></li><li data-collection="mer" data-type="cahiers"><article class="produit" data-produit="cahier-raie-manta" data-collection="mer" data-type="cahiers" data-envol-carte>
+  <div class="produit-visuel">
+    <figure class="media produit-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/p-cahier-raie-manta-640.webp" srcset="/assets/images/p-cahier-raie-manta-320.webp 320w, /assets/images/p-cahier-raie-manta-640.webp 640w" sizes="(max-width: 760px) 46vw, 22vw" alt="Cahier Raie Manta, « Ouvrir la voie »" width="640" height="640" loading="lazy" decoding="async">
+  </picture>
+</figure>
+  </div>
+  <h3 class="produit-nom">Cahier Raie Manta</h3>
+  <p class="produit-coll">Mer</p>
+  <p class="produit-bas">
+    <span class="produit-prix" data-prix>8,50 €</span>
+    <button type="button" class="bouton-ajout" data-ajouter="cahier-raie-manta" data-nom="Cahier Raie Manta" data-prix="8.5" data-image="/assets/images/p-cahier-raie-manta-320.webp" aria-label="Ajouter : Cahier Raie Manta">Ajouter</button>
+  </p>
+</article></li><li data-collection="mer" data-type="coffrets"><article class="produit" data-produit="boite-4-seiches" data-collection="mer" data-type="coffrets" data-envol-carte>
+  <div class="produit-visuel">
+    <figure class="media produit-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/p-boite-4-seiches-640.webp" srcset="/assets/images/p-boite-4-seiches-320.webp 320w, /assets/images/p-boite-4-seiches-640.webp 640w" sizes="(max-width: 760px) 46vw, 22vw" alt="Boîte 4 articles Seiches" width="640" height="640" loading="lazy" decoding="async">
+  </picture>
+</figure>
+  </div>
+  <h3 class="produit-nom">Boîte 4 articles Seiches</h3>
+  <p class="produit-coll">Mer</p>
+  <p class="produit-bas">
+    <span class="produit-prix" data-prix>26,50 €</span>
+    <button type="button" class="bouton-ajout" data-ajouter="boite-4-seiches" data-nom="Boîte 4 articles Seiches" data-prix="26.5" data-image="/assets/images/p-boite-4-seiches-320.webp" aria-label="Ajouter : Boîte 4 articles Seiches">Ajouter</button>
+  </p>
+</article></li><li data-collection="mer" data-type="coffrets"><article class="produit" data-produit="boite-4-poissons" data-collection="mer" data-type="coffrets" data-envol-carte>
+  <div class="produit-visuel">
+    <figure class="media produit-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/p-boite-4-poissons-640.webp" srcset="/assets/images/p-boite-4-poissons-320.webp 320w, /assets/images/p-boite-4-poissons-640.webp 640w" sizes="(max-width: 760px) 46vw, 22vw" alt="Boîte 4 articles Poissons" width="640" height="640" loading="lazy" decoding="async">
+  </picture>
+</figure>
+  </div>
+  <h3 class="produit-nom">Boîte 4 articles Poissons</h3>
+  <p class="produit-coll">Mer</p>
+  <p class="produit-bas">
+    <span class="produit-prix" data-prix>26,50 €</span>
+    <button type="button" class="bouton-ajout" data-ajouter="boite-4-poissons" data-nom="Boîte 4 articles Poissons" data-prix="26.5" data-image="/assets/images/p-boite-4-poissons-320.webp" aria-label="Ajouter : Boîte 4 articles Poissons">Ajouter</button>
+  </p>
+</article></li><li data-collection="mer" data-type="coffrets"><article class="produit" data-produit="pochette-mouette" data-collection="mer" data-type="coffrets" data-envol-carte>
+  <div class="produit-visuel">
+    <figure class="media produit-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/p-pochette-mouette-640.webp" srcset="/assets/images/p-pochette-mouette-320.webp 320w, /assets/images/p-pochette-mouette-640.webp 640w" sizes="(max-width: 760px) 46vw, 22vw" alt="Pochette Mouette, « Réaliser ses rêves », éléments vernis en relief" width="640" height="640" loading="lazy" decoding="async">
+  </picture>
+</figure>
+  </div>
+  <h3 class="produit-nom">Pochette 3 articles Mouette</h3>
+  <p class="produit-coll">Mer</p>
+  <p class="produit-bas">
+    <span class="produit-prix" data-prix>15,00 €</span>
+    <button type="button" class="bouton-ajout" data-ajouter="pochette-mouette" data-nom="Pochette 3 articles Mouette" data-prix="15" data-image="/assets/images/p-pochette-mouette-320.webp" aria-label="Ajouter : Pochette 3 articles Mouette">Ajouter</button>
+  </p>
+</article></li><li data-collection="mer" data-type="notes"><article class="produit" data-produit="notes-pieuvre" data-collection="mer" data-type="notes" data-envol-carte>
+  <div class="produit-visuel">
+    <figure class="media produit-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/p-notes-pieuvre-640.webp" srcset="/assets/images/p-notes-pieuvre-320.webp 320w, /assets/images/p-notes-pieuvre-640.webp 640w" sizes="(max-width: 760px) 46vw, 22vw" alt="Bloc de notes adhésives Pieuvre, « Carpe Diem »" width="640" height="640" loading="lazy" decoding="async">
+  </picture>
+</figure>
+  </div>
+  <h3 class="produit-nom">Notes adhésives Pieuvre</h3>
+  <p class="produit-coll">Mer</p>
+  <p class="produit-bas">
+    <span class="produit-prix" data-prix>4,00 €</span>
+    <button type="button" class="bouton-ajout" data-ajouter="notes-pieuvre" data-nom="Notes adhésives Pieuvre" data-prix="4" data-image="/assets/images/p-notes-pieuvre-320.webp" aria-label="Ajouter : Notes adhésives Pieuvre">Ajouter</button>
+  </p>
+</article></li><li data-collection="mer" data-type="cartes"><article class="produit" data-produit="carte-tortue" data-collection="mer" data-type="cartes" data-envol-carte>
+  <div class="produit-visuel">
+    <figure class="media produit-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/p-carte-tortue-640.webp" srcset="/assets/images/p-carte-tortue-320.webp 320w, /assets/images/p-carte-tortue-640.webp 640w" sizes="(max-width: 760px) 46vw, 22vw" alt="Carte postale vernie Tortue de mer, « Partir à l&#39;aventure »" width="640" height="640" loading="lazy" decoding="async">
+  </picture>
+</figure>
+  </div>
+  <h3 class="produit-nom">Carte postale vernie Tortue de mer</h3>
+  <p class="produit-coll">Mer</p>
+  <p class="produit-bas">
+    <span class="produit-prix" data-prix>3,00 €</span>
+    <button type="button" class="bouton-ajout" data-ajouter="carte-tortue" data-nom="Carte postale vernie Tortue de mer" data-prix="3" data-image="/assets/images/p-carte-tortue-320.webp" aria-label="Ajouter : Carte postale vernie Tortue de mer">Ajouter</button>
+  </p>
+</article></li><li data-collection="mer" data-type="cartes"><article class="produit" data-produit="carte-mouettes" data-collection="mer" data-type="cartes" data-envol-carte>
+  <div class="produit-visuel">
+    <figure class="media produit-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/p-carte-mouettes-640.webp" srcset="/assets/images/p-carte-mouettes-320.webp 320w, /assets/images/p-carte-mouettes-640.webp 640w" sizes="(max-width: 760px) 46vw, 22vw" alt="Carte postale vernie Mouettes" width="640" height="640" loading="lazy" decoding="async">
+  </picture>
+</figure>
+  </div>
+  <h3 class="produit-nom">Carte postale vernie Mouettes</h3>
+  <p class="produit-coll">Mer</p>
+  <p class="produit-bas">
+    <span class="produit-prix" data-prix>3,00 €</span>
+    <button type="button" class="bouton-ajout" data-ajouter="carte-mouettes" data-nom="Carte postale vernie Mouettes" data-prix="3" data-image="/assets/images/p-carte-mouettes-320.webp" aria-label="Ajouter : Carte postale vernie Mouettes">Ajouter</button>
+  </p>
+</article></li><li data-collection="mer" data-type="bijoux"><article class="produit" data-produit="bo-seiches" data-collection="mer" data-type="bijoux" data-envol-carte>
+  <div class="produit-visuel">
+    <figure class="media produit-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/p-bo-seiches-640.webp" srcset="/assets/images/p-bo-seiches-320.webp 320w, /assets/images/p-bo-seiches-640.webp 640w" sizes="(max-width: 760px) 46vw, 22vw" alt="Boucles d&#39;oreilles Seiches" width="640" height="640" loading="lazy" decoding="async">
+  </picture>
+</figure>
+  </div>
+  <h3 class="produit-nom">Boucles d&#39;oreilles Seiches</h3>
+  <p class="produit-coll">Mer</p>
+  <p class="produit-bas">
+    <span class="produit-prix" data-prix>12,00 €</span>
+    <button type="button" class="bouton-ajout" data-ajouter="bo-seiches" data-nom="Boucles d&#39;oreilles Seiches" data-prix="12" data-image="/assets/images/p-bo-seiches-320.webp" aria-label="Ajouter : Boucles d&#39;oreilles Seiches">Ajouter</button>
+  </p>
+</article></li><li data-collection="mer" data-type="bijoux"><article class="produit" data-produit="bo-tortue" data-collection="mer" data-type="bijoux" data-envol-carte>
+  <div class="produit-visuel">
+    <figure class="media produit-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/p-bo-tortue-640.webp" srcset="/assets/images/p-bo-tortue-320.webp 320w, /assets/images/p-bo-tortue-640.webp 640w" sizes="(max-width: 760px) 46vw, 22vw" alt="Boucles d&#39;oreilles Tortue de mer" width="640" height="640" loading="lazy" decoding="async">
+  </picture>
+</figure>
+  </div>
+  <h3 class="produit-nom">Boucles d&#39;oreilles Tortue de mer</h3>
+  <p class="produit-coll">Mer</p>
+  <p class="produit-bas">
+    <span class="produit-prix" data-prix>12,00 €</span>
+    <button type="button" class="bouton-ajout" data-ajouter="bo-tortue" data-nom="Boucles d&#39;oreilles Tortue de mer" data-prix="12" data-image="/assets/images/p-bo-tortue-320.webp" aria-label="Ajouter : Boucles d&#39;oreilles Tortue de mer">Ajouter</button>
+  </p>
+</article></li><li data-collection="oiseaux" data-type="carnets"><article class="produit" data-produit="petit-carnet-grive" data-collection="oiseaux" data-type="carnets" data-envol-carte>
+  <div class="produit-visuel">
+    <figure class="media produit-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/p-petit-carnet-grive-640.webp" srcset="/assets/images/p-petit-carnet-grive-320.webp 320w, /assets/images/p-petit-carnet-grive-640.webp 640w" sizes="(max-width: 760px) 46vw, 22vw" alt="Petit carnet Grive musicienne, rose" width="640" height="640" loading="lazy" decoding="async">
+  </picture>
+</figure>
+  </div>
+  <h3 class="produit-nom">Petit carnet Grive musicienne</h3>
+  <p class="produit-coll">Les oiseaux</p>
+  <p class="produit-bas">
+    <span class="produit-prix" data-prix>9,50 €</span>
+    <button type="button" class="bouton-ajout" data-ajouter="petit-carnet-grive" data-nom="Petit carnet Grive musicienne" data-prix="9.5" data-image="/assets/images/p-petit-carnet-grive-320.webp" aria-label="Ajouter : Petit carnet Grive musicienne">Ajouter</button>
+  </p>
+</article></li><li data-collection="oiseaux" data-type="cahiers"><article class="produit" data-produit="cahier-mesange" data-collection="oiseaux" data-type="cahiers" data-envol-carte>
+  <div class="produit-visuel">
+    <figure class="media produit-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/p-cahier-mesange-640.webp" srcset="/assets/images/p-cahier-mesange-320.webp 320w, /assets/images/p-cahier-mesange-640.webp 640w" sizes="(max-width: 760px) 46vw, 22vw" alt="Cahier Mésange bleue, rouge corail" width="640" height="640" loading="lazy" decoding="async">
+  </picture>
+</figure>
+  </div>
+  <h3 class="produit-nom">Cahier Mésange bleue</h3>
+  <p class="produit-coll">Les oiseaux</p>
+  <p class="produit-bas">
+    <span class="produit-prix" data-prix>8,50 €</span>
+    <button type="button" class="bouton-ajout" data-ajouter="cahier-mesange" data-nom="Cahier Mésange bleue" data-prix="8.5" data-image="/assets/images/p-cahier-mesange-320.webp" aria-label="Ajouter : Cahier Mésange bleue">Ajouter</button>
+  </p>
+</article></li><li data-collection="oiseaux" data-type="cahiers"><article class="produit" data-produit="cahier-rouge-gorge" data-collection="oiseaux" data-type="cahiers" data-envol-carte>
+  <div class="produit-visuel">
+    <figure class="media produit-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/p-cahier-rouge-gorge-640.webp" srcset="/assets/images/p-cahier-rouge-gorge-320.webp 320w, /assets/images/p-cahier-rouge-gorge-640.webp 640w" sizes="(max-width: 760px) 46vw, 22vw" alt="Cahier Rouge-gorge, turquoise" width="640" height="640" loading="lazy" decoding="async">
+  </picture>
+</figure>
+  </div>
+  <h3 class="produit-nom">Cahier Rouge-gorge</h3>
+  <p class="produit-coll">Les oiseaux</p>
+  <p class="produit-bas">
+    <span class="produit-prix" data-prix>8,50 €</span>
+    <button type="button" class="bouton-ajout" data-ajouter="cahier-rouge-gorge" data-nom="Cahier Rouge-gorge" data-prix="8.5" data-image="/assets/images/p-cahier-rouge-gorge-320.webp" aria-label="Ajouter : Cahier Rouge-gorge">Ajouter</button>
+  </p>
+</article></li><li data-collection="oiseaux" data-type="cahiers"><article class="produit" data-produit="cahier-cigogne" data-collection="oiseaux" data-type="cahiers" data-envol-carte>
+  <div class="produit-visuel">
+    <figure class="media produit-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/p-cahier-cigogne-640.webp" srcset="/assets/images/p-cahier-cigogne-320.webp 320w, /assets/images/p-cahier-cigogne-640.webp 640w" sizes="(max-width: 760px) 46vw, 22vw" alt="Cahier Cigogne, bleu" width="640" height="640" loading="lazy" decoding="async">
+  </picture>
+</figure>
+  </div>
+  <h3 class="produit-nom">Cahier Cigogne (fin de série)</h3>
+  <p class="produit-coll">Les oiseaux</p>
+  <p class="produit-bas">
+    <span class="produit-prix" data-prix>8,50 €</span>
+    <button type="button" class="bouton-ajout" data-ajouter="cahier-cigogne" data-nom="Cahier Cigogne (fin de série)" data-prix="8.5" data-image="/assets/images/p-cahier-cigogne-320.webp" aria-label="Ajouter : Cahier Cigogne (fin de série)">Ajouter</button>
+  </p>
+</article></li><li data-collection="oiseaux" data-type="notes"><article class="produit" data-produit="notes-cigogne" data-collection="oiseaux" data-type="notes" data-envol-carte>
+  <div class="produit-visuel">
+    <figure class="media produit-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/p-notes-cigogne-640.webp" srcset="/assets/images/p-notes-cigogne-320.webp 320w, /assets/images/p-notes-cigogne-640.webp 640w" sizes="(max-width: 760px) 46vw, 22vw" alt="Notes adhésives Cigogne Alsace" width="640" height="640" loading="lazy" decoding="async">
+  </picture>
+</figure>
+  </div>
+  <h3 class="produit-nom">Notes adhésives Cigogne Alsace</h3>
+  <p class="produit-coll">Les oiseaux</p>
+  <p class="produit-bas">
+    <span class="produit-prix" data-prix>4,00 €</span>
+    <button type="button" class="bouton-ajout" data-ajouter="notes-cigogne" data-nom="Notes adhésives Cigogne Alsace" data-prix="4" data-image="/assets/images/p-notes-cigogne-320.webp" aria-label="Ajouter : Notes adhésives Cigogne Alsace">Ajouter</button>
+  </p>
+</article></li><li data-collection="oiseaux" data-type="cartes"><article class="produit" data-produit="cartes-oiseaux" data-collection="oiseaux" data-type="cartes" data-envol-carte>
+  <div class="produit-visuel">
+    <figure class="media produit-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/p-cartes-oiseaux-640.webp" srcset="/assets/images/p-cartes-oiseaux-320.webp 320w, /assets/images/p-cartes-oiseaux-640.webp 640w" sizes="(max-width: 760px) 46vw, 22vw" alt="Lot de trois cartes Oiseaux : cigogne, troglodyte, grimpereau" width="640" height="640" loading="lazy" decoding="async">
+  </picture>
+</figure>
+  </div>
+  <h3 class="produit-nom">Lot de 3 cartes postales Oiseaux</h3>
+  <p class="produit-coll">Les oiseaux</p>
+  <p class="produit-bas">
+    <span class="produit-prix" data-prix>7,50 €</span>
+    <button type="button" class="bouton-ajout" data-ajouter="cartes-oiseaux" data-nom="Lot de 3 cartes postales Oiseaux" data-prix="7.5" data-image="/assets/images/p-cartes-oiseaux-320.webp" aria-label="Ajouter : Lot de 3 cartes postales Oiseaux">Ajouter</button>
+  </p>
+</article></li><li data-collection="oiseaux" data-type="cartes"><article class="produit" data-produit="carte-grimpereau" data-collection="oiseaux" data-type="cartes" data-envol-carte>
+  <div class="produit-visuel">
+    <figure class="media produit-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/p-carte-grimpereau-640.webp" srcset="/assets/images/p-carte-grimpereau-320.webp 320w, /assets/images/p-carte-grimpereau-640.webp 640w" sizes="(max-width: 760px) 46vw, 22vw" alt="Carte postale vernie Grimpereau" width="640" height="640" loading="lazy" decoding="async">
+  </picture>
+</figure>
+  </div>
+  <h3 class="produit-nom">Carte postale vernie Grimpereau</h3>
+  <p class="produit-coll">Les oiseaux</p>
+  <p class="produit-bas">
+    <span class="produit-prix" data-prix>3,00 €</span>
+    <button type="button" class="bouton-ajout" data-ajouter="carte-grimpereau" data-nom="Carte postale vernie Grimpereau" data-prix="3" data-image="/assets/images/p-carte-grimpereau-320.webp" aria-label="Ajouter : Carte postale vernie Grimpereau">Ajouter</button>
+  </p>
+</article></li><li data-collection="oiseaux" data-type="cartes"><article class="produit" data-produit="carte-troglodyte" data-collection="oiseaux" data-type="cartes" data-envol-carte>
+  <div class="produit-visuel">
+    <figure class="media produit-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/p-carte-troglodyte-640.webp" srcset="/assets/images/p-carte-troglodyte-320.webp 320w, /assets/images/p-carte-troglodyte-640.webp 640w" sizes="(max-width: 760px) 46vw, 22vw" alt="Carte postale vernie Troglodyte mignon" width="640" height="640" loading="lazy" decoding="async">
+  </picture>
+</figure>
+  </div>
+  <h3 class="produit-nom">Carte postale vernie Troglodyte</h3>
+  <p class="produit-coll">Les oiseaux</p>
+  <p class="produit-bas">
+    <span class="produit-prix" data-prix>3,00 €</span>
+    <button type="button" class="bouton-ajout" data-ajouter="carte-troglodyte" data-nom="Carte postale vernie Troglodyte" data-prix="3" data-image="/assets/images/p-carte-troglodyte-320.webp" aria-label="Ajouter : Carte postale vernie Troglodyte">Ajouter</button>
+  </p>
+</article></li><li data-collection="oiseaux" data-type="papeterie"><article class="produit" data-produit="planche-hibou" data-collection="oiseaux" data-type="papeterie" data-envol-carte>
+  <div class="produit-visuel">
+    <figure class="media produit-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/p-planche-hibou-640.webp" srcset="/assets/images/p-planche-hibou-320.webp 320w, /assets/images/p-planche-hibou-640.webp 640w" sizes="(max-width: 760px) 46vw, 22vw" alt="Planche à colorier Hibou Grand Duc" width="640" height="640" loading="lazy" decoding="async">
+  </picture>
+</figure>
+  </div>
+  <h3 class="produit-nom">Planche à colorier Hibou Grand Duc (édition limitée)</h3>
+  <p class="produit-coll">Les oiseaux</p>
+  <p class="produit-bas">
+    <span class="produit-prix" data-prix>9,00 €</span>
+    <button type="button" class="bouton-ajout" data-ajouter="planche-hibou" data-nom="Planche à colorier Hibou Grand Duc (édition limitée)" data-prix="9" data-image="/assets/images/p-planche-hibou-320.webp" aria-label="Ajouter : Planche à colorier Hibou Grand Duc (édition limitée)">Ajouter</button>
+  </p>
+</article></li><li data-collection="oiseaux" data-type="bijoux"><article class="produit" data-produit="bo-mesange" data-collection="oiseaux" data-type="bijoux" data-envol-carte>
+  <div class="produit-visuel">
+    <figure class="media produit-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/p-bo-mesange-640.webp" srcset="/assets/images/p-bo-mesange-320.webp 320w, /assets/images/p-bo-mesange-640.webp 640w" sizes="(max-width: 760px) 46vw, 22vw" alt="Boucles d&#39;oreilles Mésange" width="640" height="640" loading="lazy" decoding="async">
+  </picture>
+</figure>
+  </div>
+  <h3 class="produit-nom">Boucles d&#39;oreilles Mésange</h3>
+  <p class="produit-coll">Les oiseaux</p>
+  <p class="produit-bas">
+    <span class="produit-prix" data-prix>12,00 €</span>
+    <button type="button" class="bouton-ajout" data-ajouter="bo-mesange" data-nom="Boucles d&#39;oreilles Mésange" data-prix="12" data-image="/assets/images/p-bo-mesange-320.webp" aria-label="Ajouter : Boucles d&#39;oreilles Mésange">Ajouter</button>
+  </p>
+</article></li><li data-collection="oiseaux" data-type="bijoux"><article class="produit" data-produit="bo-rouge-gorge" data-collection="oiseaux" data-type="bijoux" data-envol-carte>
+  <div class="produit-visuel">
+    <figure class="media produit-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/p-bo-rouge-gorge-640.webp" srcset="/assets/images/p-bo-rouge-gorge-320.webp 320w, /assets/images/p-bo-rouge-gorge-640.webp 640w" sizes="(max-width: 760px) 46vw, 22vw" alt="Boucles d&#39;oreilles Rouge-gorge" width="640" height="640" loading="lazy" decoding="async">
+  </picture>
+</figure>
+  </div>
+  <h3 class="produit-nom">Boucles d&#39;oreilles Rouge-gorge</h3>
+  <p class="produit-coll">Les oiseaux</p>
+  <p class="produit-bas">
+    <span class="produit-prix" data-prix>12,00 €</span>
+    <button type="button" class="bouton-ajout" data-ajouter="bo-rouge-gorge" data-nom="Boucles d&#39;oreilles Rouge-gorge" data-prix="12" data-image="/assets/images/p-bo-rouge-gorge-320.webp" aria-label="Ajouter : Boucles d&#39;oreilles Rouge-gorge">Ajouter</button>
+  </p>
+</article></li><li data-collection="oiseaux" data-type="bijoux"><article class="produit" data-produit="bo-troglodyte" data-collection="oiseaux" data-type="bijoux" data-envol-carte>
+  <div class="produit-visuel">
+    <figure class="media produit-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/p-bo-troglodyte-640.webp" srcset="/assets/images/p-bo-troglodyte-320.webp 320w, /assets/images/p-bo-troglodyte-640.webp 640w" sizes="(max-width: 760px) 46vw, 22vw" alt="Boucles d&#39;oreilles Troglodyte mignon" width="640" height="640" loading="lazy" decoding="async">
+  </picture>
+</figure>
+  </div>
+  <h3 class="produit-nom">Boucles d&#39;oreilles Troglodyte mignon</h3>
+  <p class="produit-coll">Les oiseaux</p>
+  <p class="produit-bas">
+    <span class="produit-prix" data-prix>15,00 €</span>
+    <span class="produit-rupture">Rupture de stock</span>
+  </p>
+</article></li><li data-collection="trombinoscope" data-type="badges"><article class="produit" data-produit="badge-siamois" data-collection="trombinoscope" data-type="badges" data-envol-carte>
+  <div class="produit-visuel">
+    <figure class="media produit-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/p-badge-siamois-640.webp" srcset="/assets/images/p-badge-siamois-320.webp 320w, /assets/images/p-badge-siamois-640.webp 640w" sizes="(max-width: 760px) 46vw, 22vw" alt="Badge Siamois" width="640" height="640" loading="lazy" decoding="async">
+  </picture>
+</figure>
+  </div>
+  <h3 class="produit-nom">Badge Siamois</h3>
+  <p class="produit-coll">Trombinoscope</p>
+  <p class="produit-bas">
+    <span class="produit-prix" data-prix>3,00 €</span>
+    <button type="button" class="bouton-ajout" data-ajouter="badge-siamois" data-nom="Badge Siamois" data-prix="3" data-image="/assets/images/p-badge-siamois-320.webp" aria-label="Ajouter : Badge Siamois">Ajouter</button>
+  </p>
+</article></li><li data-collection="trombinoscope" data-type="badges"><article class="produit" data-produit="badge-shiba" data-collection="trombinoscope" data-type="badges" data-envol-carte>
+  <div class="produit-visuel">
+    <figure class="media produit-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/p-badge-shiba-640.webp" srcset="/assets/images/p-badge-shiba-320.webp 320w, /assets/images/p-badge-shiba-640.webp 640w" sizes="(max-width: 760px) 46vw, 22vw" alt="Badge Shiba" width="640" height="640" loading="lazy" decoding="async">
+  </picture>
+</figure>
+  </div>
+  <h3 class="produit-nom">Badge Shiba</h3>
+  <p class="produit-coll">Trombinoscope</p>
+  <p class="produit-bas">
+    <span class="produit-prix" data-prix>3,00 €</span>
+    <button type="button" class="bouton-ajout" data-ajouter="badge-shiba" data-nom="Badge Shiba" data-prix="3" data-image="/assets/images/p-badge-shiba-320.webp" aria-label="Ajouter : Badge Shiba">Ajouter</button>
+  </p>
+</article></li><li data-collection="trombinoscope" data-type="badges"><article class="produit" data-produit="badge-teckel" data-collection="trombinoscope" data-type="badges" data-envol-carte>
+  <div class="produit-visuel">
+    <figure class="media produit-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/p-badge-teckel-640.webp" srcset="/assets/images/p-badge-teckel-320.webp 320w, /assets/images/p-badge-teckel-640.webp 640w" sizes="(max-width: 760px) 46vw, 22vw" alt="Badge Teckel" width="640" height="640" loading="lazy" decoding="async">
+  </picture>
+</figure>
+  </div>
+  <h3 class="produit-nom">Badge Teckel</h3>
+  <p class="produit-coll">Trombinoscope</p>
+  <p class="produit-bas">
+    <span class="produit-prix" data-prix>3,00 €</span>
+    <button type="button" class="bouton-ajout" data-ajouter="badge-teckel" data-nom="Badge Teckel" data-prix="3" data-image="/assets/images/p-badge-teckel-320.webp" aria-label="Ajouter : Badge Teckel">Ajouter</button>
+  </p>
+</article></li><li data-collection="trombinoscope" data-type="badges"><article class="produit" data-produit="badge-labrador" data-collection="trombinoscope" data-type="badges" data-envol-carte>
+  <div class="produit-visuel">
+    <figure class="media produit-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/p-badge-labrador-640.webp" srcset="/assets/images/p-badge-labrador-320.webp 320w, /assets/images/p-badge-labrador-640.webp 640w" sizes="(max-width: 760px) 46vw, 22vw" alt="Badge Labrador" width="640" height="640" loading="lazy" decoding="async">
+  </picture>
+</figure>
+  </div>
+  <h3 class="produit-nom">Badge Labrador</h3>
+  <p class="produit-coll">Trombinoscope</p>
+  <p class="produit-bas">
+    <span class="produit-prix" data-prix>3,00 €</span>
+    <button type="button" class="bouton-ajout" data-ajouter="badge-labrador" data-nom="Badge Labrador" data-prix="3" data-image="/assets/images/p-badge-labrador-320.webp" aria-label="Ajouter : Badge Labrador">Ajouter</button>
+  </p>
+</article></li><li data-collection="trombinoscope" data-type="badges"><article class="produit" data-produit="badge-chat-noir" data-collection="trombinoscope" data-type="badges" data-envol-carte>
+  <div class="produit-visuel">
+    <figure class="media produit-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/p-badge-chat-noir-640.webp" srcset="/assets/images/p-badge-chat-noir-320.webp 320w, /assets/images/p-badge-chat-noir-640.webp 640w" sizes="(max-width: 760px) 46vw, 22vw" alt="Badge Chat noir" width="640" height="640" loading="lazy" decoding="async">
+  </picture>
+</figure>
+  </div>
+  <h3 class="produit-nom">Badge Chat noir</h3>
+  <p class="produit-coll">Trombinoscope</p>
+  <p class="produit-bas">
+    <span class="produit-prix" data-prix>3,00 €</span>
+    <button type="button" class="bouton-ajout" data-ajouter="badge-chat-noir" data-nom="Badge Chat noir" data-prix="3" data-image="/assets/images/p-badge-chat-noir-320.webp" aria-label="Ajouter : Badge Chat noir">Ajouter</button>
+  </p>
+</article></li><li data-collection="trombinoscope" data-type="badges"><article class="produit" data-produit="badge-chartreux" data-collection="trombinoscope" data-type="badges" data-envol-carte>
+  <div class="produit-visuel">
+    <figure class="media produit-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/p-badge-chartreux-640.webp" srcset="/assets/images/p-badge-chartreux-320.webp 320w, /assets/images/p-badge-chartreux-640.webp 640w" sizes="(max-width: 760px) 46vw, 22vw" alt="Badge Chartreux" width="640" height="640" loading="lazy" decoding="async">
+  </picture>
+</figure>
+  </div>
+  <h3 class="produit-nom">Badge Chartreux</h3>
+  <p class="produit-coll">Trombinoscope</p>
+  <p class="produit-bas">
+    <span class="produit-prix" data-prix>3,00 €</span>
+    <button type="button" class="bouton-ajout" data-ajouter="badge-chartreux" data-nom="Badge Chartreux" data-prix="3" data-image="/assets/images/p-badge-chartreux-320.webp" aria-label="Ajouter : Badge Chartreux">Ajouter</button>
+  </p>
+</article></li><li data-collection="trombinoscope" data-type="badges"><article class="produit" data-produit="badge-ecaille" data-collection="trombinoscope" data-type="badges" data-envol-carte>
+  <div class="produit-visuel">
+    <figure class="media produit-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/p-badge-ecaille-640.webp" srcset="/assets/images/p-badge-ecaille-320.webp 320w, /assets/images/p-badge-ecaille-640.webp 640w" sizes="(max-width: 760px) 46vw, 22vw" alt="Badge Écaille de tortue" width="640" height="640" loading="lazy" decoding="async">
+  </picture>
+</figure>
+  </div>
+  <h3 class="produit-nom">Badge Écaille de tortue</h3>
+  <p class="produit-coll">Trombinoscope</p>
+  <p class="produit-bas">
+    <span class="produit-prix" data-prix>3,00 €</span>
+    <button type="button" class="bouton-ajout" data-ajouter="badge-ecaille" data-nom="Badge Écaille de tortue" data-prix="3" data-image="/assets/images/p-badge-ecaille-320.webp" aria-label="Ajouter : Badge Écaille de tortue">Ajouter</button>
+  </p>
+</article></li><li data-collection="trombinoscope" data-type="badges"><article class="produit" data-produit="broches-minous" data-collection="trombinoscope" data-type="badges" data-envol-carte>
+  <div class="produit-visuel">
+    <figure class="media produit-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/p-broches-minous-640.webp" srcset="/assets/images/p-broches-minous-320.webp 320w, /assets/images/p-broches-minous-640.webp 640w" sizes="(max-width: 760px) 46vw, 22vw" alt="Série de quatre broches Les Minous" width="640" height="640" loading="lazy" decoding="async">
+  </picture>
+</figure>
+  </div>
+  <h3 class="produit-nom">Série de 4 broches « Les Minous »</h3>
+  <p class="produit-coll">Trombinoscope</p>
+  <p class="produit-bas">
+    <span class="produit-prix" data-prix>10,00 €</span>
+    <button type="button" class="bouton-ajout" data-ajouter="broches-minous" data-nom="Série de 4 broches « Les Minous »" data-prix="10" data-image="/assets/images/p-broches-minous-320.webp" aria-label="Ajouter : Série de 4 broches « Les Minous »">Ajouter</button>
+  </p>
+</article></li><li data-collection="trombinoscope" data-type="badges"><article class="produit" data-produit="broches-toutous" data-collection="trombinoscope" data-type="badges" data-envol-carte>
+  <div class="produit-visuel">
+    <figure class="media produit-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/p-broches-toutous-640.webp" srcset="/assets/images/p-broches-toutous-320.webp 320w, /assets/images/p-broches-toutous-640.webp 640w" sizes="(max-width: 760px) 46vw, 22vw" alt="Série de quatre broches Les toutous" width="640" height="640" loading="lazy" decoding="async">
+  </picture>
+</figure>
+  </div>
+  <h3 class="produit-nom">Série de 4 broches « Les toutous »</h3>
+  <p class="produit-coll">Trombinoscope</p>
+  <p class="produit-bas">
+    <span class="produit-prix" data-prix>10,00 €</span>
+    <button type="button" class="bouton-ajout" data-ajouter="broches-toutous" data-nom="Série de 4 broches « Les toutous »" data-prix="10" data-image="/assets/images/p-broches-toutous-320.webp" aria-label="Ajouter : Série de 4 broches « Les toutous »">Ajouter</button>
+  </p>
+</article></li><li data-collection="trombinoscope" data-type="bijoux"><article class="produit" data-produit="duo-basset" data-collection="trombinoscope" data-type="bijoux" data-envol-carte>
+  <div class="produit-visuel">
+    <figure class="media produit-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/p-duo-basset-640.webp" srcset="/assets/images/p-duo-basset-320.webp 320w, /assets/images/p-duo-basset-640.webp 640w" sizes="(max-width: 760px) 46vw, 22vw" alt="Duo boucles d&#39;oreilles et badge Basset" width="640" height="640" loading="lazy" decoding="async">
+  </picture>
+</figure>
+  </div>
+  <h3 class="produit-nom">Duo boucles d&#39;oreilles et badge Basset</h3>
+  <p class="produit-coll">Trombinoscope</p>
+  <p class="produit-bas">
+    <span class="produit-prix" data-prix>15,00 €</span>
+    <button type="button" class="bouton-ajout" data-ajouter="duo-basset" data-nom="Duo boucles d&#39;oreilles et badge Basset" data-prix="15" data-image="/assets/images/p-duo-basset-320.webp" aria-label="Ajouter : Duo boucles d&#39;oreilles et badge Basset">Ajouter</button>
+  </p>
+</article></li><li data-collection="trombinoscope" data-type="bijoux"><article class="produit" data-produit="duo-bouledogue" data-collection="trombinoscope" data-type="bijoux" data-envol-carte>
+  <div class="produit-visuel">
+    <figure class="media produit-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/p-duo-bouledogue-640.webp" srcset="/assets/images/p-duo-bouledogue-320.webp 320w, /assets/images/p-duo-bouledogue-640.webp 640w" sizes="(max-width: 760px) 46vw, 22vw" alt="Duo boucles d&#39;oreilles et badge Bouledogue" width="640" height="640" loading="lazy" decoding="async">
+  </picture>
+</figure>
+  </div>
+  <h3 class="produit-nom">Duo boucles d&#39;oreilles et badge Bouledogue</h3>
+  <p class="produit-coll">Trombinoscope</p>
+  <p class="produit-bas">
+    <span class="produit-prix" data-prix>15,00 €</span>
+    <button type="button" class="bouton-ajout" data-ajouter="duo-bouledogue" data-nom="Duo boucles d&#39;oreilles et badge Bouledogue" data-prix="15" data-image="/assets/images/p-duo-bouledogue-320.webp" aria-label="Ajouter : Duo boucles d&#39;oreilles et badge Bouledogue">Ajouter</button>
+  </p>
+</article></li><li data-collection="trombinoscope" data-type="carnets"><article class="produit" data-produit="petit-carnet-minous" data-collection="trombinoscope" data-type="carnets" data-envol-carte>
+  <div class="produit-visuel">
+    <figure class="media produit-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/p-petit-carnet-minous-640.webp" srcset="/assets/images/p-petit-carnet-minous-320.webp 320w, /assets/images/p-petit-carnet-minous-640.webp 640w" sizes="(max-width: 760px) 46vw, 22vw" alt="Petit carnet Les minous" width="640" height="640" loading="lazy" decoding="async">
+  </picture>
+</figure>
+  </div>
+  <h3 class="produit-nom">Petit carnet « Les minous »</h3>
+  <p class="produit-coll">Trombinoscope</p>
+  <p class="produit-bas">
+    <span class="produit-prix" data-prix>9,50 €</span>
+    <button type="button" class="bouton-ajout" data-ajouter="petit-carnet-minous" data-nom="Petit carnet « Les minous »" data-prix="9.5" data-image="/assets/images/p-petit-carnet-minous-320.webp" aria-label="Ajouter : Petit carnet « Les minous »">Ajouter</button>
+  </p>
+</article></li><li data-collection="trombinoscope" data-type="bijoux"><article class="produit" data-produit="bo-teckel" data-collection="trombinoscope" data-type="bijoux" data-envol-carte>
+  <div class="produit-visuel">
+    <figure class="media produit-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/p-bo-teckel-640.webp" srcset="/assets/images/p-bo-teckel-320.webp 320w, /assets/images/p-bo-teckel-640.webp 640w" sizes="(max-width: 760px) 46vw, 22vw" alt="Boucles d&#39;oreilles Chien teckel" width="640" height="640" loading="lazy" decoding="async">
+  </picture>
+</figure>
+  </div>
+  <h3 class="produit-nom">Boucles d&#39;oreilles Chien teckel</h3>
+  <p class="produit-coll">Trombinoscope</p>
+  <p class="produit-bas">
+    <span class="produit-prix" data-prix>12,00 €</span>
+    <span class="produit-rupture">Rupture de stock</span>
+  </p>
+</article></li><li data-collection="miroukou" data-type="cahiers"><article class="produit" data-produit="cahier-miroukou" data-collection="miroukou" data-type="cahiers" data-envol-carte>
+  <div class="produit-visuel">
+    <figure class="media produit-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/p-cahier-miroukou-640.webp" srcset="/assets/images/p-cahier-miroukou-320.webp 320w, /assets/images/p-cahier-miroukou-640.webp 640w" sizes="(max-width: 760px) 46vw, 22vw" alt="Cahier chat Miroukou" width="640" height="640" loading="lazy" decoding="async">
+  </picture>
+</figure>
+  </div>
+  <h3 class="produit-nom">Cahier chat Miroukou</h3>
+  <p class="produit-coll">Miroukou</p>
+  <p class="produit-bas">
+    <span class="produit-prix" data-prix>8,50 €</span>
+    <button type="button" class="bouton-ajout" data-ajouter="cahier-miroukou" data-nom="Cahier chat Miroukou" data-prix="8.5" data-image="/assets/images/p-cahier-miroukou-320.webp" aria-label="Ajouter : Cahier chat Miroukou">Ajouter</button>
+  </p>
+</article></li><li data-collection="miroukou" data-type="papeterie"><article class="produit" data-produit="marque-page-miroukou" data-collection="miroukou" data-type="papeterie" data-envol-carte>
+  <div class="produit-visuel">
+    <figure class="media produit-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/p-marque-page-miroukou-640.webp" srcset="/assets/images/p-marque-page-miroukou-320.webp 320w, /assets/images/p-marque-page-miroukou-640.webp 640w" sizes="(max-width: 760px) 46vw, 22vw" alt="Marque-page recto verso chat Miroukou" width="640" height="640" loading="lazy" decoding="async">
+  </picture>
+</figure>
+  </div>
+  <h3 class="produit-nom">Marque-page chat Miroukou</h3>
+  <p class="produit-coll">Miroukou</p>
+  <p class="produit-bas">
+    <span class="produit-prix" data-prix>2,50 €</span>
+    <button type="button" class="bouton-ajout" data-ajouter="marque-page-miroukou" data-nom="Marque-page chat Miroukou" data-prix="2.5" data-image="/assets/images/p-marque-page-miroukou-320.webp" aria-label="Ajouter : Marque-page chat Miroukou">Ajouter</button>
+  </p>
+</article></li><li data-collection="miroukou" data-type="bijoux"><article class="produit" data-produit="bo-miroukou" data-collection="miroukou" data-type="bijoux" data-envol-carte>
+  <div class="produit-visuel">
+    <figure class="media produit-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/p-bo-miroukou-640.webp" srcset="/assets/images/p-bo-miroukou-320.webp 320w, /assets/images/p-bo-miroukou-640.webp 640w" sizes="(max-width: 760px) 46vw, 22vw" alt="Boucles d&#39;oreilles chat Miroukou" width="640" height="640" loading="lazy" decoding="async">
+  </picture>
+</figure>
+  </div>
+  <h3 class="produit-nom">Boucles d&#39;oreilles chat Miroukou</h3>
+  <p class="produit-coll">Miroukou</p>
+  <p class="produit-bas">
+    <span class="produit-prix" data-prix>12,00 €</span>
+    <button type="button" class="bouton-ajout" data-ajouter="bo-miroukou" data-nom="Boucles d&#39;oreilles chat Miroukou" data-prix="12" data-image="/assets/images/p-bo-miroukou-320.webp" aria-label="Ajouter : Boucles d&#39;oreilles chat Miroukou">Ajouter</button>
+  </p>
+</article></li><li data-collection="hors" data-type="papeterie"><article class="produit" data-produit="stylo" data-collection="hors" data-type="papeterie" data-envol-carte>
+  <div class="produit-visuel">
+    <figure class="media produit-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/p-stylo-640.webp" srcset="/assets/images/p-stylo-320.webp 320w, /assets/images/p-stylo-640.webp 640w" sizes="(max-width: 760px) 46vw, 22vw" alt="Stylos Miroukou de plusieurs couleurs" width="640" height="640" loading="lazy" decoding="async">
+  </picture>
+</figure>
+  </div>
+  <h3 class="produit-nom">Stylo Miroukou</h3>
+  <p class="produit-coll">Hors collection</p>
+  <p class="produit-bas">
+    <span class="produit-prix" data-prix>2,00 €</span>
+    <button type="button" class="bouton-ajout" data-ajouter="stylo" data-nom="Stylo Miroukou" data-prix="2" data-image="/assets/images/p-stylo-320.webp" aria-label="Ajouter : Stylo Miroukou">Ajouter</button>
+  </p>
+</article></li><li data-collection="hors" data-type="livre"><article class="produit" data-produit="livre-humains" data-collection="hors" data-type="livre" data-envol-carte>
+  <div class="produit-visuel">
+    <figure class="media produit-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/p-livre-humains-640.webp" srcset="/assets/images/p-livre-humains-320.webp 320w, /assets/images/p-livre-humains-640.webp 640w" sizes="(max-width: 760px) 46vw, 22vw" alt="Livre de fables Les humains et nous" width="640" height="640" loading="lazy" decoding="async">
+  </picture>
+</figure>
+  </div>
+  <h3 class="produit-nom">Livre « Les humains et nous »</h3>
+  <p class="produit-coll">Hors collection</p>
+  <p class="produit-bas">
+    <span class="produit-prix" data-prix>12,00 €</span>
+    <button type="button" class="bouton-ajout" data-ajouter="livre-humains" data-nom="Livre « Les humains et nous »" data-prix="12" data-image="/assets/images/p-livre-humains-320.webp" aria-label="Ajouter : Livre « Les humains et nous »">Ajouter</button>
+  </p>
+</article></li>
+    </ul>
+    <p class="aucun" data-aucun hidden>Aucun article pour ce choix : essayez une autre collection.</p>
+    <p class="mention-demo">Panier de démonstration : aucune commande n&#39;est passée.</p>
+  </div>
+</section>
+<section class="livraison fond-vert" id="livraison" aria-labelledby="livraison-titre">
+  <div class="conteneur livraison-grille">
+    <svg class="tampon" viewBox="0 0 200 200" aria-hidden="true" data-effet="tampon">
+      <g class="tampon-g">
+        <circle cx="100" cy="100" r="86"/><circle cx="100" cy="100" r="70"/>
+        <path d="M30 100 C 60 86 80 114 100 100 S 140 86 170 100"/><path d="M30 116 C 60 102 80 130 100 116 S 140 102 170 116"/>
+        <text x="100" y="62" text-anchor="middle">STRASBOURG</text><text x="100" y="152" text-anchor="middle">FRANCE · BELGIQUE</text>
+      </g>
+    </svg>
+    <div>
+      <h2 id="livraison-titre" data-anime="lignes">Livraison et paiement</h2>
+      <ul class="livraison-liste" data-anime="cascade">
+        <li>Préparé et expédié depuis Strasbourg sous 7 jours ouvrables au plus après le paiement.</li>
+        <li>France métropolitaine et Belgique : lettre suivie ou Colissimo. Frais de port affichés au panier.</li>
+        <li>Paiement par carte (Stripe) ou par PayPal. 14 jours pour changer d&#39;avis.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+<section class="bande" aria-labelledby="bande-titre">
+  <div class="conteneur bande-grille">
+    <div>
+      <h2 id="bande-titre" data-anime="lignes">Une question sur un article ?</h2>
+      <p>Séverine répond à toutes les questions par e-mail.</p>
+    </div>
+    <p><a href="/contact?sujet=commande" class="bouton" data-libelle="Contact">Écrire à Séverine</a></p>
+  </div>
+</section>
+</main>
+<footer class="pied" id="pied">
+  <div class="conteneur pied-grille">
+    <div class="pied-marque">
+      <img src="/assets/images/logo-clair.svg" alt="" width="112" height="55" loading="lazy">
+      <p class="pied-nom">Miroukou</p>
+      <p>Papeterie design et illustrations, dessinées à la main à Strasbourg et imprimées en France sur papier recyclé.</p>
+    </div>
+    <div>
+      <p class="pied-titre">Contact</p>
+      <p>Atelier à Strasbourg<br><a href="tel:+33650183813">06 50 18 38 13</a><br><a href="mailto:contact@miroukou.fr">contact@miroukou.fr</a></p>
+      <p>Miroukou est sur Facebook, Instagram, Pinterest et LinkedIn.</p>
+    </div>
+    <nav aria-label="Sommaire">
+      <p class="pied-titre">Sommaire</p>
+      <ul><li><a href="/" data-libelle="Accueil">Accueil</a></li><li><a href="/boutique" data-libelle="La boutique" aria-current="page">La boutique</a></li><li><a href="/atelier" data-libelle="L&#39;atelier">L&#39;atelier</a></li><li><a href="/sur-mesure" data-libelle="Sur mesure et pros">Sur mesure et pros</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li><li><a href="#haut" data-sans-transition>Retour en haut</a></li></ul>
+    </nav>
+    <div>
+      <p class="pied-titre">Suivre Miroukou</p>
+      <p>Lettre d&#39;information : 10 % sur votre première commande</p>
+      <p>Paiement par carte (Stripe) ou PayPal</p>
+    </div>
+  </div>
+  <div class="conteneur pied-bas">
+    <p>Mentions légales : à compléter · Politique de confidentialité : à compléter · Conditions générales de vente : à compléter</p>
+    <p>Maquette de démonstration : paiement, panier et formulaires sont simulés, rien n&#39;est envoyé.</p>
+    <p>© Miroukou, Séverine Vos</p>
+  </div>
+</footer>
+<div data-barre-fixe>
+  <a class="bouton bouton--contour" href="tel:+33650183813">Appeler</a>
+  <button type="button" class="bouton panier-bouton panier-bouton--barre" data-panier-ouvrir data-envol-cible aria-controls="panier">Panier <span class="panier-compte" data-panier-compte>0</span></button>
+</div>
+<div class="panier" id="panier" data-panier role="dialog" aria-modal="true" aria-labelledby="panier-titre" data-recouvrement hidden>
+  <div class="panier-voile" data-panier-fermer></div>
+  <div class="panier-boite">
+    <div class="panier-tete"><h2 id="panier-titre">Votre panier</h2><button type="button" class="panier-fermer" data-panier-fermer>Fermer</button></div>
+    <div class="panier-corps" data-panier-corps></div>
+    <div class="panier-pied">
+      <p class="panier-offert" data-panier-offert>Marque-page Miroukou offert dès 15 € d&#39;achat</p>
+      <p class="panier-total"><span>Total des articles</span><strong data-panier-total>0,00 €</strong></p>
+      <p class="panier-livraison">Frais de port calculés à la commande · France métropolitaine et Belgique</p>
+      <button type="button" class="bouton panier-commander" data-panier-commander>Commander (simulation)</button>
+      <p class="panier-simule" data-panier-simule hidden tabindex="-1">Commande simulée : rien n&#39;a été envoyé ni payé. Sur le vrai site, le paiement se fait par carte (Stripe) ou par PayPal.</p>
+    </div>
+  </div>
+  <p class="visuellement-cache" aria-live="polite" data-panier-annonce></p>
+  <script type="application/json" data-panier-textes>{"vide":"Votre panier est vide : les carnets vous attendent.","retirer":"Retirer","ajoute":"ajouté au panier","offert":"Marque-page Miroukou offert dès 15 € d'achat","offertOk":"Le marque-page Miroukou est offert avec votre commande"}</script>
+</div>
+</body>
+</html>

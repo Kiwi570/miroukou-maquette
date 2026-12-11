@@ -1,0 +1,7 @@
+[
+  { "id": "art-nouveau", "nom": "Esprit Art Nouveau", "phrase": "La rondeur des tracés de l'Art Nouveau, en hommage à un art qui nous touche beaucoup.", "articles": "15 articles", "des": "dès 2,50 €", "image": "dessin-lion", "animal": "Le lion de feu" },
+  { "id": "mer", "nom": "Mer", "phrase": "Seiches, poissons, mouettes, raie manta : chaque article porte une petite phrase positive.", "articles": "16 articles", "des": "dès 2,50 €", "image": "dessin-tortue", "animal": "La tortue de mer" },
+  { "id": "oiseaux", "nom": "Les oiseaux", "phrase": "L'oiseau du jardin qui picore, se baigne dans une flaque ou se pose sur une branche.", "articles": "15 articles", "des": "dès 3,00 €", "image": "dessin-mesange", "animal": "La mésange bleue" },
+  { "id": "trombinoscope", "nom": "Trombinoscope", "phrase": "Des portraits de chiens et de chats, race par race, en badges de métal.", "articles": "plus de 20 articles", "des": "dès 3,00 €", "image": "badge-persan", "animal": "Le persan noir et blanc" },
+  { "id": "miroukou", "nom": "Miroukou", "phrase": "La chatte blanche de l'atelier, dans ses positions les plus cocasses.", "articles": "3 articles", "des": "dès 2,50 €", "image": "dessin-miroukou-fleurs", "animal": "Miroukou dans les fleurs" }
+]

@@ -1,0 +1,19 @@
+{
+ "id": "20261211-185511-standard-cible-partiel",
+ "date": "2026-12-11T17:56:17.273Z",
+ "date_locale": "2026-12-11T18:56:17+01:00",
+ "niveau": "standard",
+ "pages": "/atelier",
+ "etapes": [
+  "fichiers",
+  "mesures",
+  "mouvement",
+  "captures"
+ ],
+ "version": "1",
+ "echecs": 0,
+ "aRegarder": 4,
+ "nonLances": 0,
+ "manquants": 0,
+ "statut": "complet"
+}

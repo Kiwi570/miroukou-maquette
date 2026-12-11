@@ -1,0 +1,15 @@
+{
+  "nom": "Miroukou",
+  "adresse": "https://miroukou-maquette.vercel.app",
+  "siteActuel": "www.miroukou.fr",
+  "version": 1,
+  "langues": ["fr"],
+  "navigation": ["accueil", "boutique", "atelier", "sur-mesure", "contact"],
+  "actionEntete": null,
+  "couleurs": { "fond": "#F8F6F1", "texte": "#1E2447", "voile": "#1E2447", "ouverture": "#1E2447", "menu": "#1E2447", "theme": "#F8F6F1" },
+  "formeVoile": "rideau",
+  "contact": { "telephone": "06 50 18 38 13", "telephoneLien": "+33650183813", "email": "contact@miroukou.fr", "adresse": "Atelier à Strasbourg" },
+  "polices": ["/assets/polices/sorts-mill-goudy-latin-400-normal.woff2", "/assets/polices/nunito-sans-latin-400-normal.woff2"],
+  "imagePartage": "miroukou-photo-1280.webp",
+  "curseur": false
+}

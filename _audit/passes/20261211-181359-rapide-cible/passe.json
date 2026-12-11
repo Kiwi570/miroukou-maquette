@@ -1,0 +1,14 @@
+{
+ "id": "20261211-181359-rapide-cible",
+ "date": "2026-12-11T17:25:54.061Z",
+ "date_locale": "2026-12-11T18:25:54+01:00",
+ "niveau": "rapide",
+ "pages": "/boutique,/atelier,/sur-mesure,/contact",
+ "etapes": "toutes",
+ "version": "1",
+ "echecs": 17,
+ "aRegarder": 16,
+ "nonLances": 1,
+ "manquants": 0,
+ "statut": "échecs"
+}

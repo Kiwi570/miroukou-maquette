@@ -293,7 +293,7 @@
   "beaute": 4
  },
  {
-  "source": "recu/vous-avez-besoin-dessin.jpg",
+  "source": "recu/derive/nina-velours.jpg",
   "nom": "nina-velours",
   "role": "galerie",
   "ratio": "2:1",
@@ -1109,6 +1109,182 @@
    640
   ],
   "alt": "Livre de fables Les humains et nous",
+  "beaute": 3
+ },
+ {
+  "source": "recu/derive/trait-oiseau.jpg",
+  "nom": "trait-oiseau",
+  "role": "galerie",
+  "ratio": "4:3",
+  "largeurs": [
+   480,
+   800
+  ],
+  "cadrage": [
+   50,
+   50
+  ],
+  "alt": "Le trait d'un oiseau sur une branche fleurie, avant la couleur",
+  "beaute": 3
+ },
+ {
+  "source": "recu/bons-tirer-miroukou.jpg",
+  "nom": "bons-a-tirer",
+  "role": "galerie",
+  "ratio": "4:3",
+  "largeurs": [
+   480,
+   700
+  ],
+  "cadrage": [
+   50,
+   38
+  ],
+  "alt": "Bons à tirer des cartes Oiseaux : cigognes et rouge-gorge sur des feuilles imprimées",
+  "beaute": 3
+ },
+ {
+  "source": "recu/dessins-miroukou-severine.jpg",
+  "nom": "severine-miroukou-dessin",
+  "role": "galerie",
+  "ratio": "2:1",
+  "largeurs": [
+   480,
+   880
+  ],
+  "cadrage": [
+   50,
+   50
+  ],
+  "alt": "Miroukou et Séverine, dessinées par Séverine",
+  "beaute": 4
+ },
+ {
+  "source": "recu/boutiques/midori.jpg",
+  "nom": "boutique-midori",
+  "role": "galerie",
+  "ratio": "4:3",
+  "largeurs": [
+   360,
+   520
+  ],
+  "cadrage": [
+   50,
+   50
+  ],
+  "alt": "La boutique Midori, Art Japonais, à Strasbourg : étagères de céramiques et de papeterie",
+  "beaute": 3
+ },
+ {
+  "source": "recu/boutiques/office-strasbourg.jpg",
+  "nom": "boutique-office-strasbourg",
+  "role": "galerie",
+  "ratio": "4:3",
+  "largeurs": [
+   360,
+   520
+  ],
+  "cadrage": [
+   50,
+   50
+  ],
+  "alt": "La façade de l'Office de Tourisme de Strasbourg, place de la Cathédrale",
+  "beaute": 3
+ },
+ {
+  "source": "recu/boutiques/totem.jpg",
+  "nom": "boutique-totem",
+  "role": "galerie",
+  "ratio": "4:3",
+  "largeurs": [
+   360,
+   520
+  ],
+  "cadrage": [
+   50,
+   50
+  ],
+  "alt": "La vitrine de la Librairie Totem, rue Principale à Schiltigheim",
+  "beaute": 3
+ },
+ {
+  "source": "recu/boutiques/thomas.jpg",
+  "nom": "boutique-thomas",
+  "role": "galerie",
+  "ratio": "4:3",
+  "largeurs": [
+   360,
+   520
+  ],
+  "cadrage": [
+   50,
+   50
+  ],
+  "alt": "L'atelier de Thomas à Schiltigheim : un mur d'objets, de cadres et de coussins",
+  "beaute": 3
+ },
+ {
+  "source": "recu/boutiques/sundgau.jpg",
+  "nom": "boutique-sundgau",
+  "role": "galerie",
+  "ratio": "4:3",
+  "largeurs": [
+   360,
+   520
+  ],
+  "cadrage": [
+   50,
+   50
+  ],
+  "alt": "L'intérieur de l'Office du tourisme du Sundgau à Altkirch",
+  "beaute": 3
+ },
+ {
+  "source": "recu/boutiques/creastore.jpg",
+  "nom": "boutique-creastore",
+  "role": "galerie",
+  "ratio": "4:3",
+  "largeurs": [
+   360,
+   520
+  ],
+  "cadrage": [
+   50,
+   50
+  ],
+  "alt": "Créastore à Colombey-les-Belles : une grande halle aux poutres apparentes",
+  "beaute": 3
+ },
+ {
+  "source": "recu/boutiques/regards-nature.jpg",
+  "nom": "boutique-regards-nature",
+  "role": "galerie",
+  "ratio": "4:3",
+  "largeurs": [
+   360,
+   520
+  ],
+  "cadrage": [
+   50,
+   50
+  ],
+  "alt": "La boutique Regards Nature du Jardin Botanique de Liège : livres et papeterie",
+  "beaute": 3
+ },
+ {
+  "source": "recu/boutiques/soleil.jpg",
+  "nom": "boutique-soleil",
+  "role": "galerie",
+  "ratio": "4:3",
+  "largeurs": [
+   360,
+   520
+  ],
+  "cadrage": [
+   50,
+   50
+  ],
+  "alt": "La vitrine de 1 2 3 Soleil à Antibes, décorée de cœurs",
   "beaute": 3
  },
  {

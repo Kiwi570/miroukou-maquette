@@ -1,0 +1,287 @@
+{
+  "dossier": "/home/claude/miroukou-maquette/recu/derive",
+  "date": "2026-12-14T22:52:10.809Z",
+  "detection": "mesures sharp seulement",
+  "planches": [
+    "planche.jpg"
+  ],
+  "legende_planche": "cadre jaune : sujet ; croix rouge : cadrage ; fond rose : à vérifier",
+  "doublons": [
+    {
+      "garder": "miroukou-trait-epais.png",
+      "ecarter": "miroukou-trait.png",
+      "type": "doublon",
+      "distance": 7,
+      "ressemblance": 0.95
+    }
+  ],
+  "images": [
+    {
+      "fichier": "miroukou-trait-epais.png",
+      "nom": "miroukou-trait-epais",
+      "drapeau": null,
+      "largeur": 536,
+      "hauteur": 909,
+      "ratio": "0.59",
+      "ratio_valeur": 0.59,
+      "orientation": "portrait",
+      "format": "png",
+      "poids": 23250,
+      "transparence": true,
+      "sujet": {
+        "x": 10.5,
+        "y": 3.1,
+        "l": 84.2,
+        "h": 93.8,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        55,
+        48
+      ],
+      "cadrage_css": "55% 48%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.21,
+          "ton": "clair",
+          "recouvre_sujet": 0.69
+        },
+        {
+          "cote": "droite",
+          "score": 0,
+          "ton": "clair",
+          "recouvre_sujet": 0.81
+        },
+        {
+          "cote": "haut",
+          "score": 0,
+          "ton": "clair",
+          "recouvre_sujet": 0.77
+        },
+        {
+          "cote": "bas",
+          "score": 0,
+          "ton": "clair",
+          "recouvre_sujet": 0.77
+        }
+      ],
+      "qualite": {
+        "nettete": 83.7,
+        "bruit": 0.05,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "536 px de large"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "133732b3b58d0921",
+      "drapeaux": [
+        "petite"
+      ]
+    },
+    {
+      "fichier": "miroukou-trait.png",
+      "nom": "miroukou-trait",
+      "drapeau": null,
+      "largeur": 536,
+      "hauteur": 909,
+      "ratio": "0.59",
+      "ratio_valeur": 0.59,
+      "orientation": "portrait",
+      "format": "png",
+      "poids": 19907,
+      "transparence": true,
+      "sujet": {
+        "x": 15.8,
+        "y": 3.1,
+        "l": 63.2,
+        "h": 71.9,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        52,
+        25
+      ],
+      "cadrage_css": "52% 25%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.56,
+          "ton": "clair",
+          "recouvre_sujet": 0.18
+        },
+        {
+          "cote": "gauche",
+          "score": 0.53,
+          "ton": "clair",
+          "recouvre_sujet": 0.43
+        },
+        {
+          "cote": "droite",
+          "score": 0.37,
+          "ton": "clair",
+          "recouvre_sujet": 0.34
+        },
+        {
+          "cote": "haut",
+          "score": 0.26,
+          "ton": "clair",
+          "recouvre_sujet": 0.58
+        }
+      ],
+      "qualite": {
+        "nettete": 95.7,
+        "bruit": 0,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "536 px de large"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "13333633250d0901",
+      "doublon_de": {
+        "fichier": "miroukou-trait-epais.png",
+        "type": "doublon",
+        "distance": 7,
+        "ressemblance": 0.95
+      },
+      "drapeaux": [
+        "petite",
+        "doublon de miroukou-trait-epais.png"
+      ]
+    },
+    {
+      "fichier": "nina-velours.jpg",
+      "nom": "nina-velours",
+      "drapeau": null,
+      "largeur": 1662,
+      "hauteur": 823,
+      "ratio": "2:1",
+      "ratio_valeur": 2.019,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 82871,
+      "transparence": false,
+      "sujet": {
+        "x": 3.1,
+        "y": 12.5,
+        "l": 87.5,
+        "h": 75,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        48,
+        59
+      ],
+      "cadrage_css": "48% 59%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.49,
+          "ton": "clair",
+          "recouvre_sujet": 0.56
+        },
+        {
+          "cote": "droite",
+          "score": 0.33,
+          "ton": "clair",
+          "recouvre_sujet": 0.57
+        },
+        {
+          "cote": "bas",
+          "score": 0.16,
+          "ton": "clair",
+          "recouvre_sujet": 0.56
+        },
+        {
+          "cote": "gauche",
+          "score": 0.05,
+          "ton": "clair",
+          "recouvre_sujet": 0.69
+        }
+      ],
+      "qualite": {
+        "nettete": 48.3,
+        "bruit": 0.27,
+        "compression": 1.13,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": null,
+      "empreinte": "22816161313161a1",
+      "drapeaux": []
+    },
+    {
+      "fichier": "trait-oiseau.jpg",
+      "nom": "trait-oiseau",
+      "drapeau": null,
+      "largeur": 800,
+      "hauteur": 800,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "jpeg",
+      "poids": 68344,
+      "transparence": false,
+      "sujet": {
+        "x": 0,
+        "y": 15.6,
+        "l": 100,
+        "h": 71.9,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        50,
+        50
+      ],
+      "cadrage_css": "50% 50%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.6,
+          "ton": "clair",
+          "recouvre_sujet": 0.55
+        },
+        {
+          "cote": "droite",
+          "score": 0.57,
+          "ton": "clair",
+          "recouvre_sujet": 0.72
+        },
+        {
+          "cote": "bas",
+          "score": 0.57,
+          "ton": "clair",
+          "recouvre_sujet": 0.64
+        },
+        {
+          "cote": "gauche",
+          "score": 0.53,
+          "ton": "clair",
+          "recouvre_sujet": 0.72
+        }
+      ],
+      "qualite": {
+        "nettete": 115.4,
+        "bruit": 0.26,
+        "compression": 0.98,
+        "faible": true,
+        "raisons": [
+          "800 px de large"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "08090b1b3ecde6c6",
+      "drapeaux": [
+        "petite"
+      ]
+    }
+  ]
+}

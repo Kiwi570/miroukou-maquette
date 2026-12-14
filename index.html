@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="fr" data-v="2">
+<html lang="fr" data-v="3">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -35,15 +35,15 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 })();</script>
 <link rel="preload" href="/assets/polices/sorts-mill-goudy-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/polices/nunito-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/css/socle.css?v=2">
-<link rel="stylesheet" href="/assets/css/site.css?v=2">
+<link rel="stylesheet" href="/assets/css/socle.css?v=3">
+<link rel="stylesheet" href="/assets/css/site.css?v=3">
 <style>@font-face{font-family:'Sorts Mill Goudy';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Nunito Sans';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Goudy secours';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Nunito secours';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}</style>
-<link rel="modulepreload" href="/assets/js/site.js?v=2">
-<link rel="modulepreload" href="/assets/js/socle/index.js?v=2">
+<link rel="modulepreload" href="/assets/js/site.js?v=3">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=3">
 <script src="/assets/vendor/gsap.min.js" defer></script>
 <script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
 <script src="/assets/vendor/SplitText.min.js" defer></script>
-<script type="module" src="/assets/js/site.js?v=2"></script>
+<script type="module" src="/assets/js/site.js?v=3"></script>
 <meta name="theme-color" content="#F8F6F1">
 <link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
@@ -300,12 +300,22 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
   </div>
 </section>
 <section class="histoire fond-nuit" id="histoire" aria-labelledby="histoire-titre">
-  <div class="histoire-photo">
-    <figure class="media " data-fx="parallaxe" style="--cadrage:50% 50%">
+  <div class="histoire-duo" data-effet="duo">
+    <div class="duo-cartes">
+      <figure class="duo-carte duo-photo">
+        <figure class="media " style="--cadrage:50% 50%">
   <picture>
-    <img src="/assets/images/miroukou-carre-1500.webp" srcset="/assets/images/miroukou-carre-640.webp 640w, /assets/images/miroukou-carre-1080.webp 1080w, /assets/images/miroukou-carre-1500.webp 1500w" sizes="(max-width: 760px) 100vw, 55vw" alt="Miroukou, la chatte blanche de Séverine, les yeux mi-clos dans une couverture bleu nuit" width="1500" height="1500" loading="lazy" decoding="async">
+    <img src="/assets/images/miroukou-carre-1500.webp" srcset="/assets/images/miroukou-carre-640.webp 640w, /assets/images/miroukou-carre-1080.webp 1080w, /assets/images/miroukou-carre-1500.webp 1500w" sizes="(max-width: 760px) 70vw, 30vw" alt="Miroukou, la chatte blanche de Séverine, les yeux mi-clos dans une couverture bleu nuit" width="1500" height="1500" loading="lazy" decoding="async">
   </picture>
 </figure>
+        <figcaption>Miroukou, en vrai</figcaption>
+      </figure>
+      <figure class="duo-carte duo-dessin">
+        <img class="duo-trait" src="/assets/images/miroukou-trait-360.webp" srcset="/assets/images/miroukou-trait-360.webp 360w, /assets/images/miroukou-trait-720.webp 720w" sizes="(max-width: 760px) 40vw, 18vw" width="360" height="611" alt="Miroukou dessinée par Séverine : une chatte assise, au trait, avec un petit cœur rouge" loading="lazy" decoding="async">
+        <figcaption>… et en dessin</figcaption>
+      </figure>
+    </div>
+    <button type="button" class="duo-bouton" data-duo aria-pressed="false" data-texte-photo="Mettre la photo devant">Mettre le dessin devant</button>
   </div>
   <div class="histoire-texte">
     <svg class="moustaches" viewBox="0 0 220 90" aria-hidden="true" data-effet="moustaches">
@@ -336,7 +346,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
     <p>Des portraits race par race, créés pour les quatre ans de la marque. Le badge seul 3,00 €, la série de quatre broches 10,00 €.</p>
   </div>
   <ul class="trombi-rangee" data-effet="badges-qui-roulent">
-    <li class="badge" style="--i:0" data-envol-carte>
+    <li class="badge" style="--i:0;--zoom:1.23" data-envol-carte>
       <div class="badge-carte">
         <button type="button" class="badge-face" aria-expanded="false" aria-controls="badge-verso-0" aria-label="Retourner le badge : Siamois">
           <span class="badge-rond"><figure class="media " style="--cadrage:50% 50%">
@@ -353,7 +363,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
       </div>
       <span class="badge-nom">Siamois</span>
       <span class="badge-prix" data-prix>3,00 €</span>
-    </li><li class="badge" style="--i:1" data-envol-carte>
+    </li><li class="badge" style="--i:1;--zoom:1.23" data-envol-carte>
       <div class="badge-carte">
         <button type="button" class="badge-face" aria-expanded="false" aria-controls="badge-verso-1" aria-label="Retourner le badge : Shiba">
           <span class="badge-rond"><figure class="media " style="--cadrage:50% 50%">
@@ -370,7 +380,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
       </div>
       <span class="badge-nom">Shiba</span>
       <span class="badge-prix" data-prix>3,00 €</span>
-    </li><li class="badge" style="--i:2" data-envol-carte>
+    </li><li class="badge" style="--i:2;--zoom:1.27" data-envol-carte>
       <div class="badge-carte">
         <button type="button" class="badge-face" aria-expanded="false" aria-controls="badge-verso-2" aria-label="Retourner le badge : Teckel">
           <span class="badge-rond"><figure class="media " style="--cadrage:50% 50%">
@@ -387,7 +397,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
       </div>
       <span class="badge-nom">Teckel</span>
       <span class="badge-prix" data-prix>3,00 €</span>
-    </li><li class="badge" style="--i:3" data-envol-carte>
+    </li><li class="badge" style="--i:3;--zoom:1.07" data-envol-carte>
       <div class="badge-carte">
         <button type="button" class="badge-face" aria-expanded="false" aria-controls="badge-verso-3" aria-label="Retourner le badge : Labrador">
           <span class="badge-rond"><figure class="media " style="--cadrage:50% 50%">
@@ -404,7 +414,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
       </div>
       <span class="badge-nom">Labrador</span>
       <span class="badge-prix" data-prix>3,00 €</span>
-    </li><li class="badge" style="--i:4" data-envol-carte>
+    </li><li class="badge" style="--i:4;--zoom:1.12" data-envol-carte>
       <div class="badge-carte">
         <button type="button" class="badge-face" aria-expanded="false" aria-controls="badge-verso-4" aria-label="Retourner le badge : Chat noir">
           <span class="badge-rond"><figure class="media " style="--cadrage:50% 50%">
@@ -421,7 +431,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
       </div>
       <span class="badge-nom">Chat noir</span>
       <span class="badge-prix" data-prix>3,00 €</span>
-    </li><li class="badge" style="--i:5" data-envol-carte>
+    </li><li class="badge" style="--i:5;--zoom:1.14" data-envol-carte>
       <div class="badge-carte">
         <button type="button" class="badge-face" aria-expanded="false" aria-controls="badge-verso-5" aria-label="Retourner le badge : Chartreux">
           <span class="badge-rond"><figure class="media " style="--cadrage:50% 50%">
@@ -438,7 +448,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
       </div>
       <span class="badge-nom">Chartreux</span>
       <span class="badge-prix" data-prix>3,00 €</span>
-    </li><li class="badge" style="--i:6" data-envol-carte>
+    </li><li class="badge" style="--i:6;--zoom:1.14" data-envol-carte>
       <div class="badge-carte">
         <button type="button" class="badge-face" aria-expanded="false" aria-controls="badge-verso-6" aria-label="Retourner le badge : Écaille de tortue">
           <span class="badge-rond"><figure class="media " style="--cadrage:50% 50%">
@@ -536,10 +546,20 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
           <input id="lettre-email" name="email" type="email" autocomplete="email" required placeholder="prenom@exemple.fr">
           <button type="submit" class="bouton">M&#39;inscrire</button>
         </div>
-        <p class="lettre-rgpd">Votre e-mail ne sert qu&#39;à la lettre de Miroukou, désinscription en un clic. Politique de confidentialité : à compléter.</p>
+        <p class="lettre-rgpd">Votre e-mail ne sert qu&#39;à la lettre de Miroukou, désinscription en un clic.</p>
         <p class="lettre-message" data-message-envoi hidden>Inscription simulée : aucune adresse n&#39;a été enregistrée.</p>
       </form>
-      <p><a href="/boutique" class="bouton bouton--clair" data-libelle="La boutique">Aller à la boutique</a></p>
+      <div class="fin-bas">
+        <p><a href="/boutique" class="bouton bouton--clair" data-libelle="La boutique">Aller à la boutique</a></p>
+        <a class="fin-carte" href="/boutique?collection=oiseaux&amp;type=cartes" data-libelle="La boutique" data-effet="carte-postale">
+          <figure class="media fin-carte-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/p-carte-troglodyte-640.webp" srcset="/assets/images/p-carte-troglodyte-320.webp 320w, /assets/images/p-carte-troglodyte-640.webp 640w" sizes="(max-width: 760px) 46vw, 240px" alt="Carte postale vernie Troglodyte mignon" width="640" height="640" loading="lazy" decoding="async">
+  </picture>
+</figure>
+          <span class="fin-carte-texte">Un petit mot à envoyer : les cartes postales vernies, 3,00 €</span>
+        </a>
+      </div>
     </div>
   </div>
 </section>

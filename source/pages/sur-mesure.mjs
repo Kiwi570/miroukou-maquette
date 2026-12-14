@@ -63,7 +63,10 @@ export default (c) => {
 
 <section class="comment" id="comment" aria-labelledby="comment-titre">
   <div class="conteneur comment-grille">
-    ${m('grok/carnet-croquis', { classe: 'comment-media', sizes: '(max-width: 760px) 92vw, 46vw', ratio: '3 / 2' })}
+    <figure class="comment-visuel">
+      ${m('severine-miroukou-dessin', { classe: 'comment-media', sizes: '(max-width: 760px) 92vw, 46vw', ratio: '2 / 1' })}
+      <figcaption>${c.t('surMesure.commentLegende')}</figcaption>
+    </figure>
     <div>
       <p class="surtitre">${c.t('surMesure.commentSurtitre')}</p>
       <h2 id="comment-titre" data-anime="lignes">${c.t('surMesure.commentTitre')}</h2>
@@ -88,10 +91,9 @@ export default (c) => {
         ${m(`offre-${['', '10', '17', '30'][n]}`, { classe: 'offre-media', sizes: '(max-width: 760px) 92vw, 30vw', ratio: '4 / 3', cadrage: '50% 72%' })}
         <p class="offre-nom">${c.t(`surMesure.o${n}t`)}</p>
         <p class="offre-prix" data-prix>${c.t(`surMesure.o${n}p`)}</p>
-        <p class="offre-texte">${c.t('surMesure.oTexte')}</p>
       </li>`)}
     </ul>
-    <p class="cadeaux-finitions">${c.t('surMesure.finitions')}</p>
+    <p class="cadeaux-finitions">${c.t('surMesure.oTexte')} ${c.t('surMesure.finitions')}</p>
     <p>${c.lien('contact', { params: 'sujet=cadeaux', classe: 'bouton', texte: c.t('surMesure.cadeauxAction') })}</p>
   </div>
 </section>

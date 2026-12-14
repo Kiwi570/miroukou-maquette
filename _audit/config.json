@@ -1,46 +1,50 @@
 {
- "siteActuel": "www.miroukou.fr",
- "pagesTypes": [
-  "/",
-  "/boutique",
-  "/atelier",
-  "/sur-mesure",
-  "/contact"
- ],
- "effets": [
-  "lampe",
-  "animaux-qui-se-posent",
-  "coffrets-en-eventail",
-  "eclat-vernis",
-  "moustaches",
-  "badges-qui-roulent",
-  "ondes-boutiques",
-  "avis-qui-tournent",
-  "eventail-boutique",
-  "tampon",
-  "respiration",
-  "frise",
-  "balancoire",
-  "feuilles",
-  "bandeau-nina",
-  "crayon",
-  "offres-depliees",
-  "timbre",
-  "tirages"
- ],
- "lieuxReels": [
-  "Strasbourg",
-  "Schiltigheim",
-  "Eurométropole",
-  "Altkirch",
-  "Sundgau",
-  "Antibes",
-  "Colombey-les-Belles",
-  "Liège"
- ],
- "momentGestes": [
-  "[data-couv=\"chouette\"]",
-  "[data-couv=\"seiches\"]",
-  "[data-couv=\"poissons\"]"
- ]
+  "siteActuel": "www.miroukou.fr",
+  "pagesTypes": [
+    "/",
+    "/boutique",
+    "/atelier",
+    "/sur-mesure",
+    "/contact"
+  ],
+  "effets": [
+    "lampe",
+    "animaux-qui-se-posent",
+    "coffrets-en-eventail",
+    "eclat-vernis",
+    "moustaches",
+    "badges-qui-roulent",
+    "ondes-boutiques",
+    "avis-qui-tournent",
+    "eventail-boutique",
+    "tampon",
+    "respiration",
+    "frise",
+    "balancoire",
+    "feuilles",
+    "bandeau-nina",
+    "crayon",
+    "offres-depliees",
+    "timbre",
+    "tirages",
+    "duo",
+    "chapitres",
+    "polaroids",
+    "carte-postale"
+  ],
+  "lieuxReels": [
+    "Strasbourg",
+    "Schiltigheim",
+    "Eurométropole",
+    "Altkirch",
+    "Sundgau",
+    "Antibes",
+    "Colombey-les-Belles",
+    "Liège"
+  ],
+  "momentGestes": [
+    "[data-couv=\"chouette\"]",
+    "[data-couv=\"seiches\"]",
+    "[data-couv=\"poissons\"]"
+  ]
 }

@@ -4,7 +4,7 @@
    accrochent la lumière sur leurs bords. Avant le premier geste, la lampe se promène seule ; elle s'arrête au premier
    geste, définitivement. Sans WebGL : un reflet CSS posé sur le seul dessin (masque du vernis).
    Rien n'est lu dans la mise en page pendant le défilement : positions gardées, recalculées au redimensionnement. */
-import { boucle } from './socle/index.js?v=2';
+import { boucle } from './socle/index.js?v=3';
 
 const VS = `attribute vec2 p; varying vec2 v; void main(){ v = vec2(p.x * .5 + .5, .5 - p.y * .5); gl_Position = vec4(p, 0., 1.); }`;
 const FS = `precision mediump float;

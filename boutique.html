@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="fr" data-v="2">
+<html lang="fr" data-v="3">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -35,15 +35,15 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 })();</script>
 <link rel="preload" href="/assets/polices/sorts-mill-goudy-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/polices/nunito-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/css/socle.css?v=2">
-<link rel="stylesheet" href="/assets/css/site.css?v=2">
+<link rel="stylesheet" href="/assets/css/socle.css?v=3">
+<link rel="stylesheet" href="/assets/css/site.css?v=3">
 <style>@font-face{font-family:'Sorts Mill Goudy';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Nunito Sans';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Goudy secours';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Nunito secours';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}</style>
-<link rel="modulepreload" href="/assets/js/site.js?v=2">
-<link rel="modulepreload" href="/assets/js/socle/index.js?v=2">
+<link rel="modulepreload" href="/assets/js/site.js?v=3">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=3">
 <script src="/assets/vendor/gsap.min.js" defer></script>
 <script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
 <script src="/assets/vendor/SplitText.min.js" defer></script>
-<script type="module" src="/assets/js/site.js?v=2"></script>
+<script type="module" src="/assets/js/site.js?v=3"></script>
 <meta name="theme-color" content="#F8F6F1">
 <link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
@@ -143,9 +143,9 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
         <button type="button" class="filtre" data-filtre-coll="noel" aria-pressed="false">Noël</button><button type="button" class="filtre" data-filtre-coll="art-nouveau" aria-pressed="false">Esprit Art Nouveau</button><button type="button" class="filtre" data-filtre-coll="mer" aria-pressed="false">Mer</button><button type="button" class="filtre" data-filtre-coll="oiseaux" aria-pressed="false">Les oiseaux</button><button type="button" class="filtre" data-filtre-coll="trombinoscope" aria-pressed="false">Trombinoscope</button><button type="button" class="filtre" data-filtre-coll="miroukou" aria-pressed="false">Miroukou</button><button type="button" class="filtre" data-filtre-coll="hors" aria-pressed="false">Hors collection</button>
       </div>
       <div class="filtres-type">
-        <label for="filtre-type">Article</label>
+        <label for="filtre-type">Type d&#39;article</label>
         <select id="filtre-type" data-filtre-type>
-          <option value="tout">Tout</option>
+          <option value="tout">Tous les types</option>
           <option value="carnets">Carnets</option><option value="cahiers">Cahiers</option><option value="cartes">Cartes postales</option><option value="notes">Notes adhésives</option><option value="coffrets">Coffrets et boîtes</option><option value="badges">Badges</option><option value="bijoux">Boucles d&#39;oreilles</option><option value="papeterie">Petite papeterie</option><option value="livre">Livre</option>
         </select>
       </div>
@@ -153,46 +153,19 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
     </div>
   </div>
   <div class="conteneur">
-    <div class="coll-intros">
-      <div class="coll-intro" data-coll-intro="art-nouveau" hidden>
-        <figure class="media coll-intro-media" style="--cadrage:50% 50%">
+    <div class="chapitres" data-grille data-effet="chapitres">
+      <div class="chapitre" data-chapitre="noel">
+        <div class="chapitre-tete">
+          <figure class="media chapitre-media" style="--cadrage:50% 50%">
   <picture>
-    <img src="/assets/images/dessin-lion-960.webp" srcset="/assets/images/dessin-lion-480.webp 480w, /assets/images/dessin-lion-640.webp 640w, /assets/images/dessin-lion-960.webp 960w" sizes="120px" alt="Dessin du lion de feu, collection Esprit Art Nouveau" width="960" height="960" loading="lazy" decoding="async">
+    <img src="/assets/images/p-coffret-noel-3-640.webp" srcset="/assets/images/p-coffret-noel-3-320.webp 320w, /assets/images/p-coffret-noel-3-640.webp 640w" sizes="96px" alt="" width="640" height="640" loading="lazy" decoding="async">
   </picture>
 </figure>
-        <div><h3>Esprit Art Nouveau</h3><p>La rondeur des tracés de l&#39;Art Nouveau, en hommage à un art qui nous touche beaucoup.</p><p class="coll-intro-meta">15 articles · <span data-prix>dès 2,50 €</span></p></div>
-      </div><div class="coll-intro" data-coll-intro="mer" hidden>
-        <figure class="media coll-intro-media" style="--cadrage:50% 50%">
-  <picture>
-    <img src="/assets/images/dessin-tortue-960.webp" srcset="/assets/images/dessin-tortue-480.webp 480w, /assets/images/dessin-tortue-640.webp 640w, /assets/images/dessin-tortue-960.webp 960w" sizes="120px" alt="Dessin de la tortue de mer, « Partir à l&#39;aventure »" width="960" height="960" loading="lazy" decoding="async">
-  </picture>
-</figure>
-        <div><h3>Mer</h3><p>Seiches, poissons, mouettes, raie manta : chaque article porte une petite phrase positive.</p><p class="coll-intro-meta">16 articles · <span data-prix>dès 2,50 €</span></p></div>
-      </div><div class="coll-intro" data-coll-intro="oiseaux" hidden>
-        <figure class="media coll-intro-media" style="--cadrage:50% 50%">
-  <picture>
-    <img src="/assets/images/dessin-mesange-960.webp" srcset="/assets/images/dessin-mesange-480.webp 480w, /assets/images/dessin-mesange-640.webp 640w, /assets/images/dessin-mesange-960.webp 960w" sizes="120px" alt="Dessin de la mésange bleue sur fond rouge corail" width="960" height="960" loading="lazy" decoding="async">
-  </picture>
-</figure>
-        <div><h3>Les oiseaux</h3><p>L&#39;oiseau du jardin qui picore, se baigne dans une flaque ou se pose sur une branche.</p><p class="coll-intro-meta">15 articles · <span data-prix>dès 3,00 €</span></p></div>
-      </div><div class="coll-intro" data-coll-intro="trombinoscope" hidden>
-        <figure class="media coll-intro-media" style="--cadrage:50% 50%">
-  <picture>
-    <img src="/assets/images/badge-persan-960.webp" srcset="/assets/images/badge-persan-480.webp 480w, /assets/images/badge-persan-640.webp 640w, /assets/images/badge-persan-960.webp 960w" sizes="120px" alt="Badge du Trombinoscope : un chat persan noir et blanc sur fond vert" width="960" height="960" loading="lazy" decoding="async">
-  </picture>
-</figure>
-        <div><h3>Trombinoscope</h3><p>Des portraits de chiens et de chats, race par race, en badges de métal.</p><p class="coll-intro-meta">plus de 20 articles · <span data-prix>dès 3,00 €</span></p></div>
-      </div><div class="coll-intro" data-coll-intro="miroukou" hidden>
-        <figure class="media coll-intro-media" style="--cadrage:50% 50%">
-  <picture>
-    <img src="/assets/images/dessin-miroukou-fleurs-640.webp" srcset="/assets/images/dessin-miroukou-fleurs-480.webp 480w, /assets/images/dessin-miroukou-fleurs-640.webp 640w" sizes="120px" alt="Miroukou, le chat blanc, assis sur une palissade parmi des fleurs roses" width="640" height="640" loading="lazy" decoding="async">
-  </picture>
-</figure>
-        <div><h3>Miroukou</h3><p>La chatte blanche de l&#39;atelier, dans ses positions les plus cocasses.</p><p class="coll-intro-meta">3 articles · <span data-prix>dès 2,50 €</span></p></div>
-      </div>
-    </div>
-    <ul class="grille-produits" data-anime="cascade" data-grille>
-      <li data-collection="noel" data-type="coffrets"><article class="produit" data-produit="coffret-noel-inedits" data-collection="noel" data-type="coffrets" data-envol-carte>
+          <div class="chapitre-texte"><h3>Noël</h3><p>Des articles prêts à offrir, dont des inédits.</p></div>
+          <p class="chapitre-meta"><span data-chapitre-compte>3</span> articles · <span data-prix>dès 10,00 €</span></p>
+        </div>
+        <ul class="grille-produits" data-anime="cascade">
+          <li data-collection="noel" data-type="coffrets"><article class="produit" data-produit="coffret-noel-inedits" data-collection="noel" data-type="coffrets" data-envol-carte>
   <div class="produit-visuel">
     <figure class="media produit-media" style="--cadrage:50% 50%">
   <picture>
@@ -201,7 +174,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 </figure>
     <span class="produit-etiquette">-10 %</span>
   </div>
-  <h3 class="produit-nom">Coffret de Noël (avec des inédits)</h3>
+  <h4 class="produit-nom">Coffret de Noël (avec des inédits)</h4>
   <p class="produit-coll">Noël</p>
   <p class="produit-bas">
     <span class="produit-prix" data-prix>28,50 € <s><span class="visuellement-cache">au lieu de </span>31,50 €</s></span>
@@ -215,7 +188,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
   </picture>
 </figure>
   </div>
-  <h3 class="produit-nom">Coffret de Noël (3 articles)</h3>
+  <h4 class="produit-nom">Coffret de Noël (3 articles)</h4>
   <p class="produit-coll">Noël</p>
   <p class="produit-bas">
     <span class="produit-prix" data-prix>17,00 €</span>
@@ -229,13 +202,26 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
   </picture>
 </figure>
   </div>
-  <h3 class="produit-nom">Coffret carré « Les notes adhésives »</h3>
+  <h4 class="produit-nom">Coffret carré « Les notes adhésives »</h4>
   <p class="produit-coll">Noël</p>
   <p class="produit-bas">
     <span class="produit-prix" data-prix>10,00 €</span>
     <button type="button" class="bouton-ajout" data-ajouter="coffret-carre-notes" data-nom="Coffret carré « Les notes adhésives »" data-prix="10" data-image="/assets/images/p-coffret-carre-notes-320.webp" aria-label="Ajouter : Coffret carré « Les notes adhésives »">Ajouter</button>
   </p>
-</article></li><li data-collection="art-nouveau" data-type="carnets"><article class="produit" data-produit="grand-carnet-renard" data-collection="art-nouveau" data-type="carnets" data-envol-carte>
+</article></li>
+        </ul>
+      </div><div class="chapitre" data-chapitre="art-nouveau">
+        <div class="chapitre-tete">
+          <figure class="media chapitre-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/dessin-lion-960.webp" srcset="/assets/images/dessin-lion-480.webp 480w, /assets/images/dessin-lion-640.webp 640w, /assets/images/dessin-lion-960.webp 960w" sizes="96px" alt="" width="960" height="960" loading="lazy" decoding="async">
+  </picture>
+</figure>
+          <div class="chapitre-texte"><h3>Esprit Art Nouveau</h3><p>La rondeur des tracés de l&#39;Art Nouveau, en hommage à un art qui nous touche beaucoup.</p></div>
+          <p class="chapitre-meta"><span data-chapitre-compte>14</span> articles · <span data-prix>dès 2,50 €</span></p>
+        </div>
+        <ul class="grille-produits" data-anime="cascade">
+          <li data-collection="art-nouveau" data-type="carnets"><article class="produit" data-produit="grand-carnet-renard" data-collection="art-nouveau" data-type="carnets" data-envol-carte>
   <div class="produit-visuel">
     <figure class="media produit-media" style="--cadrage:50% 50%">
   <picture>
@@ -243,7 +229,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
   </picture>
 </figure>
   </div>
-  <h3 class="produit-nom">Grand carnet Renard</h3>
+  <h4 class="produit-nom">Grand carnet Renard</h4>
   <p class="produit-coll">Esprit Art Nouveau</p>
   <p class="produit-bas">
     <span class="produit-prix" data-prix>14,00 €</span>
@@ -257,7 +243,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
   </picture>
 </figure>
   </div>
-  <h3 class="produit-nom">Grand carnet Chouette</h3>
+  <h4 class="produit-nom">Grand carnet Chouette</h4>
   <p class="produit-coll">Esprit Art Nouveau</p>
   <p class="produit-bas">
     <span class="produit-prix" data-prix>14,00 €</span>
@@ -271,7 +257,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
   </picture>
 </figure>
   </div>
-  <h3 class="produit-nom">Grand carnet Chat</h3>
+  <h4 class="produit-nom">Grand carnet Chat</h4>
   <p class="produit-coll">Esprit Art Nouveau</p>
   <p class="produit-bas">
     <span class="produit-prix" data-prix>14,00 €</span>
@@ -285,7 +271,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
   </picture>
 </figure>
   </div>
-  <h3 class="produit-nom">Petit carnet Renard (100 pages)</h3>
+  <h4 class="produit-nom">Petit carnet Renard (100 pages)</h4>
   <p class="produit-coll">Esprit Art Nouveau</p>
   <p class="produit-bas">
     <span class="produit-prix" data-prix>9,50 €</span>
@@ -299,7 +285,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
   </picture>
 </figure>
   </div>
-  <h3 class="produit-nom">Petit carnet Chouette</h3>
+  <h4 class="produit-nom">Petit carnet Chouette</h4>
   <p class="produit-coll">Esprit Art Nouveau</p>
   <p class="produit-bas">
     <span class="produit-prix" data-prix>9,50 €</span>
@@ -313,7 +299,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
   </picture>
 </figure>
   </div>
-  <h3 class="produit-nom">Boîte 5 articles Renard</h3>
+  <h4 class="produit-nom">Boîte 5 articles Renard</h4>
   <p class="produit-coll">Esprit Art Nouveau</p>
   <p class="produit-bas">
     <span class="produit-prix" data-prix>30,00 €</span>
@@ -327,7 +313,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
   </picture>
 </figure>
   </div>
-  <h3 class="produit-nom">Boîte 5 articles Chouette</h3>
+  <h4 class="produit-nom">Boîte 5 articles Chouette</h4>
   <p class="produit-coll">Esprit Art Nouveau</p>
   <p class="produit-bas">
     <span class="produit-prix" data-prix>30,00 €</span>
@@ -341,7 +327,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
   </picture>
 </figure>
   </div>
-  <h3 class="produit-nom">Boîte 4 articles Chat</h3>
+  <h4 class="produit-nom">Boîte 4 articles Chat</h4>
   <p class="produit-coll">Esprit Art Nouveau</p>
   <p class="produit-bas">
     <span class="produit-prix" data-prix>26,50 €</span>
@@ -355,7 +341,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
   </picture>
 </figure>
   </div>
-  <h3 class="produit-nom">Notes adhésives Fleur sauvage (100 feuilles)</h3>
+  <h4 class="produit-nom">Notes adhésives Fleur sauvage (100 feuilles)</h4>
   <p class="produit-coll">Esprit Art Nouveau</p>
   <p class="produit-bas">
     <span class="produit-prix" data-prix>4,00 €</span>
@@ -370,7 +356,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 </figure>
     <span class="produit-etiquette">-25 %</span>
   </div>
-  <h3 class="produit-nom">Lot de 3 cartes postales (chat, renard, chouette)</h3>
+  <h4 class="produit-nom">Lot de 3 cartes postales (chat, renard, chouette)</h4>
   <p class="produit-coll">Esprit Art Nouveau</p>
   <p class="produit-bas">
     <span class="produit-prix" data-prix>3,00 € <s><span class="visuellement-cache">au lieu de </span>4,00 €</s></span>
@@ -384,7 +370,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
   </picture>
 </figure>
   </div>
-  <h3 class="produit-nom">Boucles d&#39;oreilles Renard</h3>
+  <h4 class="produit-nom">Boucles d&#39;oreilles Renard</h4>
   <p class="produit-coll">Esprit Art Nouveau</p>
   <p class="produit-bas">
     <span class="produit-prix" data-prix>12,00 €</span>
@@ -398,7 +384,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
   </picture>
 </figure>
   </div>
-  <h3 class="produit-nom">Boucles d&#39;oreilles Chouette</h3>
+  <h4 class="produit-nom">Boucles d&#39;oreilles Chouette</h4>
   <p class="produit-coll">Esprit Art Nouveau</p>
   <p class="produit-bas">
     <span class="produit-prix" data-prix>12,00 €</span>
@@ -412,7 +398,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
   </picture>
 </figure>
   </div>
-  <h3 class="produit-nom">Boucles d&#39;oreilles Tête de lion</h3>
+  <h4 class="produit-nom">Boucles d&#39;oreilles Tête de lion</h4>
   <p class="produit-coll">Esprit Art Nouveau</p>
   <p class="produit-bas">
     <span class="produit-prix" data-prix>12,00 €</span>
@@ -426,13 +412,26 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
   </picture>
 </figure>
   </div>
-  <h3 class="produit-nom">Autocollant rond Renard</h3>
+  <h4 class="produit-nom">Autocollant rond Renard</h4>
   <p class="produit-coll">Esprit Art Nouveau</p>
   <p class="produit-bas">
     <span class="produit-prix" data-prix>2,50 €</span>
     <button type="button" class="bouton-ajout" data-ajouter="autocollant-renard" data-nom="Autocollant rond Renard" data-prix="2.5" data-image="/assets/images/p-autocollant-renard-320.webp" aria-label="Ajouter : Autocollant rond Renard">Ajouter</button>
   </p>
-</article></li><li data-collection="mer" data-type="carnets"><article class="produit" data-produit="grand-carnet-seiches" data-collection="mer" data-type="carnets" data-envol-carte>
+</article></li>
+        </ul>
+      </div><div class="chapitre" data-chapitre="mer">
+        <div class="chapitre-tete">
+          <figure class="media chapitre-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/dessin-tortue-960.webp" srcset="/assets/images/dessin-tortue-480.webp 480w, /assets/images/dessin-tortue-640.webp 640w, /assets/images/dessin-tortue-960.webp 960w" sizes="96px" alt="" width="960" height="960" loading="lazy" decoding="async">
+  </picture>
+</figure>
+          <div class="chapitre-texte"><h3>Mer</h3><p>Seiches, poissons, mouettes, raie manta : chaque article porte une petite phrase positive.</p></div>
+          <p class="chapitre-meta"><span data-chapitre-compte>12</span> articles · <span data-prix>dès 3,00 €</span></p>
+        </div>
+        <ul class="grille-produits" data-anime="cascade">
+          <li data-collection="mer" data-type="carnets"><article class="produit" data-produit="grand-carnet-seiches" data-collection="mer" data-type="carnets" data-envol-carte>
   <div class="produit-visuel">
     <figure class="media produit-media" style="--cadrage:50% 50%">
   <picture>
@@ -440,7 +439,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
   </picture>
 </figure>
   </div>
-  <h3 class="produit-nom">Grand carnet Seiches</h3>
+  <h4 class="produit-nom">Grand carnet Seiches</h4>
   <p class="produit-coll">Mer</p>
   <p class="produit-bas">
     <span class="produit-prix" data-prix>14,00 €</span>
@@ -454,7 +453,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
   </picture>
 </figure>
   </div>
-  <h3 class="produit-nom">Grand carnet Poissons</h3>
+  <h4 class="produit-nom">Grand carnet Poissons</h4>
   <p class="produit-coll">Mer</p>
   <p class="produit-bas">
     <span class="produit-prix" data-prix>14,00 €</span>
@@ -468,7 +467,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
   </picture>
 </figure>
   </div>
-  <h3 class="produit-nom">Petit carnet Poissons</h3>
+  <h4 class="produit-nom">Petit carnet Poissons</h4>
   <p class="produit-coll">Mer</p>
   <p class="produit-bas">
     <span class="produit-prix" data-prix>9,50 €</span>
@@ -482,7 +481,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
   </picture>
 </figure>
   </div>
-  <h3 class="produit-nom">Cahier Raie Manta</h3>
+  <h4 class="produit-nom">Cahier Raie Manta</h4>
   <p class="produit-coll">Mer</p>
   <p class="produit-bas">
     <span class="produit-prix" data-prix>8,50 €</span>
@@ -496,7 +495,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
   </picture>
 </figure>
   </div>
-  <h3 class="produit-nom">Boîte 4 articles Seiches</h3>
+  <h4 class="produit-nom">Boîte 4 articles Seiches</h4>
   <p class="produit-coll">Mer</p>
   <p class="produit-bas">
     <span class="produit-prix" data-prix>26,50 €</span>
@@ -510,7 +509,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
   </picture>
 </figure>
   </div>
-  <h3 class="produit-nom">Boîte 4 articles Poissons</h3>
+  <h4 class="produit-nom">Boîte 4 articles Poissons</h4>
   <p class="produit-coll">Mer</p>
   <p class="produit-bas">
     <span class="produit-prix" data-prix>26,50 €</span>
@@ -524,7 +523,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
   </picture>
 </figure>
   </div>
-  <h3 class="produit-nom">Pochette 3 articles Mouette</h3>
+  <h4 class="produit-nom">Pochette 3 articles Mouette</h4>
   <p class="produit-coll">Mer</p>
   <p class="produit-bas">
     <span class="produit-prix" data-prix>15,00 €</span>
@@ -538,7 +537,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
   </picture>
 </figure>
   </div>
-  <h3 class="produit-nom">Notes adhésives Pieuvre</h3>
+  <h4 class="produit-nom">Notes adhésives Pieuvre</h4>
   <p class="produit-coll">Mer</p>
   <p class="produit-bas">
     <span class="produit-prix" data-prix>4,00 €</span>
@@ -552,7 +551,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
   </picture>
 </figure>
   </div>
-  <h3 class="produit-nom">Carte postale vernie Tortue de mer</h3>
+  <h4 class="produit-nom">Carte postale vernie Tortue de mer</h4>
   <p class="produit-coll">Mer</p>
   <p class="produit-bas">
     <span class="produit-prix" data-prix>3,00 €</span>
@@ -566,7 +565,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
   </picture>
 </figure>
   </div>
-  <h3 class="produit-nom">Carte postale vernie Mouettes</h3>
+  <h4 class="produit-nom">Carte postale vernie Mouettes</h4>
   <p class="produit-coll">Mer</p>
   <p class="produit-bas">
     <span class="produit-prix" data-prix>3,00 €</span>
@@ -580,7 +579,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
   </picture>
 </figure>
   </div>
-  <h3 class="produit-nom">Boucles d&#39;oreilles Seiches</h3>
+  <h4 class="produit-nom">Boucles d&#39;oreilles Seiches</h4>
   <p class="produit-coll">Mer</p>
   <p class="produit-bas">
     <span class="produit-prix" data-prix>12,00 €</span>
@@ -594,13 +593,26 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
   </picture>
 </figure>
   </div>
-  <h3 class="produit-nom">Boucles d&#39;oreilles Tortue de mer</h3>
+  <h4 class="produit-nom">Boucles d&#39;oreilles Tortue de mer</h4>
   <p class="produit-coll">Mer</p>
   <p class="produit-bas">
     <span class="produit-prix" data-prix>12,00 €</span>
     <button type="button" class="bouton-ajout" data-ajouter="bo-tortue" data-nom="Boucles d&#39;oreilles Tortue de mer" data-prix="12" data-image="/assets/images/p-bo-tortue-320.webp" aria-label="Ajouter : Boucles d&#39;oreilles Tortue de mer">Ajouter</button>
   </p>
-</article></li><li data-collection="oiseaux" data-type="carnets"><article class="produit" data-produit="petit-carnet-grive" data-collection="oiseaux" data-type="carnets" data-envol-carte>
+</article></li>
+        </ul>
+      </div><div class="chapitre" data-chapitre="oiseaux">
+        <div class="chapitre-tete">
+          <figure class="media chapitre-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/dessin-mesange-960.webp" srcset="/assets/images/dessin-mesange-480.webp 480w, /assets/images/dessin-mesange-640.webp 640w, /assets/images/dessin-mesange-960.webp 960w" sizes="96px" alt="" width="960" height="960" loading="lazy" decoding="async">
+  </picture>
+</figure>
+          <div class="chapitre-texte"><h3>Les oiseaux</h3><p>L&#39;oiseau du jardin qui picore, se baigne dans une flaque ou se pose sur une branche.</p></div>
+          <p class="chapitre-meta"><span data-chapitre-compte>12</span> articles · <span data-prix>dès 3,00 €</span></p>
+        </div>
+        <ul class="grille-produits" data-anime="cascade">
+          <li data-collection="oiseaux" data-type="carnets"><article class="produit" data-produit="petit-carnet-grive" data-collection="oiseaux" data-type="carnets" data-envol-carte>
   <div class="produit-visuel">
     <figure class="media produit-media" style="--cadrage:50% 50%">
   <picture>
@@ -608,7 +620,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
   </picture>
 </figure>
   </div>
-  <h3 class="produit-nom">Petit carnet Grive musicienne</h3>
+  <h4 class="produit-nom">Petit carnet Grive musicienne</h4>
   <p class="produit-coll">Les oiseaux</p>
   <p class="produit-bas">
     <span class="produit-prix" data-prix>9,50 €</span>
@@ -622,7 +634,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
   </picture>
 </figure>
   </div>
-  <h3 class="produit-nom">Cahier Mésange bleue</h3>
+  <h4 class="produit-nom">Cahier Mésange bleue</h4>
   <p class="produit-coll">Les oiseaux</p>
   <p class="produit-bas">
     <span class="produit-prix" data-prix>8,50 €</span>
@@ -636,7 +648,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
   </picture>
 </figure>
   </div>
-  <h3 class="produit-nom">Cahier Rouge-gorge</h3>
+  <h4 class="produit-nom">Cahier Rouge-gorge</h4>
   <p class="produit-coll">Les oiseaux</p>
   <p class="produit-bas">
     <span class="produit-prix" data-prix>8,50 €</span>
@@ -650,7 +662,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
   </picture>
 </figure>
   </div>
-  <h3 class="produit-nom">Cahier Cigogne (fin de série)</h3>
+  <h4 class="produit-nom">Cahier Cigogne (fin de série)</h4>
   <p class="produit-coll">Les oiseaux</p>
   <p class="produit-bas">
     <span class="produit-prix" data-prix>8,50 €</span>
@@ -664,7 +676,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
   </picture>
 </figure>
   </div>
-  <h3 class="produit-nom">Notes adhésives Cigogne Alsace</h3>
+  <h4 class="produit-nom">Notes adhésives Cigogne Alsace</h4>
   <p class="produit-coll">Les oiseaux</p>
   <p class="produit-bas">
     <span class="produit-prix" data-prix>4,00 €</span>
@@ -678,7 +690,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
   </picture>
 </figure>
   </div>
-  <h3 class="produit-nom">Lot de 3 cartes postales Oiseaux</h3>
+  <h4 class="produit-nom">Lot de 3 cartes postales Oiseaux</h4>
   <p class="produit-coll">Les oiseaux</p>
   <p class="produit-bas">
     <span class="produit-prix" data-prix>7,50 €</span>
@@ -692,7 +704,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
   </picture>
 </figure>
   </div>
-  <h3 class="produit-nom">Carte postale vernie Grimpereau</h3>
+  <h4 class="produit-nom">Carte postale vernie Grimpereau</h4>
   <p class="produit-coll">Les oiseaux</p>
   <p class="produit-bas">
     <span class="produit-prix" data-prix>3,00 €</span>
@@ -706,7 +718,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
   </picture>
 </figure>
   </div>
-  <h3 class="produit-nom">Carte postale vernie Troglodyte</h3>
+  <h4 class="produit-nom">Carte postale vernie Troglodyte</h4>
   <p class="produit-coll">Les oiseaux</p>
   <p class="produit-bas">
     <span class="produit-prix" data-prix>3,00 €</span>
@@ -720,7 +732,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
   </picture>
 </figure>
   </div>
-  <h3 class="produit-nom">Planche à colorier Hibou Grand Duc (édition limitée)</h3>
+  <h4 class="produit-nom">Planche à colorier Hibou Grand Duc (édition limitée)</h4>
   <p class="produit-coll">Les oiseaux</p>
   <p class="produit-bas">
     <span class="produit-prix" data-prix>9,00 €</span>
@@ -734,7 +746,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
   </picture>
 </figure>
   </div>
-  <h3 class="produit-nom">Boucles d&#39;oreilles Mésange</h3>
+  <h4 class="produit-nom">Boucles d&#39;oreilles Mésange</h4>
   <p class="produit-coll">Les oiseaux</p>
   <p class="produit-bas">
     <span class="produit-prix" data-prix>12,00 €</span>
@@ -748,7 +760,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
   </picture>
 </figure>
   </div>
-  <h3 class="produit-nom">Boucles d&#39;oreilles Rouge-gorge</h3>
+  <h4 class="produit-nom">Boucles d&#39;oreilles Rouge-gorge</h4>
   <p class="produit-coll">Les oiseaux</p>
   <p class="produit-bas">
     <span class="produit-prix" data-prix>12,00 €</span>
@@ -762,13 +774,26 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
   </picture>
 </figure>
   </div>
-  <h3 class="produit-nom">Boucles d&#39;oreilles Troglodyte mignon</h3>
+  <h4 class="produit-nom">Boucles d&#39;oreilles Troglodyte mignon</h4>
   <p class="produit-coll">Les oiseaux</p>
   <p class="produit-bas">
     <span class="produit-prix" data-prix>15,00 €</span>
     <span class="produit-rupture">Rupture de stock</span>
   </p>
-</article></li><li data-collection="trombinoscope" data-type="badges"><article class="produit" data-produit="badge-siamois" data-collection="trombinoscope" data-type="badges" data-envol-carte>
+</article></li>
+        </ul>
+      </div><div class="chapitre" data-chapitre="trombinoscope">
+        <div class="chapitre-tete">
+          <figure class="media chapitre-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/badge-persan-960.webp" srcset="/assets/images/badge-persan-480.webp 480w, /assets/images/badge-persan-640.webp 640w, /assets/images/badge-persan-960.webp 960w" sizes="96px" alt="" width="960" height="960" loading="lazy" decoding="async">
+  </picture>
+</figure>
+          <div class="chapitre-texte"><h3>Trombinoscope</h3><p>Des portraits de chiens et de chats, race par race, en badges de métal.</p></div>
+          <p class="chapitre-meta"><span data-chapitre-compte>13</span> articles · <span data-prix>dès 3,00 €</span></p>
+        </div>
+        <ul class="grille-produits" data-anime="cascade">
+          <li data-collection="trombinoscope" data-type="badges"><article class="produit" data-produit="badge-siamois" data-collection="trombinoscope" data-type="badges" data-envol-carte>
   <div class="produit-visuel">
     <figure class="media produit-media" style="--cadrage:50% 50%">
   <picture>
@@ -776,7 +801,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
   </picture>
 </figure>
   </div>
-  <h3 class="produit-nom">Badge Siamois</h3>
+  <h4 class="produit-nom">Badge Siamois</h4>
   <p class="produit-coll">Trombinoscope</p>
   <p class="produit-bas">
     <span class="produit-prix" data-prix>3,00 €</span>
@@ -790,7 +815,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
   </picture>
 </figure>
   </div>
-  <h3 class="produit-nom">Badge Shiba</h3>
+  <h4 class="produit-nom">Badge Shiba</h4>
   <p class="produit-coll">Trombinoscope</p>
   <p class="produit-bas">
     <span class="produit-prix" data-prix>3,00 €</span>
@@ -804,7 +829,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
   </picture>
 </figure>
   </div>
-  <h3 class="produit-nom">Badge Teckel</h3>
+  <h4 class="produit-nom">Badge Teckel</h4>
   <p class="produit-coll">Trombinoscope</p>
   <p class="produit-bas">
     <span class="produit-prix" data-prix>3,00 €</span>
@@ -818,7 +843,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
   </picture>
 </figure>
   </div>
-  <h3 class="produit-nom">Badge Labrador</h3>
+  <h4 class="produit-nom">Badge Labrador</h4>
   <p class="produit-coll">Trombinoscope</p>
   <p class="produit-bas">
     <span class="produit-prix" data-prix>3,00 €</span>
@@ -832,7 +857,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
   </picture>
 </figure>
   </div>
-  <h3 class="produit-nom">Badge Chat noir</h3>
+  <h4 class="produit-nom">Badge Chat noir</h4>
   <p class="produit-coll">Trombinoscope</p>
   <p class="produit-bas">
     <span class="produit-prix" data-prix>3,00 €</span>
@@ -846,7 +871,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
   </picture>
 </figure>
   </div>
-  <h3 class="produit-nom">Badge Chartreux</h3>
+  <h4 class="produit-nom">Badge Chartreux</h4>
   <p class="produit-coll">Trombinoscope</p>
   <p class="produit-bas">
     <span class="produit-prix" data-prix>3,00 €</span>
@@ -860,7 +885,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
   </picture>
 </figure>
   </div>
-  <h3 class="produit-nom">Badge Écaille de tortue</h3>
+  <h4 class="produit-nom">Badge Écaille de tortue</h4>
   <p class="produit-coll">Trombinoscope</p>
   <p class="produit-bas">
     <span class="produit-prix" data-prix>3,00 €</span>
@@ -874,7 +899,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
   </picture>
 </figure>
   </div>
-  <h3 class="produit-nom">Série de 4 broches « Les Minous »</h3>
+  <h4 class="produit-nom">Série de 4 broches « Les Minous »</h4>
   <p class="produit-coll">Trombinoscope</p>
   <p class="produit-bas">
     <span class="produit-prix" data-prix>10,00 €</span>
@@ -888,7 +913,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
   </picture>
 </figure>
   </div>
-  <h3 class="produit-nom">Série de 4 broches « Les toutous »</h3>
+  <h4 class="produit-nom">Série de 4 broches « Les toutous »</h4>
   <p class="produit-coll">Trombinoscope</p>
   <p class="produit-bas">
     <span class="produit-prix" data-prix>10,00 €</span>
@@ -902,7 +927,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
   </picture>
 </figure>
   </div>
-  <h3 class="produit-nom">Duo boucles d&#39;oreilles et badge Basset</h3>
+  <h4 class="produit-nom">Duo boucles d&#39;oreilles et badge Basset</h4>
   <p class="produit-coll">Trombinoscope</p>
   <p class="produit-bas">
     <span class="produit-prix" data-prix>15,00 €</span>
@@ -916,7 +941,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
   </picture>
 </figure>
   </div>
-  <h3 class="produit-nom">Duo boucles d&#39;oreilles et badge Bouledogue</h3>
+  <h4 class="produit-nom">Duo boucles d&#39;oreilles et badge Bouledogue</h4>
   <p class="produit-coll">Trombinoscope</p>
   <p class="produit-bas">
     <span class="produit-prix" data-prix>15,00 €</span>
@@ -930,7 +955,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
   </picture>
 </figure>
   </div>
-  <h3 class="produit-nom">Petit carnet « Les minous »</h3>
+  <h4 class="produit-nom">Petit carnet « Les minous »</h4>
   <p class="produit-coll">Trombinoscope</p>
   <p class="produit-bas">
     <span class="produit-prix" data-prix>9,50 €</span>
@@ -944,13 +969,26 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
   </picture>
 </figure>
   </div>
-  <h3 class="produit-nom">Boucles d&#39;oreilles Chien teckel</h3>
+  <h4 class="produit-nom">Boucles d&#39;oreilles Chien teckel</h4>
   <p class="produit-coll">Trombinoscope</p>
   <p class="produit-bas">
     <span class="produit-prix" data-prix>12,00 €</span>
     <span class="produit-rupture">Rupture de stock</span>
   </p>
-</article></li><li data-collection="miroukou" data-type="cahiers"><article class="produit" data-produit="cahier-miroukou" data-collection="miroukou" data-type="cahiers" data-envol-carte>
+</article></li>
+        </ul>
+      </div><div class="chapitre" data-chapitre="miroukou">
+        <div class="chapitre-tete">
+          <figure class="media chapitre-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/dessin-miroukou-fleurs-640.webp" srcset="/assets/images/dessin-miroukou-fleurs-480.webp 480w, /assets/images/dessin-miroukou-fleurs-640.webp 640w" sizes="96px" alt="" width="640" height="640" loading="lazy" decoding="async">
+  </picture>
+</figure>
+          <div class="chapitre-texte"><h3>Miroukou</h3><p>La chatte blanche de l&#39;atelier, dans ses positions les plus cocasses.</p></div>
+          <p class="chapitre-meta"><span data-chapitre-compte>3</span> articles · <span data-prix>dès 2,50 €</span></p>
+        </div>
+        <ul class="grille-produits" data-anime="cascade">
+          <li data-collection="miroukou" data-type="cahiers"><article class="produit" data-produit="cahier-miroukou" data-collection="miroukou" data-type="cahiers" data-envol-carte>
   <div class="produit-visuel">
     <figure class="media produit-media" style="--cadrage:50% 50%">
   <picture>
@@ -958,7 +996,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
   </picture>
 </figure>
   </div>
-  <h3 class="produit-nom">Cahier chat Miroukou</h3>
+  <h4 class="produit-nom">Cahier chat Miroukou</h4>
   <p class="produit-coll">Miroukou</p>
   <p class="produit-bas">
     <span class="produit-prix" data-prix>8,50 €</span>
@@ -972,7 +1010,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
   </picture>
 </figure>
   </div>
-  <h3 class="produit-nom">Marque-page chat Miroukou</h3>
+  <h4 class="produit-nom">Marque-page chat Miroukou</h4>
   <p class="produit-coll">Miroukou</p>
   <p class="produit-bas">
     <span class="produit-prix" data-prix>2,50 €</span>
@@ -986,13 +1024,26 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
   </picture>
 </figure>
   </div>
-  <h3 class="produit-nom">Boucles d&#39;oreilles chat Miroukou</h3>
+  <h4 class="produit-nom">Boucles d&#39;oreilles chat Miroukou</h4>
   <p class="produit-coll">Miroukou</p>
   <p class="produit-bas">
     <span class="produit-prix" data-prix>12,00 €</span>
     <button type="button" class="bouton-ajout" data-ajouter="bo-miroukou" data-nom="Boucles d&#39;oreilles chat Miroukou" data-prix="12" data-image="/assets/images/p-bo-miroukou-320.webp" aria-label="Ajouter : Boucles d&#39;oreilles chat Miroukou">Ajouter</button>
   </p>
-</article></li><li data-collection="hors" data-type="papeterie"><article class="produit" data-produit="stylo" data-collection="hors" data-type="papeterie" data-envol-carte>
+</article></li>
+        </ul>
+      </div><div class="chapitre" data-chapitre="hors">
+        <div class="chapitre-tete">
+          <figure class="media chapitre-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/p-stylo-640.webp" srcset="/assets/images/p-stylo-320.webp 320w, /assets/images/p-stylo-640.webp 640w" sizes="96px" alt="" width="640" height="640" loading="lazy" decoding="async">
+  </picture>
+</figure>
+          <div class="chapitre-texte"><h3>Hors collection</h3><p>Le stylo Miroukou et « Les humains et nous », un recueil de fables dont Séverine a illustré cinq.</p></div>
+          <p class="chapitre-meta"><span data-chapitre-compte>2</span> articles · <span data-prix>dès 2,00 €</span></p>
+        </div>
+        <ul class="grille-produits" data-anime="cascade">
+          <li data-collection="hors" data-type="papeterie"><article class="produit" data-produit="stylo" data-collection="hors" data-type="papeterie" data-envol-carte>
   <div class="produit-visuel">
     <figure class="media produit-media" style="--cadrage:50% 50%">
   <picture>
@@ -1000,7 +1051,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
   </picture>
 </figure>
   </div>
-  <h3 class="produit-nom">Stylo Miroukou</h3>
+  <h4 class="produit-nom">Stylo Miroukou</h4>
   <p class="produit-coll">Hors collection</p>
   <p class="produit-bas">
     <span class="produit-prix" data-prix>2,00 €</span>
@@ -1014,14 +1065,16 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
   </picture>
 </figure>
   </div>
-  <h3 class="produit-nom">Livre « Les humains et nous »</h3>
+  <h4 class="produit-nom">Livre « Les humains et nous »</h4>
   <p class="produit-coll">Hors collection</p>
   <p class="produit-bas">
     <span class="produit-prix" data-prix>12,00 €</span>
     <button type="button" class="bouton-ajout" data-ajouter="livre-humains" data-nom="Livre « Les humains et nous »" data-prix="12" data-image="/assets/images/p-livre-humains-320.webp" aria-label="Ajouter : Livre « Les humains et nous »">Ajouter</button>
   </p>
 </article></li>
-    </ul>
+        </ul>
+      </div>
+    </div>
     <p class="aucun" data-aucun hidden>Aucun article pour ce choix : essayez une autre collection.</p>
     <p class="mention-demo">Panier de démonstration : aucune commande n&#39;est passée.</p>
   </div>

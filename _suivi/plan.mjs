@@ -45,7 +45,7 @@ img({ source: f(161), nom: 'dessin-cerf-volant', role: 'galerie', ratio: '1:1', 
 img({ source: f(168), nom: 'dessin-coeurs', role: 'galerie', ratio: '1:1', cadrage: [50, 50], alt: 'Dessin d\'une fille en pull rouge qui danse au milieu de petits cœurs', beaute: 4 });
 img({ source: f(180), nom: 'fable-chat', role: 'galerie', ratio: '2:3', largeurs: [480, 700], cadrage: [50, 50], alt: 'Illustration en noir et blanc d\'un chat noir sous une fenêtre où regarde un chat tigré', beaute: 4 });
 img({ source: f(181), nom: 'fable-chiens', role: 'galerie', ratio: '2:3', largeurs: [480, 700], cadrage: [50, 50], alt: 'Illustration en noir et blanc de chiens et d\'os : bouledogue, bull terrier, chihuahua et basset', beaute: 4 });
-img({ source: f(174), nom: 'nina-velours', role: 'galerie', ratio: '2:1', largeurs: [640, 1280, 1700], cadrage: [50, 50], alt: 'Nina et Velours : deux chiens dessinés pour deux associations, sur fonds bleu et rose', beaute: 4 });
+img({ source: 'recu/derive/nina-velours.jpg', nom: 'nina-velours', role: 'galerie', ratio: '2:1', largeurs: [640, 1280, 1700], cadrage: [50, 50], alt: 'Nina et Velours : deux chiens dessinés pour deux associations, sur fonds bleu et rose', beaute: 4 });
 img({ source: f(175), nom: 'proman-dessin', role: 'galerie', ratio: '3:4', cadrage: [50, 50], alt: 'Illustration épurée de l\'homme au travail pour l\'agence PROMAN Strasbourg', beaute: 4 });
 img({ source: f(178), nom: 'proman-carnet', role: 'galerie', ratio: '3:4', cadrage: [50, 45], alt: 'Les carnets A6 PROMAN offerts en cadeaux d\'entreprise', beaute: 3 });
 img({ source: f(177), nom: 'piton-logo', role: 'logo-client', alt: 'Logotype créé pour Christophe Piton Coaching' });
@@ -125,6 +125,22 @@ p(55, 'bo-miroukou', 'Boucles d\'oreilles chat Miroukou', 12, 'miroukou', 'bijou
 // Hors collection
 p(19, 'stylo', 'Stylo Miroukou', 2, 'hors', 'papeterie', { alt: 'Stylos Miroukou de plusieurs couleurs' });
 p(24, 'livre-humains', 'Livre « Les humains et nous »', 12, 'hors', 'livre', { alt: 'Livre de fables Les humains et nous', beaute: 3 });
+
+// v3 : l'atelier en images (étapes, points de vente) et Séverine dessinée
+img({ source: 'recu/derive/trait-oiseau.jpg', nom: 'trait-oiseau', role: 'galerie', ratio: '4:3', largeurs: [480, 800], cadrage: [50, 50], alt: 'Le trait d\'un oiseau sur une branche fleurie, avant la couleur', beaute: 3 });
+img({ source: 'recu/bons-tirer-miroukou.jpg', nom: 'bons-a-tirer', role: 'galerie', ratio: '4:3', largeurs: [480, 700], cadrage: [50, 38], alt: 'Bons à tirer des cartes Oiseaux : cigognes et rouge-gorge sur des feuilles imprimées', beaute: 3 });
+img({ source: 'recu/dessins-miroukou-severine.jpg', nom: 'severine-miroukou-dessin', role: 'galerie', ratio: '2:1', largeurs: [480, 880], cadrage: [50, 50], alt: 'Miroukou et Séverine, dessinées par Séverine', beaute: 4 });
+const boutiques = [
+  ['midori', 'La boutique Midori, Art Japonais, à Strasbourg : étagères de céramiques et de papeterie'],
+  ['office-strasbourg', 'La façade de l\'Office de Tourisme de Strasbourg, place de la Cathédrale'],
+  ['totem', 'La vitrine de la Librairie Totem, rue Principale à Schiltigheim'],
+  ['thomas', 'L\'atelier de Thomas à Schiltigheim : un mur d\'objets, de cadres et de coussins'],
+  ['sundgau', 'L\'intérieur de l\'Office du tourisme du Sundgau à Altkirch'],
+  ['creastore', 'Créastore à Colombey-les-Belles : une grande halle aux poutres apparentes'],
+  ['regards-nature', 'La boutique Regards Nature du Jardin Botanique de Liège : livres et papeterie'],
+  ['soleil', 'La vitrine de 1 2 3 Soleil à Antibes, décorée de cœurs'],
+];
+for (const [n, alt] of boutiques) img({ source: `recu/boutiques/${n}.jpg`, nom: `boutique-${n}`, role: 'galerie', ratio: '4:3', largeurs: [360, 520], cadrage: [50, 50], alt, beaute: 3 });
 
 // Images générées (ambiances sans dessin ni produit)
 img({ source: 'recu/grok/bureau-nuit.jpg', source_mobile: 'recu/grok/bureau-nuit-mobile.jpg', nom: 'grok/bureau-nuit', role: 'ouverture', mobile: true, page: 'index', emplacement: 'Accueil · fond du moment (le carnet sous la lampe)', priorite: 'Conseillée', zone_texte: 'gauche', beaute: 4,

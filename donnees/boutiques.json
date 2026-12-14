@@ -1,10 +1,10 @@
 [
-  { "nom": "Midori, Art Japonais", "adresse": "8 rue du Coq", "ville": "67000 Strasbourg", "lon": 7.7505, "lat": 48.5818, "groupe": "strasbourg" },
-  { "nom": "Office de Tourisme de Strasbourg", "adresse": "17 place de la Cathédrale", "ville": "67000 Strasbourg", "lon": 7.7510, "lat": 48.5820, "groupe": "strasbourg" },
-  { "nom": "Librairie Totem", "adresse": "36 rue Principale", "ville": "67300 Schiltigheim", "lon": 7.7490, "lat": 48.6060, "groupe": "schiltigheim" },
-  { "nom": "L'atelier de Thomas", "adresse": "48 rue Principale", "ville": "67300 Schiltigheim", "lon": 7.7495, "lat": 48.6070, "groupe": "schiltigheim" },
-  { "nom": "Office du tourisme du Sundgau", "adresse": "13 rue du Château", "ville": "68130 Altkirch", "lon": 7.2400, "lat": 47.6230, "groupe": "altkirch" },
-  { "nom": "Créastore", "adresse": "8 place de l'Hôtel de ville", "ville": "54170 Colombey-les-Belles", "lon": 5.8950, "lat": 48.5290, "groupe": "colombey" },
-  { "nom": "Regards Nature, boutique du Jardin Botanique", "adresse": "rue Fusch 3", "ville": "4000 Liège (Belgique)", "lon": 5.5650, "lat": 50.6360, "groupe": "liege" },
-  { "nom": "1 2 3 Soleil", "adresse": "27 rue de Fersen", "ville": "06600 Antibes", "lon": 7.1250, "lat": 43.5810, "groupe": "antibes" }
+  {"nom": "Midori, Art Japonais", "adresse": "8 rue du Coq", "ville": "67000 Strasbourg", "lon": 7.7505, "lat": 48.5818, "groupe": "strasbourg", "photo": "boutique-midori"},
+  {"nom": "Office de Tourisme de Strasbourg", "adresse": "17 place de la Cathédrale", "ville": "67000 Strasbourg", "lon": 7.751, "lat": 48.582, "groupe": "strasbourg", "photo": "boutique-office-strasbourg"},
+  {"nom": "Librairie Totem", "adresse": "36 rue Principale", "ville": "67300 Schiltigheim", "lon": 7.749, "lat": 48.606, "groupe": "schiltigheim", "photo": "boutique-totem"},
+  {"nom": "L'atelier de Thomas", "adresse": "48 rue Principale", "ville": "67300 Schiltigheim", "lon": 7.7495, "lat": 48.607, "groupe": "schiltigheim", "photo": "boutique-thomas"},
+  {"nom": "Office du tourisme du Sundgau", "adresse": "13 rue du Château", "ville": "68130 Altkirch", "lon": 7.24, "lat": 47.623, "groupe": "altkirch", "photo": "boutique-sundgau"},
+  {"nom": "Créastore", "adresse": "8 place de l'Hôtel de ville", "ville": "54170 Colombey-les-Belles", "lon": 5.895, "lat": 48.529, "groupe": "colombey", "photo": "boutique-creastore"},
+  {"nom": "Regards Nature, boutique du Jardin Botanique", "adresse": "rue Fusch 3", "ville": "4000 Liège (Belgique)", "lon": 5.565, "lat": 50.636, "groupe": "liege", "photo": "boutique-regards-nature"},
+  {"nom": "1 2 3 Soleil", "adresse": "27 rue de Fersen", "ville": "06600 Antibes", "lon": 7.125, "lat": 43.581, "groupe": "antibes", "photo": "boutique-soleil"}
 ]

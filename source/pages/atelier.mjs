@@ -7,8 +7,6 @@ export const page = { cle: 'atelier', fichier: 'atelier', imagePartage: 'mirouko
 export default (c) => {
   const img = c.donnees.images;
   const m = (nom, o = {}) => c.media({ nom, alt: img[nom] ? img[nom].alt : '', ...o });
-  const groupes = {};
-  for (const b of c.donnees.boutiques) (groupes[b.ville.replace(/^\d+\s/, '').replace(' (Belgique)', '')] ||= []).push(b);
   return html`
 <section class="atelier-ouv ecran ouv" id="debut" aria-labelledby="atelier-titre">
   ${m('miroukou-carre', { classe: 'atelier-ouv-media', priorite: true, sizes: '(max-width: 760px) 100vw, 70vw', attrs: 'data-effet="respiration"' })}
@@ -61,12 +59,11 @@ export default (c) => {
       <h2 id="feuille-titre" data-anime="lignes">${c.t('atelier.fabTitre')}</h2>
     </div>
     <ol class="feuilles" data-effet="feuilles">
-      ${[1, 2, 3, 4].map((n) => html`<li class="feuille-etape" style="--i:${n - 1}"><span class="feuille-num" aria-hidden="true">${n}</span><h3>${c.t(`atelier.f${n}t`)}</h3><p>${c.t(`atelier.f${n}`)}</p></li>`)}
+      ${[[1, 'grok/carnet-croquis'], [2, 'trait-oiseau'], [3, 'bons-a-tirer'], [4, 'vernis-gros-plan']].map(([n, im]) => html`<li class="feuille-etape" style="--i:${n - 1}">
+        ${m(im, { classe: 'feuille-media', sizes: '(max-width: 760px) 86vw, (max-width: 1080px) 44vw, 280px', ratio: '4 / 3' })}
+        <span class="feuille-num" aria-hidden="true">${n}</span><h3>${c.t(`atelier.f${n}t`)}</h3><p>${c.t(`atelier.f${n}`)}</p>
+      </li>`)}
     </ol>
-    <figure class="feuille-vernis">
-      ${m('vernis-gros-plan', { sizes: '(max-width: 760px) 92vw, 40vw', ratio: '4 / 3', attrs: 'data-fx="zoom"' })}
-      <figcaption>${c.t('atelier.vernisLegende')}</figcaption>
-    </figure>
   </div>
 </section>
 
@@ -84,23 +81,24 @@ export default (c) => {
 </section>
 
 <section class="adresses" id="points-de-vente" aria-labelledby="adresses-titre">
-  <div class="conteneur adresses-grille">
-    <div>
-      <p class="surtitre">${c.t('atelier.boutiquesSurtitre')}</p>
-      <h2 id="adresses-titre" data-anime="lignes">${c.t('atelier.boutiquesTitre')}</h2>
-      <p>${c.t('atelier.boutiquesTexte')}</p>
-      <div class="adresses-liste" data-anime="cascade">
-        ${Object.entries(groupes).map(([ville, l]) => html`<div class="adresse-ville"><h3>${ville}</h3>${l.map((b) => html`<p data-groupe="${b.groupe}"><strong>${b.nom}</strong><br>${b.adresse}, ${b.ville}</p>`)}</div>`)}
+  <div class="conteneur">
+    <div class="adresses-tete">
+      <div>
+        <p class="surtitre">${c.t('atelier.boutiquesSurtitre')}</p>
+        <h2 id="adresses-titre" data-anime="lignes">${c.t('atelier.boutiquesTitre')}</h2>
       </div>
-      <p class="adresses-fin"><span>${c.t('atelier.finTexte')}</span> ${c.lien('boutique', { classe: 'bouton', texte: c.t('atelier.finAction') })}</p>
+      <p>${c.t('atelier.boutiquesTexte')}</p>
     </div>
-    <figure class="carte-france carte-france--atelier" data-visuel>
-      ${brut(c.donnees.carte.svg)}
-      <figcaption class="visuellement-cache">${c.t('accueil.boutiques.carte')}</figcaption>
-    </figure>
+    <ul class="polaroids" data-effet="polaroids">
+      ${c.donnees.boutiques.map((b, i) => html`<li class="polaroid" style="--i:${i};--r:${(((i * 37) % 7) - 3) * 0.7}deg">
+        ${m(b.photo, { classe: 'polaroid-media', sizes: '(max-width: 760px) 44vw, (max-width: 1080px) 30vw, 280px', ratio: '4 / 3' })}
+        <h3>${b.nom}</h3>
+        <p>${b.adresse}<br>${b.ville}</p>
+      </li>`)}
+    </ul>
+    <p class="adresses-fin"><span>${c.t('atelier.finTexte')}</span> ${c.lien('boutique', { classe: 'bouton', texte: c.t('atelier.finAction') })}</p>
   </div>
 </section>
-
 
 `;
 };

@@ -1,5 +1,21 @@
 # Ce qui a changé
 
+## v3 — audit complet de l'expérience (15 décembre 2026)
+
+Six pages régénérées ; `site.css`, `site.js` et `boutique.js` modifiés ; 12 images ajoutées (huit photos des points de vente tirées des visuels du site, le trait d'un oiseau, les bons à tirer, Séverine et Miroukou dessinées, Miroukou au trait) et celle de Nina et Velours recadrée sans marge blanche ; numéro de version des fichiers passé à 3.
+
+- **Accueil, Miroukou** : la grande photo floue et coupée laisse place à deux cartes posées sur la nuit, « Miroukou, en vrai » (la photo entière) et « … et en dessin » (le trait de Séverine qui se dessine de haut en bas). Un toucher sur une carte, ou le bouton, bat les deux cartes. Le texte ne chevauche plus la photo.
+- **Accueil, Trombinoscope** : chaque badge remplit son rond, les fonds gris des photos ont disparu.
+- **Accueil, carte** : le cercle orphelin au milieu de la France est corrigé ; les ondes partent bien de chaque point de vente. Les adresses sont alignées en haut.
+- **Accueil, sur mesure et pros** : les trois cartes ont leurs titres à la même hauteur ; l'image de Nina et Velours n'a plus de marge blanche.
+- **Accueil, fin** : une carte postale vernie se pose à côté du bouton « Aller à la boutique » et mène aux cartes de la boutique ; la mention « à compléter » ne reste que dans le pied de page.
+- **Boutique** : les 59 articles sont rangés en chapitres, un par collection, chacun avec son animal qui saute quand on y arrive, sa phrase, son nombre d'articles et son premier prix. La barre des filtres ne coupe plus « Hors collection » ; le type d'article s'appelle ainsi. Les boutons « + Ajouter » sont plus légers (contour, plein au survol, ✓ une fois ajouté). L'éventail de l'ouverture est plus grand.
+- **L'atelier** : les quatre étapes ont chacune leur image (le carnet de croquis, le trait de l'oiseau, les bons à tirer, le vernis) et se posent sur la table. Les points de vente deviennent un mur de huit polaroïds, avec la vraie photo de chaque boutique ; la carte reste sur l'accueil seulement.
+- **Sur mesure** : « Trois échanges, un dessin » montre Miroukou et Séverine dessinées par Séverine ; les trois offres ne répètent plus la même phrase.
+- **Téléphone** : un seul bouton Panier à la fois (celui de la barre du bas, celui de l'en-tête revient sur les formulaires et le pied de page) ; étapes de l'atelier sur deux colonnes ; pied de page plus court.
+- **Aucun élément qui apparaît puis disparaît** : feuilles, tirages, polaroïds, carte postale et dessin restent cachés jusqu'à leur pose.
+- **Audit** : parcours propres au projet ajoutés (panier vérifié par le calcul dans deux onglets et avec une donnée abîmée, filtres et chapitres, cartes en vrai et en dessin, badges, polaroïds). Audit complet (13 tailles, tous les modes) : aucun échec.
+
 ## v2 — audit de l'expérience (11 décembre 2026)
 
 Comparaison de l'archive v1 et de la v2 : 6 pages régénérées, `site.css`, `site.js`, `lampe.js`, `panier.js` et `boutique.js` modifiés, 5 images ajoutées (dos du badge, deux dessins de personnages, deux illustrations des fables), numéro de version des fichiers passé à 2.

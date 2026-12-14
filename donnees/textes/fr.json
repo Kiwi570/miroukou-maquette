@@ -128,7 +128,12 @@
       "texte": "Trouvée abandonnée en 2019, avant même d'être sevrée, elle a été adoptée par Séverine. Bavarde, comédienne, elle a donné son nom à la marque : « miruku » veut dire « lait » en japonais.",
       "texte2": "Séverine, illustratrice et graphiste belge installée à Strasbourg, a lancé Miroukou en novembre 2020. Sa chatte reste son moteur.",
       "action": "Lire leur histoire",
-      "portrait": "Séverine Vos"
+      "portrait": "Séverine Vos",
+      "enVrai": "Miroukou, en vrai",
+      "enDessin": "… et en dessin",
+      "dessinAlt": "Miroukou dessinée par Séverine : une chatte assise, au trait, avec un petit cœur rouge",
+      "voirDessin": "Mettre le dessin devant",
+      "voirPhoto": "Mettre la photo devant"
     },
     "trombi": {
       "surtitre": "Trombinoscope",
@@ -172,8 +177,9 @@
       "email": "Votre e-mail",
       "inscrire": "M'inscrire",
       "simule": "Inscription simulée : aucune adresse n'a été enregistrée.",
-      "rgpd": "Votre e-mail ne sert qu'à la lettre de Miroukou, désinscription en un clic. Politique de confidentialité : à compléter.",
-      "action": "Aller à la boutique"
+      "rgpd": "Votre e-mail ne sert qu'à la lettre de Miroukou, désinscription en un clic.",
+      "action": "Aller à la boutique",
+      "carte": "Un petit mot à envoyer : les cartes postales vernies, 3,00 €"
     }
   },
   "boutique": {
@@ -183,7 +189,7 @@
     "info": "De 2,00 € à 30,00 € · marque-page offert dès 15 €",
     "action": "Voir les articles",
     "filtreCollection": "Collection",
-    "filtreType": "Article",
+    "filtreType": "Type d'article",
     "tout": "Tout",
     "trouves": "articles",
     "aucun": "Aucun article pour ce choix : essayez une autre collection.",
@@ -198,7 +204,13 @@
     "finTitre": "Une question sur un article ?",
     "finTexte": "Séverine répond à toutes les questions par e-mail.",
     "finAction": "Écrire à Séverine",
-    "simulation": "Panier de démonstration : aucune commande n'est passée."
+    "simulation": "Panier de démonstration : aucune commande n'est passée.",
+    "des": "dès",
+    "phrase": {
+      "noel": "Des articles prêts à offrir, dont des inédits.",
+      "hors": "Le stylo Miroukou et « Les humains et nous », un recueil de fables dont Séverine a illustré cinq."
+    },
+    "tousTypes": "Tous les types"
   },
   "atelier": {
     "surtitre": "L'atelier",
@@ -299,7 +311,7 @@
     "o2t": "Deuxième offre",
     "o3p": "30 €",
     "o3t": "Troisième offre",
-    "oTexte": "Sélection d'articles personnalisable, prix dégressif selon la quantité.",
+    "oTexte": "Chaque sélection est personnalisable, avec un prix dégressif selon la quantité.",
     "finitions": "Finitions : vernis sélectif, relief 3D, toucher peau de pêche. Illustré à la main, imprimé en petites séries.",
     "cadeauxAction": "Demander une sélection",
     "revSurtitre": "Revendeurs",
@@ -316,7 +328,8 @@
     "standLegende": "Le stand Miroukou en exposition-vente.",
     "revAction": "Devenir revendeur",
     "finTitre": "Parlons-en ensemble",
-    "finTexte": "Un échange direct et réactif avec Séverine, l'artiste."
+    "finTexte": "Un échange direct et réactif avec Séverine, l'artiste.",
+    "commentLegende": "Miroukou et Séverine, dessinées par Séverine : c'est elle qui vous répond."
   },
   "contact": {
     "surtitre": "Contact",
@@ -337,7 +350,7 @@
     "message": "Message",
     "envoyer": "Envoyer",
     "simule": "Envoi simulé : rien n'a été envoyé. Sur le vrai site, Séverine vous répondra par e-mail.",
-    "rgpd": "Vos coordonnées servent seulement à vous répondre. Politique de confidentialité : à compléter.",
+    "rgpd": "Vos coordonnées servent seulement à vous répondre.",
     "erreurEmail": "Indiquez un e-mail valide, par exemple prenom@exemple.fr.",
     "erreurVide": "Ce champ est à remplir.",
     "infosTitre": "Les autres façons",

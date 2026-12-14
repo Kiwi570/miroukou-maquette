@@ -1,17 +1,18 @@
-/* Boutique : filtres par collection et par article, gardés dans l'adresse (?collection=mer&type=carnets) pour partager une
-   sélection. Les fiches réapparaissent en fondu seulement (aucun déplacement), puis les positions sont recalculées. */
-import { rafraichir } from './socle/index.js?v=2';
+/* Boutique : les articles sont rangés en chapitres, un par collection. Filtres par collection et par type d'article, gardés
+   dans l'adresse (?collection=mer&type=carnets) pour partager une sélection ; un chapitre sans article visible se replie.
+   Les fiches réapparaissent en fondu seulement (aucun déplacement), puis les positions sont recalculées. */
+import { rafraichir } from './socle/index.js?v=3';
 
 export function initBoutique() {
   const grille = document.querySelector('[data-grille]');
   if (!grille) return;
-  const items = [...grille.children];
+  const items = [...grille.querySelectorAll('li[data-collection]')];
+  const chapitres = [...grille.querySelectorAll('[data-chapitre]')];
   const boutons = [...document.querySelectorAll('button[data-filtre-coll]')];
   const select = document.querySelector('[data-filtre-type]');
   const compte = document.querySelector('[data-compte]');
   const aucun = document.querySelector('[data-aucun]');
   const section = grille.closest('section');
-  const intros = [...document.querySelectorAll('[data-coll-intro]')];
   const params = new URLSearchParams(location.search);
   let coll = params.get('collection') || 'tout', type = params.get('type') || 'tout';
   if (!boutons.some((b) => b.dataset.filtreColl === coll)) coll = 'tout';
@@ -39,7 +40,13 @@ export function initBoutique() {
     boutons.forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.filtreColl === coll)));
     select.value = type;
     compte.textContent = String(n);
-    intros.forEach((d) => { const ok = d.dataset.collIntro === coll; if (ok && d.hidden && anime && window.gsap) window.gsap.fromTo(d, { opacity: 0 }, { opacity: 1, duration: .5, clearProps: 'opacity' }); d.hidden = !ok; });
+    chapitres.forEach((ch) => {
+      const vus = [...ch.querySelectorAll('li[data-collection]')].filter((li) => !li.hidden).length;
+      const etait = ch.hidden;
+      ch.hidden = vus === 0;
+      const n = ch.querySelector('[data-chapitre-compte]'); if (n) n.textContent = String(vus);
+      if (!ch.hidden && etait && anime && window.gsap) window.gsap.fromTo(ch.querySelector('.chapitre-tete'), { opacity: 0 }, { opacity: 1, duration: .5, clearProps: 'opacity' });
+    });
     aucun.hidden = n > 0;
     griser();
     const u = new URL(location.href);

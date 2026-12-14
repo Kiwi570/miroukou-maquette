@@ -1,10 +1,11 @@
 /* La boutique : ouverture en éventail de trois carnets · filtres et articles · livraison et paiement · question. */
 import { html, brut } from '../../outils/gabarit.mjs';
-import { carte } from '../gabarits/carte.mjs';
+import { carte, prix } from '../gabarits/carte.mjs';
 
 export const page = { cle: 'boutique', fichier: 'boutique', imagePartage: 'p-grand-carnet-renard-640.webp' };
 
 const ORDRE_COLL = ['noel', 'art-nouveau', 'mer', 'oiseaux', 'trombinoscope', 'miroukou', 'hors'];
+const IMAGE_CHAPITRE = { noel: 'p-coffret-noel-3', hors: 'p-stylo' };
 const ORDRE_TYPE = ['carnets', 'cahiers', 'cartes', 'notes', 'coffrets', 'badges', 'bijoux', 'papeterie', 'livre'];
 
 export default (c) => {
@@ -40,7 +41,7 @@ export default (c) => {
       <div class="filtres-type">
         <label for="filtre-type">${c.t('boutique.filtreType')}</label>
         <select id="filtre-type" data-filtre-type>
-          <option value="tout">${c.t('boutique.tout')}</option>
+          <option value="tout">${c.t('boutique.tousTypes')}</option>
           ${ORDRE_TYPE.map((k) => html`<option value="${k}">${c.t(`types.${k}`)}</option>`)}
         </select>
       </div>
@@ -48,15 +49,25 @@ export default (c) => {
     </div>
   </div>
   <div class="conteneur">
-    <div class="coll-intros">
-      ${c.donnees.collections.map((k) => html`<div class="coll-intro" data-coll-intro="${k.id}" hidden>
-        ${c.media({ nom: k.image, alt: c.donnees.images[k.image].alt, sizes: '120px', classe: 'coll-intro-media' })}
-        <div><h3>${k.nom}</h3><p>${k.phrase}</p><p class="coll-intro-meta">${k.articles} · <span data-prix>${k.des}</span></p></div>
-      </div>`)}
+    <div class="chapitres" data-grille data-effet="chapitres">
+      ${ORDRE_COLL.map((k) => {
+        const liste = P.filter((p) => p.collection === k);
+        if (!liste.length) return '';
+        const info = c.donnees.collections.find((x) => x.id === k);
+        const image = info ? info.image : IMAGE_CHAPITRE[k];
+        const des = Math.min(...liste.map((p) => p.prix));
+        return html`<div class="chapitre" data-chapitre="${k}">
+        <div class="chapitre-tete">
+          ${c.media({ nom: image, alt: '', sizes: '96px', classe: 'chapitre-media' })}
+          <div class="chapitre-texte"><h3>${c.t(`colls.${k}`)}</h3><p>${info ? info.phrase : c.t(`boutique.phrase.${k}`)}</p></div>
+          <p class="chapitre-meta"><span data-chapitre-compte>${liste.length}</span> ${c.t('boutique.trouves')} · <span data-prix>${c.t('boutique.des')} ${prix(des)}</span></p>
+        </div>
+        <ul class="grille-produits" data-anime="cascade">
+          ${liste.map((p) => html`<li data-collection="${p.collection}" data-type="${p.type}">${carte(c, p, { sansId: true, titre: 'h4' })}</li>`)}
+        </ul>
+      </div>`;
+      })}
     </div>
-    <ul class="grille-produits" data-anime="cascade" data-grille>
-      ${P.map((p) => html`<li data-collection="${p.collection}" data-type="${p.type}">${carte(c, p, { sansId: true })}</li>`)}
-    </ul>
     <p class="aucun" data-aucun hidden>${c.t('boutique.aucun')}</p>
     <p class="mention-demo">${c.t('boutique.simulation')}</p>
   </div>

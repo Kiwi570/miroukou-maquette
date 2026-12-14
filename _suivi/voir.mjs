@@ -7,7 +7,7 @@ const chemin = args[0] || '/';
 const [w, h] = (args[1] || '1440x900').split('x').map(Number);
 const souris = (args.find((a) => a.startsWith('--souris=')) || '').split('=')[1];
 const attente = +((args.find((a) => a.startsWith('--attente=')) || '').split('=')[1] || 3200);
-const positions = args.slice(2).filter((a) => /^\d+$/.test(a)).map(Number);
+const positions = args.slice(2).filter((a) => /^\d+$/.test(a) || /^[.#]/.test(a));
 const nom = (args.find((a) => a.startsWith('--nom=')) || '').split('=')[1] || 'capture';
 const srv = await demarrerServeur(process.cwd());
 const base = srv.adresse;
@@ -21,9 +21,9 @@ page.on('pageerror', (e) => erreurs.push('PAGE ' + e.message));
 await page.goto(`${base}${chemin}`, { waitUntil: 'load' });
 await page.waitForTimeout(attente);
 if (souris) { const [x, y] = souris.split(',').map(Number); await page.mouse.move(x, y, { steps: 8 }); await page.waitForTimeout(700); }
-const liste = positions.length ? positions : [0];
+const liste = positions.length ? positions.map((p) => (/^\d+$/.test(p) ? +p : p)) : [0];
 for (const [i, y] of liste.entries()) {
-  await page.evaluate((y) => window.scrollTo(0, y), y);
+  if (typeof y === 'string') { await page.evaluate((s) => { const e = document.querySelector(s); if (e) window.scrollTo(0, e.getBoundingClientRect().top + scrollY - 70); }, y); } else await page.evaluate((y) => window.scrollTo(0, y), +y);
   await page.waitForTimeout(1200);
   await page.screenshot({ path: `_suivi/captures/${nom}-${w}-${i}.jpg`, quality: 70, type: 'jpeg' });
 }

@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="fr" data-v="2">
+<html lang="fr" data-v="3">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -35,15 +35,15 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 })();</script>
 <link rel="preload" href="/assets/polices/sorts-mill-goudy-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/polices/nunito-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/css/socle.css?v=2">
-<link rel="stylesheet" href="/assets/css/site.css?v=2">
+<link rel="stylesheet" href="/assets/css/socle.css?v=3">
+<link rel="stylesheet" href="/assets/css/site.css?v=3">
 <style>@font-face{font-family:'Sorts Mill Goudy';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Nunito Sans';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Goudy secours';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Nunito secours';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}</style>
-<link rel="modulepreload" href="/assets/js/site.js?v=2">
-<link rel="modulepreload" href="/assets/js/socle/index.js?v=2">
+<link rel="modulepreload" href="/assets/js/site.js?v=3">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=3">
 <script src="/assets/vendor/gsap.min.js" defer></script>
 <script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
 <script src="/assets/vendor/SplitText.min.js" defer></script>
-<script type="module" src="/assets/js/site.js?v=2"></script>
+<script type="module" src="/assets/js/site.js?v=3"></script>
 <meta name="theme-color" content="#F8F6F1">
 <link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
@@ -195,11 +195,14 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 </section>
 <section class="comment" id="comment" aria-labelledby="comment-titre">
   <div class="conteneur comment-grille">
-    <figure class="media comment-media" data-grok style="--cadrage:50% 50%;aspect-ratio:3 / 2">
+    <figure class="comment-visuel">
+      <figure class="media comment-media" style="--cadrage:50% 50%;aspect-ratio:2 / 1">
   <picture>
-    <img src="/assets/images/grok/carnet-croquis-1168.webp" srcset="/assets/images/grok/carnet-croquis-480.webp 480w, /assets/images/grok/carnet-croquis-640.webp 640w, /assets/images/grok/carnet-croquis-1168.webp 1168w" sizes="(max-width: 760px) 92vw, 46vw" alt="Carnet de croquis ouvert sur une page vierge, un crayon posé dans la reliure" width="1168" height="779" loading="lazy" decoding="async">
-  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+    <img src="/assets/images/severine-miroukou-dessin-880.webp" srcset="/assets/images/severine-miroukou-dessin-480.webp 480w, /assets/images/severine-miroukou-dessin-880.webp 880w" sizes="(max-width: 760px) 92vw, 46vw" alt="Miroukou et Séverine, dessinées par Séverine" width="880" height="440" loading="lazy" decoding="async">
+  </picture>
 </figure>
+      <figcaption>Miroukou et Séverine, dessinées par Séverine : c&#39;est elle qui vous répond.</figcaption>
+    </figure>
     <div>
       <p class="surtitre">Comment ça se passe</p>
       <h2 id="comment-titre" data-anime="lignes">Trois échanges, un dessin</h2>
@@ -227,7 +230,6 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 </figure>
         <p class="offre-nom">Première offre</p>
         <p class="offre-prix" data-prix>10 €</p>
-        <p class="offre-texte">Sélection d&#39;articles personnalisable, prix dégressif selon la quantité.</p>
       </li><li class="offre" style="--i:1">
         <figure class="media offre-media" style="--cadrage:50% 72%;aspect-ratio:4 / 3">
   <picture>
@@ -236,7 +238,6 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 </figure>
         <p class="offre-nom">Deuxième offre</p>
         <p class="offre-prix" data-prix>17 €</p>
-        <p class="offre-texte">Sélection d&#39;articles personnalisable, prix dégressif selon la quantité.</p>
       </li><li class="offre" style="--i:2">
         <figure class="media offre-media" style="--cadrage:50% 72%;aspect-ratio:4 / 3">
   <picture>
@@ -245,10 +246,9 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 </figure>
         <p class="offre-nom">Troisième offre</p>
         <p class="offre-prix" data-prix>30 €</p>
-        <p class="offre-texte">Sélection d&#39;articles personnalisable, prix dégressif selon la quantité.</p>
       </li>
     </ul>
-    <p class="cadeaux-finitions">Finitions : vernis sélectif, relief 3D, toucher peau de pêche. Illustré à la main, imprimé en petites séries.</p>
+    <p class="cadeaux-finitions">Chaque sélection est personnalisable, avec un prix dégressif selon la quantité. Finitions : vernis sélectif, relief 3D, toucher peau de pêche. Illustré à la main, imprimé en petites séries.</p>
     <p><a href="/contact?sujet=cadeaux" class="bouton" data-libelle="Contact">Demander une sélection</a></p>
   </div>
 </section>

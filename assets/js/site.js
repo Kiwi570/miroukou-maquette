@@ -1,9 +1,9 @@
 /* Miroukou : effets propres au client. Le socle gère l'ouverture, les transitions, l'en-tête, le menu, les boucles,
    les mesures et la bibliothèque d'effets (posés par attributs dans les pages). Chaque effet propre porte data-effet. */
-import { demarrer, boucle, versObjet } from './socle/index.js?v=2';
-import { initLampe } from './lampe.js?v=2';
-import { initPanier } from './panier.js?v=2';
-import { initBoutique } from './boutique.js?v=2';
+import { demarrer, boucle, versObjet } from './socle/index.js?v=3';
+import { initLampe } from './lampe.js?v=3';
+import { initPanier } from './panier.js?v=3';
+import { initBoutique } from './boutique.js?v=3';
 
 const gsap = window.gsap;
 const ST = window.ScrollTrigger;
@@ -59,6 +59,39 @@ function moustaches() {
   });
 }
 
+/* Miroukou en vrai et en dessin : le dessin glisse de derrière la photo et se trace de haut en bas ; un toucher sur une
+   carte, ou le bouton, bat les deux cartes (celle de devant part sur le côté et revient derrière). */
+function duo() {
+  const d = $('.histoire-duo'); if (!d) return;
+  const photo = $('.duo-photo', d), dessin = $('.duo-dessin', d), trait = $('.duo-trait', d), b = $('[data-duo]', d);
+  const base = (el) => (el === photo ? -4 : 5);
+  gsap.set(photo, { rotate: -4 }); gsap.set(dessin, { rotate: 5 });
+  unefois(d.closest('section'), () => {
+    gsap.timeline()
+      .fromTo(dessin, { xPercent: -70, rotate: -6, opacity: 0 }, { xPercent: 0, rotate: 5, opacity: 1, duration: 1.1, ease: 'power3.out' }, .15)
+      .fromTo(trait, { clipPath: 'inset(0% 0% 100% 0%)' }, { clipPath: 'inset(0% 0% 0% 0%)', duration: 1.6, ease: 'power1.inOut' }, .55)
+      .fromTo(photo, { rotate: 2, y: 30 }, { rotate: -4, y: 0, duration: 1, ease: 'power3.out' }, 0);
+    d.classList.add('pose');
+  }, 'top 70%');
+  let occupe = false;
+  const battre = () => {
+    if (occupe) return; occupe = true;
+    const devant = d.classList.contains('dessin-devant') ? dessin : photo;
+    const sens = devant === photo ? -1 : 1;
+    gsap.timeline({ onComplete: () => { occupe = false; } })
+      .to(devant, { xPercent: 52 * sens, rotate: base(devant) + 10 * sens, duration: .34, ease: 'power2.out' })
+      .add(() => {
+        const dessinDevant = d.classList.toggle('dessin-devant');
+        b.setAttribute('aria-pressed', String(dessinDevant));
+        if (!b.dataset.textePlein) b.dataset.textePlein = b.textContent;
+        b.textContent = dessinDevant ? b.dataset.textePhoto : b.dataset.textePlein;
+      })
+      .to(devant, { xPercent: 0, rotate: base(devant), duration: .55, ease: 'power3.out' });
+  };
+  b.addEventListener('click', battre);
+  [photo, dessin].forEach((c) => c.addEventListener('click', battre));
+}
+
 /* Les badges du Trombinoscope roulent jusqu'à leur place. */
 function badgesQuiRoulent() {
   const r = $('.trombi-rangee'); if (!r) return;
@@ -74,19 +107,12 @@ function badgesQuiRoulent() {
 function ondesBoutiques() {
   const svg = $('.carte-svg'); if (!svg) return;
   const ondes = $$('.onde', svg);
+  /* Animations CSS (transform-box: fill-box) : GSAP sur un cercle SVG doublait le décalage d'origine. */
+  ondes.forEach((o, k) => o.style.setProperty('--k', k));
   unefois(svg.closest('section'), () => {
-    gsap.fromTo(ondes, { scale: 1, opacity: .9, transformOrigin: '50% 50%' }, { scale: 4.2, opacity: 0, transformOrigin: '50% 50%', duration: 1.4, ease: 'power2.out', stagger: .25, repeat: 1, repeatDelay: .4 });
+    svg.classList.add('ondule');
+    setTimeout(() => { if (ondes[0]) ondes[0].classList.add('bat'); }, 4200);
   }, 'top 65%');
-  const strasbourg = ondes[0];
-  if (strasbourg) {
-    let t0 = 0;
-    boucle(svg, (dt, t) => {
-      if (!t0) t0 = t + 5;
-      const p = ((t - t0) % 3.2) / 1.6;
-      if (t < t0 || p > 1) { gsap.set(strasbourg, { opacity: 0 }); return; }
-      gsap.set(strasbourg, { scale: 1 + p * 3, opacity: .8 * (1 - p), transformOrigin: '50% 50%' });
-    });
-  }
 }
 
 /* Les deux avis se posent l'un après l'autre, en tournant légèrement. */
@@ -145,6 +171,7 @@ function feuilles() {
   const f = $$('.feuille-etape', l);
   unefois(l.closest('section'), () => {
     gsap.fromTo(f, { y: -40, rotate: (i) => (i % 2 ? 6 : -6), opacity: 0 }, { y: 0, rotate: (i) => (i % 2 ? 1.2 : -1.2), opacity: 1, duration: .7, ease: 'power3.out', stagger: .14 });
+    l.classList.add('poses');
   }, 'top 65%');
 }
 
@@ -216,7 +243,33 @@ function tirages() {
   const t = $$('.tirage', l);
   unefois(l, () => {
     gsap.fromTo(t, { y: 60, rotate: (i) => (i % 2 ? 8 : -8), opacity: 0 }, { y: 0, rotate: (i) => [-2.5, 1.5, -1, 2.5][i % 4], opacity: 1, duration: .8, ease: 'back.out(1.6)', stagger: .12 });
-  }, 'top 80%');
+    l.classList.add('poses');
+  }, 'top 85%');
+}
+
+/* Boutique : un chapitre par collection ; son animal saute à sa place quand on arrive au chapitre. */
+function chapitres() {
+  $$('.chapitre').forEach((ch) => {
+    const m = $('.chapitre-media', ch); if (!m) return;
+    unefois(ch, () => gsap.fromTo(m, { y: -28, rotate: -10, scale: .86 }, { y: 0, rotate: 0, scale: 1, duration: .95, ease: 'bounce.out', clearProps: 'transform' }), 'top 85%');
+  });
+}
+
+/* L'atelier : les photos des points de vente se posent comme des polaroïds épinglés, l'une après l'autre. */
+function polaroids() {
+  const l = $('.polaroids'); if (!l) return;
+  const p = $$('.polaroid', l);
+  const angle = (i) => ((i * 37) % 7 - 3) * 0.7;
+  unefois(l, () => {
+    gsap.fromTo(p, { y: -50, rotate: (i) => angle(i) * 4, opacity: 0 }, { y: 0, rotate: (i) => angle(i), opacity: 1, duration: .75, ease: 'back.out(1.5)', stagger: .09, clearProps: 'transform,opacity' });
+    l.classList.add('poses');
+  }, 'top 85%');
+}
+
+/* Accueil, fin : la carte postale se pose de travers sur la table, puis se redresse un peu au survol. */
+function cartePostale() {
+  const a = $('.fin-carte'); if (!a) return;
+  unefois(a, () => { gsap.fromTo(a, { y: 60, rotate: 14, opacity: 0 }, { y: 0, rotate: 4, opacity: 1, duration: .9, ease: 'back.out(1.6)', clearProps: 'transform,opacity' }); a.classList.add('posee'); }, 'top 90%');
 }
 
 /* Ouverture générique des pages : les éléments [data-ouv] de la première section montent l'un après l'autre. */
@@ -235,6 +288,7 @@ demarrer({
     coffretsEnEventail();
     eclatVernis();
     moustaches();
+    duo();
     badgesQuiRoulent();
     ondesBoutiques();
     avisQuiTournent();
@@ -251,6 +305,9 @@ demarrer({
     badgesQuiSeRetournent();
     carteReliee();
     tirages();
+    chapitres();
+    polaroids();
+    cartePostale();
   },
   pret: [new Promise((ok) => setTimeout(ok, 0)).then(() => lampe && lampe.pret)],
   /* Intro (moins de 3 s) : le chat du logo sur la nuit, il glisse jusqu'à l'objet de la page, le panneau s'ouvre en cercle

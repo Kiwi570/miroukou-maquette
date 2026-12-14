@@ -103,8 +103,18 @@ export default (c) => {
 </section>
 
 <section class="histoire fond-nuit" id="histoire" aria-labelledby="histoire-titre">
-  <div class="histoire-photo">
-    ${m('miroukou-carre', { sizes: '(max-width: 760px) 100vw, 55vw', attrs: 'data-fx="parallaxe"' })}
+  <div class="histoire-duo" data-effet="duo">
+    <div class="duo-cartes">
+      <figure class="duo-carte duo-photo">
+        ${m('miroukou-carre', { sizes: '(max-width: 760px) 70vw, 30vw' })}
+        <figcaption>${c.t('accueil.histoire.enVrai')}</figcaption>
+      </figure>
+      <figure class="duo-carte duo-dessin">
+        <img class="duo-trait" src="/assets/images/miroukou-trait-360.webp" srcset="/assets/images/miroukou-trait-360.webp 360w, /assets/images/miroukou-trait-720.webp 720w" sizes="(max-width: 760px) 40vw, 18vw" width="360" height="611" alt="${c.t('accueil.histoire.dessinAlt')}" loading="lazy" decoding="async">
+        <figcaption>${c.t('accueil.histoire.enDessin')}</figcaption>
+      </figure>
+    </div>
+    <button type="button" class="duo-bouton" data-duo aria-pressed="false" data-texte-photo="${c.t('accueil.histoire.voirPhoto')}">${c.t('accueil.histoire.voirDessin')}</button>
   </div>
   <div class="histoire-texte">
     <svg class="moustaches" viewBox="0 0 220 90" aria-hidden="true" data-effet="moustaches">
@@ -132,7 +142,7 @@ export default (c) => {
     <p>${c.t('accueil.trombi.texte')}</p>
   </div>
   <ul class="trombi-rangee" data-effet="badges-qui-roulent">
-    ${badges.map((p, i) => html`<li class="badge" style="--i:${i}" data-envol-carte>
+    ${badges.map((p, i) => html`<li class="badge" style="--i:${i};--zoom:${({ 'p-badge-siamois': 1.23, 'p-badge-shiba': 1.23, 'p-badge-teckel': 1.27, 'p-badge-labrador': 1.07, 'p-badge-chat-noir': 1.12, 'p-badge-chartreux': 1.14, 'p-badge-ecaille': 1.14 })[p.image] || 1.04}" data-envol-carte>
       <div class="badge-carte">
         <button type="button" class="badge-face" aria-expanded="false" aria-controls="badge-verso-${i}" aria-label="${c.s('accueil.trombi.retourner')} : ${p.nom.replace('Badge ', '')}">
           <span class="badge-rond">${m(p.image, { sizes: '(max-width: 760px) 34vw, 13vw' })}</span>
@@ -206,7 +216,13 @@ export default (c) => {
         <p class="lettre-rgpd">${c.t('accueil.fin.rgpd')}</p>
         <p class="lettre-message" data-message-envoi hidden>${c.t('accueil.fin.simule')}</p>
       </form>
-      <p>${c.lien('boutique', { classe: 'bouton bouton--clair', texte: c.t('accueil.fin.action') })}</p>
+      <div class="fin-bas">
+        <p>${c.lien('boutique', { classe: 'bouton bouton--clair', texte: c.t('accueil.fin.action') })}</p>
+        <a class="fin-carte" href="${c.url('boutique', '', 'collection=oiseaux&type=cartes')}" data-libelle="${c.libelle('boutique')}" data-effet="carte-postale">
+          ${m('p-carte-troglodyte', { classe: 'fin-carte-media', sizes: '(max-width: 760px) 46vw, 240px' })}
+          <span class="fin-carte-texte">${c.t('accueil.fin.carte')}</span>
+        </a>
+      </div>
     </div>
   </div>
 </section>

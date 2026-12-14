@@ -1578,13 +1578,13 @@
   },
   "nina-velours": {
     "nom": "nina-velours",
-    "source": "recu/vous-avez-besoin-dessin.jpg",
+    "source": "recu/derive/nina-velours.jpg",
     "role": "galerie",
     "alt": "Nina et Velours : deux chiens dessinés pour deux associations, sur fonds bleu et rose",
     "grok": false,
     "mention": null,
     "beaute": 4,
-    "empreinte": "e9df4311f6d902ae",
+    "empreinte": "42916c30f7684d79",
     "ratio": "2:1",
     "largeurs": [
       640,
@@ -1594,42 +1594,42 @@
     "mobile": null,
     "cadrage": "50% 50%",
     "sujet": {
-      "x": 3.3,
-      "y": 22.1,
-      "l": 78.3,
-      "h": 61.5
+      "x": 2.6,
+      "y": 12.5,
+      "l": 88.4,
+      "h": 75
     },
     "zones_calmes": [
       {
         "cote": "haut",
-        "score": 0.55,
+        "score": 0.49,
         "ton": "clair"
       },
       {
         "cote": "droite",
-        "score": 0.36,
+        "score": 0.33,
         "ton": "clair"
       },
       {
         "cote": "bas",
-        "score": 0.2,
+        "score": 0.16,
         "ton": "clair"
       },
       {
         "cote": "gauche",
-        "score": 0.1,
+        "score": 0.05,
         "ton": "clair"
       }
     ],
     "zone_texte": null,
     "recadrage": {
-      "left": 0,
-      "top": 5,
-      "width": 1708,
-      "height": 854,
+      "left": 8,
+      "top": 0,
+      "width": 1646,
+      "height": 823,
       "source": [
-        1708,
-        864
+        1662,
+        823
       ]
     },
     "faible": false,
@@ -1641,9 +1641,9 @@
       "nina-velours-1700.webp"
     ],
     "poids": {
-      "nina-velours-640.webp": 12928,
-      "nina-velours-1280.webp": 33428,
-      "nina-velours-1700.webp": 47882
+      "nina-velours-640.webp": 13132,
+      "nina-velours-1280.webp": 33106,
+      "nina-velours-1700.webp": 45854
     },
     "media": "c.media({ nom: 'nina-velours', alt: \"Nina et Velours : deux chiens dessinés pour deux associations, sur fonds bleu et rose\", sizes: '(max-width: 760px) 100vw, 50vw', ratio: '2 / 1' })"
   },
@@ -6405,6 +6405,778 @@
       "p-livre-humains-640.webp": 43316
     },
     "media": "c.media({ nom: 'p-livre-humains', alt: \"Livre de fables Les humains et nous\", cadrage: '19% 66%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '1 / 1' })"
+  },
+  "trait-oiseau": {
+    "nom": "trait-oiseau",
+    "source": "recu/derive/trait-oiseau.jpg",
+    "role": "galerie",
+    "alt": "Le trait d'un oiseau sur une branche fleurie, avant la couleur",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "c32d6f877b4d3add",
+    "ratio": "4:3",
+    "largeurs": [
+      480,
+      800
+    ],
+    "mobile": null,
+    "cadrage": "50% 50%",
+    "sujet": {
+      "x": 0,
+      "y": 4.1,
+      "l": 100,
+      "h": 95.9
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.6,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.57,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.57,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.53,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 100,
+      "width": 800,
+      "height": 600,
+      "source": [
+        800,
+        800
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "800 px de large"
+    ],
+    "avertissements": [],
+    "fichiers": [
+      "trait-oiseau-480.webp",
+      "trait-oiseau-800.webp"
+    ],
+    "poids": {
+      "trait-oiseau-480.webp": 13844,
+      "trait-oiseau-800.webp": 32202
+    },
+    "media": "c.media({ nom: 'trait-oiseau', alt: \"Le trait d'un oiseau sur une branche fleurie, avant la couleur\", sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 3' })"
+  },
+  "bons-a-tirer": {
+    "nom": "bons-a-tirer",
+    "source": "recu/bons-tirer-miroukou.jpg",
+    "role": "galerie",
+    "alt": "Bons à tirer des cartes Oiseaux : cigognes et rouge-gorge sur des feuilles imprimées",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "f91d0a4622e46850",
+    "ratio": "4:3",
+    "largeurs": [
+      480,
+      700
+    ],
+    "mobile": null,
+    "cadrage": "50% 50%",
+    "sujet": {
+      "x": 0.5,
+      "y": 9.8,
+      "l": 88.9,
+      "h": 90.2
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.19,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.18,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.11,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.09,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 86,
+      "width": 700,
+      "height": 525,
+      "source": [
+        700,
+        918
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "700 px de large"
+    ],
+    "avertissements": [
+      "recadrage fort (57 % de l'image gardée) sur une image qui contient du texte (marque) : texte coupé probable, choisir un autre rôle ou une autre image"
+    ],
+    "fichiers": [
+      "bons-a-tirer-480.webp",
+      "bons-a-tirer-700.webp"
+    ],
+    "poids": {
+      "bons-a-tirer-480.webp": 13620,
+      "bons-a-tirer-700.webp": 23126
+    },
+    "media": "c.media({ nom: 'bons-a-tirer', alt: \"Bons à tirer des cartes Oiseaux : cigognes et rouge-gorge sur des feuilles imprimées\", sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 3' })"
+  },
+  "severine-miroukou-dessin": {
+    "nom": "severine-miroukou-dessin",
+    "source": "recu/dessins-miroukou-severine.jpg",
+    "role": "galerie",
+    "alt": "Miroukou et Séverine, dessinées par Séverine",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "2c0fef17adfa87a5",
+    "ratio": "2:1",
+    "largeurs": [
+      480,
+      880
+    ],
+    "mobile": null,
+    "cadrage": "50% 50%",
+    "sujet": {
+      "x": 61.1,
+      "y": 9.2,
+      "l": 31.9,
+      "h": 81.1
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.56,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.39,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0.31,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 7,
+      "top": 0,
+      "width": 886,
+      "height": 443,
+      "source": [
+        900,
+        443
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "900 px de large"
+    ],
+    "avertissements": [],
+    "fichiers": [
+      "severine-miroukou-dessin-480.webp",
+      "severine-miroukou-dessin-880.webp"
+    ],
+    "poids": {
+      "severine-miroukou-dessin-480.webp": 9212,
+      "severine-miroukou-dessin-880.webp": 19376
+    },
+    "media": "c.media({ nom: 'severine-miroukou-dessin', alt: \"Miroukou et Séverine, dessinées par Séverine\", sizes: '(max-width: 760px) 100vw, 50vw', ratio: '2 / 1' })"
+  },
+  "boutique-midori": {
+    "nom": "boutique-midori",
+    "source": "recu/boutiques/midori.jpg",
+    "role": "galerie",
+    "alt": "La boutique Midori, Art Japonais, à Strasbourg : étagères de céramiques et de papeterie",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "d9baab444f14ebb5",
+    "ratio": "4:3",
+    "largeurs": [
+      360,
+      520
+    ],
+    "mobile": null,
+    "cadrage": "50% 50%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 95.8
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 3,
+      "top": 0,
+      "width": 531,
+      "height": 398,
+      "source": [
+        536,
+        398
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "536 px de large"
+    ],
+    "avertissements": [],
+    "fichiers": [
+      "boutique-midori-360.webp",
+      "boutique-midori-520.webp"
+    ],
+    "poids": {
+      "boutique-midori-360.webp": 18978,
+      "boutique-midori-520.webp": 30558
+    },
+    "media": "c.media({ nom: 'boutique-midori', alt: \"La boutique Midori, Art Japonais, à Strasbourg : étagères de céramiques et de papeterie\", sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 3' })"
+  },
+  "boutique-office-strasbourg": {
+    "nom": "boutique-office-strasbourg",
+    "source": "recu/boutiques/office-strasbourg.jpg",
+    "role": "galerie",
+    "alt": "La façade de l'Office de Tourisme de Strasbourg, place de la Cathédrale",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "f9648fd0e7cc2ffb",
+    "ratio": "4:3",
+    "largeurs": [
+      360,
+      520
+    ],
+    "mobile": null,
+    "cadrage": "50% 50%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 3,
+      "top": 0,
+      "width": 531,
+      "height": 398,
+      "source": [
+        536,
+        398
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "536 px de large"
+    ],
+    "avertissements": [],
+    "fichiers": [
+      "boutique-office-strasbourg-360.webp",
+      "boutique-office-strasbourg-520.webp"
+    ],
+    "poids": {
+      "boutique-office-strasbourg-360.webp": 18258,
+      "boutique-office-strasbourg-520.webp": 30752
+    },
+    "media": "c.media({ nom: 'boutique-office-strasbourg', alt: \"La façade de l'Office de Tourisme de Strasbourg, place de la Cathédrale\", sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 3' })"
+  },
+  "boutique-totem": {
+    "nom": "boutique-totem",
+    "source": "recu/boutiques/totem.jpg",
+    "role": "galerie",
+    "alt": "La vitrine de la Librairie Totem, rue Principale à Schiltigheim",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "40cca1a10230b670",
+    "ratio": "4:3",
+    "largeurs": [
+      360,
+      520
+    ],
+    "mobile": null,
+    "cadrage": "50% 50%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 91.7
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.08,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 3,
+      "top": 0,
+      "width": 531,
+      "height": 398,
+      "source": [
+        536,
+        398
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "536 px de large"
+    ],
+    "avertissements": [],
+    "fichiers": [
+      "boutique-totem-360.webp",
+      "boutique-totem-520.webp"
+    ],
+    "poids": {
+      "boutique-totem-360.webp": 20112,
+      "boutique-totem-520.webp": 41694
+    },
+    "media": "c.media({ nom: 'boutique-totem', alt: \"La vitrine de la Librairie Totem, rue Principale à Schiltigheim\", sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 3' })"
+  },
+  "boutique-thomas": {
+    "nom": "boutique-thomas",
+    "source": "recu/boutiques/thomas.jpg",
+    "role": "galerie",
+    "alt": "L'atelier de Thomas à Schiltigheim : un mur d'objets, de cadres et de coussins",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "c517c7a344b0aee5",
+    "ratio": "4:3",
+    "largeurs": [
+      360,
+      520
+    ],
+    "mobile": null,
+    "cadrage": "50% 50%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 97.8,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 531,
+      "height": 398,
+      "source": [
+        536,
+        398
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "536 px de large"
+    ],
+    "avertissements": [],
+    "fichiers": [
+      "boutique-thomas-360.webp",
+      "boutique-thomas-520.webp"
+    ],
+    "poids": {
+      "boutique-thomas-360.webp": 18878,
+      "boutique-thomas-520.webp": 28302
+    },
+    "media": "c.media({ nom: 'boutique-thomas', alt: \"L'atelier de Thomas à Schiltigheim : un mur d'objets, de cadres et de coussins\", sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 3' })"
+  },
+  "boutique-sundgau": {
+    "nom": "boutique-sundgau",
+    "source": "recu/boutiques/sundgau.jpg",
+    "role": "galerie",
+    "alt": "L'intérieur de l'Office du tourisme du Sundgau à Altkirch",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "fbf3aba4dc6506bc",
+    "ratio": "4:3",
+    "largeurs": [
+      360,
+      520
+    ],
+    "mobile": null,
+    "cadrage": "50% 50%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 3,
+      "top": 0,
+      "width": 531,
+      "height": 398,
+      "source": [
+        536,
+        398
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "536 px de large"
+    ],
+    "avertissements": [],
+    "fichiers": [
+      "boutique-sundgau-360.webp",
+      "boutique-sundgau-520.webp"
+    ],
+    "poids": {
+      "boutique-sundgau-360.webp": 17302,
+      "boutique-sundgau-520.webp": 28580
+    },
+    "media": "c.media({ nom: 'boutique-sundgau', alt: \"L'intérieur de l'Office du tourisme du Sundgau à Altkirch\", sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 3' })"
+  },
+  "boutique-creastore": {
+    "nom": "boutique-creastore",
+    "source": "recu/boutiques/creastore.jpg",
+    "role": "galerie",
+    "alt": "Créastore à Colombey-les-Belles : une grande halle aux poutres apparentes",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "f6295b503c885fb1",
+    "ratio": "4:3",
+    "largeurs": [
+      360,
+      520
+    ],
+    "mobile": null,
+    "cadrage": "50% 50%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 95.8
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 3,
+      "top": 0,
+      "width": 531,
+      "height": 398,
+      "source": [
+        536,
+        398
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "536 px de large"
+    ],
+    "avertissements": [],
+    "fichiers": [
+      "boutique-creastore-360.webp",
+      "boutique-creastore-520.webp"
+    ],
+    "poids": {
+      "boutique-creastore-360.webp": 23242,
+      "boutique-creastore-520.webp": 40864
+    },
+    "media": "c.media({ nom: 'boutique-creastore', alt: \"Créastore à Colombey-les-Belles : une grande halle aux poutres apparentes\", sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 3' })"
+  },
+  "boutique-regards-nature": {
+    "nom": "boutique-regards-nature",
+    "source": "recu/boutiques/regards-nature.jpg",
+    "role": "galerie",
+    "alt": "La boutique Regards Nature du Jardin Botanique de Liège : livres et papeterie",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "9160a6cd50c49178",
+    "ratio": "4:3",
+    "largeurs": [
+      360,
+      520
+    ],
+    "mobile": null,
+    "cadrage": "50% 50%",
+    "sujet": {
+      "x": 2.2,
+      "y": 4.2,
+      "l": 97.8,
+      "h": 91.7
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 5,
+      "top": 0,
+      "width": 531,
+      "height": 398,
+      "source": [
+        536,
+        398
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "536 px de large"
+    ],
+    "avertissements": [],
+    "fichiers": [
+      "boutique-regards-nature-360.webp",
+      "boutique-regards-nature-520.webp"
+    ],
+    "poids": {
+      "boutique-regards-nature-360.webp": 23782,
+      "boutique-regards-nature-520.webp": 42292
+    },
+    "media": "c.media({ nom: 'boutique-regards-nature', alt: \"La boutique Regards Nature du Jardin Botanique de Liège : livres et papeterie\", sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 3' })"
+  },
+  "boutique-soleil": {
+    "nom": "boutique-soleil",
+    "source": "recu/boutiques/soleil.jpg",
+    "role": "galerie",
+    "alt": "La vitrine de 1 2 3 Soleil à Antibes, décorée de cœurs",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "6f94f9cbdf40a18f",
+    "ratio": "4:3",
+    "largeurs": [
+      360,
+      520
+    ],
+    "mobile": null,
+    "cadrage": "50% 50%",
+    "sujet": {
+      "x": 0,
+      "y": 4.2,
+      "l": 100,
+      "h": 95.8
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.27,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 3,
+      "top": 0,
+      "width": 531,
+      "height": 398,
+      "source": [
+        536,
+        398
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "536 px de large"
+    ],
+    "avertissements": [],
+    "fichiers": [
+      "boutique-soleil-360.webp",
+      "boutique-soleil-520.webp"
+    ],
+    "poids": {
+      "boutique-soleil-360.webp": 15504,
+      "boutique-soleil-520.webp": 26480
+    },
+    "media": "c.media({ nom: 'boutique-soleil', alt: \"La vitrine de 1 2 3 Soleil à Antibes, décorée de cœurs\", sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 3' })"
   },
   "grok/bureau-nuit": {
     "nom": "grok/bureau-nuit",

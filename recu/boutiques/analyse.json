@@ -1,0 +1,540 @@
+{
+  "dossier": "/home/claude/miroukou-maquette/recu/boutiques",
+  "date": "2026-12-14T22:51:54.270Z",
+  "detection": "mesures sharp seulement",
+  "planches": [
+    "planche.jpg"
+  ],
+  "legende_planche": "cadre jaune : sujet ; croix rouge : cadrage ; fond rose : à vérifier",
+  "doublons": [],
+  "images": [
+    {
+      "fichier": "creastore.jpg",
+      "nom": "creastore",
+      "drapeau": null,
+      "largeur": 536,
+      "hauteur": 398,
+      "ratio": "4:3",
+      "ratio_valeur": 1.347,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 53685,
+      "transparence": false,
+      "sujet": {
+        "x": 0,
+        "y": 0,
+        "l": 100,
+        "h": 95.8,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        54,
+        56
+      ],
+      "cadrage_css": "54% 56%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 0.96
+        },
+        {
+          "cote": "droite",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 0.96
+        },
+        {
+          "cote": "haut",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 1
+        },
+        {
+          "cote": "bas",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 0.88
+        }
+      ],
+      "qualite": {
+        "nettete": 55.3,
+        "bruit": 1.85,
+        "compression": 1.1,
+        "faible": true,
+        "raisons": [
+          "536 px de large"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "c6eccdcdd4d7cfcf",
+      "drapeaux": [
+        "petite"
+      ]
+    },
+    {
+      "fichier": "midori.jpg",
+      "nom": "midori",
+      "drapeau": null,
+      "largeur": 536,
+      "hauteur": 398,
+      "ratio": "4:3",
+      "ratio_valeur": 1.347,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 43575,
+      "transparence": false,
+      "sujet": {
+        "x": 0,
+        "y": 0,
+        "l": 100,
+        "h": 95.8,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        54,
+        37
+      ],
+      "cadrage_css": "54% 37%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0,
+          "ton": "sombre",
+          "recouvre_sujet": 0.96
+        },
+        {
+          "cote": "droite",
+          "score": 0,
+          "ton": "sombre",
+          "recouvre_sujet": 0.96
+        },
+        {
+          "cote": "haut",
+          "score": 0,
+          "ton": "sombre",
+          "recouvre_sujet": 1
+        },
+        {
+          "cote": "bas",
+          "score": 0,
+          "ton": "sombre",
+          "recouvre_sujet": 0.88
+        }
+      ],
+      "qualite": {
+        "nettete": 40.6,
+        "bruit": 1.23,
+        "compression": 1.18,
+        "faible": true,
+        "raisons": [
+          "536 px de large"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "865553ad7572dbd9",
+      "drapeaux": [
+        "petite"
+      ]
+    },
+    {
+      "fichier": "office-strasbourg.jpg",
+      "nom": "office-strasbourg",
+      "drapeau": null,
+      "largeur": 536,
+      "hauteur": 398,
+      "ratio": "4:3",
+      "ratio_valeur": 1.347,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 44116,
+      "transparence": false,
+      "sujet": {
+        "x": 0,
+        "y": 0,
+        "l": 100,
+        "h": 100,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        48,
+        52
+      ],
+      "cadrage_css": "48% 52%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 1
+        },
+        {
+          "cote": "droite",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 1
+        },
+        {
+          "cote": "haut",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 1
+        },
+        {
+          "cote": "bas",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 1
+        }
+      ],
+      "qualite": {
+        "nettete": 43,
+        "bruit": 1.32,
+        "compression": 1.08,
+        "faible": true,
+        "raisons": [
+          "536 px de large"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "9ee7d3dbd99bdbdb",
+      "drapeaux": [
+        "petite"
+      ]
+    },
+    {
+      "fichier": "regards-nature.jpg",
+      "nom": "regards-nature",
+      "drapeau": null,
+      "largeur": 536,
+      "hauteur": 398,
+      "ratio": "4:3",
+      "ratio_valeur": 1.347,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 55910,
+      "transparence": false,
+      "sujet": {
+        "x": 3.1,
+        "y": 4.2,
+        "l": 96.9,
+        "h": 91.7,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        59,
+        55
+      ],
+      "cadrage_css": "59% 55%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 0.85
+        },
+        {
+          "cote": "droite",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 0.92
+        },
+        {
+          "cote": "haut",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 0.85
+        },
+        {
+          "cote": "bas",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 0.86
+        }
+      ],
+      "qualite": {
+        "nettete": 66.6,
+        "bruit": 1.71,
+        "compression": 1.07,
+        "faible": true,
+        "raisons": [
+          "536 px de large"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "80383070709cbab3",
+      "drapeaux": [
+        "petite"
+      ]
+    },
+    {
+      "fichier": "soleil.jpg",
+      "nom": "soleil",
+      "drapeau": null,
+      "largeur": 536,
+      "hauteur": 398,
+      "ratio": "4:3",
+      "ratio_valeur": 1.347,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 40715,
+      "transparence": false,
+      "sujet": {
+        "x": 0,
+        "y": 4.2,
+        "l": 100,
+        "h": 95.8,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        52,
+        51
+      ],
+      "cadrage_css": "52% 51%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.27,
+          "ton": "clair",
+          "recouvre_sujet": 0.88
+        },
+        {
+          "cote": "gauche",
+          "score": 0,
+          "ton": "clair",
+          "recouvre_sujet": 0.96
+        },
+        {
+          "cote": "droite",
+          "score": 0,
+          "ton": "clair",
+          "recouvre_sujet": 0.96
+        },
+        {
+          "cote": "bas",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 1
+        }
+      ],
+      "qualite": {
+        "nettete": 47.1,
+        "bruit": 1.08,
+        "compression": 1.14,
+        "faible": true,
+        "raisons": [
+          "536 px de large"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "cf97865259594969",
+      "drapeaux": [
+        "petite"
+      ]
+    },
+    {
+      "fichier": "sundgau.jpg",
+      "nom": "sundgau",
+      "drapeau": null,
+      "largeur": 536,
+      "hauteur": 398,
+      "ratio": "4:3",
+      "ratio_valeur": 1.347,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 40914,
+      "transparence": false,
+      "sujet": {
+        "x": 0,
+        "y": 0,
+        "l": 100,
+        "h": 100,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        45,
+        55
+      ],
+      "cadrage_css": "45% 55%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0,
+          "ton": "sombre",
+          "recouvre_sujet": 1
+        },
+        {
+          "cote": "droite",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 1
+        },
+        {
+          "cote": "haut",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 1
+        },
+        {
+          "cote": "bas",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 1
+        }
+      ],
+      "qualite": {
+        "nettete": 42.8,
+        "bruit": 1.12,
+        "compression": 1.1,
+        "faible": true,
+        "raisons": [
+          "536 px de large"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "b7b7bf3cbcb6badc",
+      "drapeaux": [
+        "petite"
+      ]
+    },
+    {
+      "fichier": "thomas.jpg",
+      "nom": "thomas",
+      "drapeau": null,
+      "largeur": 536,
+      "hauteur": 398,
+      "ratio": "4:3",
+      "ratio_valeur": 1.347,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 39594,
+      "transparence": false,
+      "sujet": {
+        "x": 0,
+        "y": 0,
+        "l": 96.9,
+        "h": 100,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        42,
+        55
+      ],
+      "cadrage_css": "42% 55%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 1
+        },
+        {
+          "cote": "droite",
+          "score": 0,
+          "ton": "clair",
+          "recouvre_sujet": 0.92
+        },
+        {
+          "cote": "haut",
+          "score": 0,
+          "ton": "clair",
+          "recouvre_sujet": 0.97
+        },
+        {
+          "cote": "bas",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 0.97
+        }
+      ],
+      "qualite": {
+        "nettete": 24.2,
+        "bruit": 0.85,
+        "compression": 1.13,
+        "faible": true,
+        "raisons": [
+          "536 px de large"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "4f566b6be3776943",
+      "drapeaux": [
+        "petite"
+      ]
+    },
+    {
+      "fichier": "totem.jpg",
+      "nom": "totem",
+      "drapeau": null,
+      "largeur": 536,
+      "hauteur": 398,
+      "ratio": "4:3",
+      "ratio_valeur": 1.347,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 53119,
+      "transparence": false,
+      "sujet": {
+        "x": 0,
+        "y": 0,
+        "l": 100,
+        "h": 91.7,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        48,
+        34
+      ],
+      "cadrage_css": "48% 34%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.08,
+          "ton": "moyen",
+          "recouvre_sujet": 0.76
+        },
+        {
+          "cote": "gauche",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 0.92
+        },
+        {
+          "cote": "droite",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 0.92
+        },
+        {
+          "cote": "haut",
+          "score": 0,
+          "ton": "clair",
+          "recouvre_sujet": 1
+        }
+      ],
+      "qualite": {
+        "nettete": 88,
+        "bruit": 1.71,
+        "compression": 1.05,
+        "faible": true,
+        "raisons": [
+          "536 px de large"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "a7e6b4949ce670f2",
+      "drapeaux": [
+        "petite"
+      ]
+    }
+  ]
+}

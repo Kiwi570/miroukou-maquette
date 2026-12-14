@@ -1,8 +1,8 @@
 /* Panier simulé, le même sur toutes les pages et dans tous les onglets (stockage local + événement storage).
    Prix en centimes. Tiroir : rôle dialog, focus gardé dedans puis rendu au bouton, Échap et le voile ferment.
    L'article ajouté s'envole jusqu'au bouton du panier visible (module envol). Rien n'est commandé ni payé. */
-import { envol } from './modules/envol/module.js?v=2';
-import { suivre, lacher } from './socle/index.js?v=2';
+import { envol } from './modules/envol/module.js?v=3';
+import { suivre, lacher } from './socle/index.js?v=3';
 
 const CLE = 'miroukou-panier';
 const SEUIL_OFFERT = 1500; // marque-page offert dès 15 € d'achat (offre du site)

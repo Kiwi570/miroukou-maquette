@@ -33,7 +33,9 @@
     "reseaux": "Miroukou est sur Facebook, Instagram, Pinterest et LinkedIn.",
     "piedTexte": "Papeterie design et illustrations, dessinées à la main à Strasbourg et imprimées en France sur papier recyclé.",
     "paiement": "Paiement par carte (Stripe) ou PayPal",
-    "lettre": "Lettre d'information : 10 % sur votre première commande"
+    "lettre": "Lettre d'information : 10 % sur votre première commande",
+    "auPanier": "Au panier",
+    "voirPanier": "Déjà au panier, l'ouvrir"
   },
   "pages": {
     "accueil": {
@@ -210,7 +212,8 @@
       "noel": "Des articles prêts à offrir, dont des inédits.",
       "hors": "Le stylo Miroukou et « Les humains et nous », un recueil de fables dont Séverine a illustré cinq."
     },
-    "tousTypes": "Tous les types"
+    "tousTypes": "Tous les types",
+    "loupe": "Voir en grand"
   },
   "atelier": {
     "surtitre": "L'atelier",

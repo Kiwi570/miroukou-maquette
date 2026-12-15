@@ -132,4 +132,45 @@ export default async function ({ contexte, attendrePret, attendre, BASE, R, T })
       if (r.some((x) => !x.droite)) R.echec('polaroids', 'un polaroïd déborde à droite', { page: '/atelier', taille: nom });
     } finally { await ctx.close(); }
   }
+
+  /* 5. Loupe : la photo d'une fiche s'ouvre en grand, Échap la referme et rend le focus ; un article déjà au panier
+     dit « Au panier » et son bouton ouvre le panier. */
+  for (const nom of ['390×844', '1366×768']) {
+    const { ctx, page } = await contexte({ taille: T(nom) });
+    try {
+      await page.goto(BASE + '/boutique', { waitUntil: 'load' });
+      await attendrePret(page);
+      await page.evaluate(() => localStorage.removeItem('miroukou-panier'));
+      const carte = page.locator('.chapitre .produit').nth(6);
+      await carte.scrollIntoViewIfNeeded();
+      await attendre(500);
+      await carte.locator('.produit-visuel img').click();
+      await attendre(900);
+      const l = await page.evaluate(() => { const f = document.querySelector('[data-loupe-fenetre]'); const i = f.querySelector('img'); return { ouvert: !f.hidden, charge: i.complete && i.naturalWidth > 0, nom: f.querySelector('[data-loupe-nom]').textContent, focus: document.activeElement.className }; });
+      const nomCarte = (await carte.locator('.produit-nom').textContent()).trim();
+      if (!l.ouvert) R.echec('loupe', 'un clic sur la photo n’ouvre pas la loupe', { page: '/boutique', taille: nom });
+      else {
+        if (!l.charge) R.echec('loupe', 'la photo en grand ne se charge pas', { page: '/boutique', taille: nom });
+        if (l.nom.trim() !== nomCarte) R.echec('loupe', `la loupe montre « ${l.nom} » au lieu de « ${nomCarte} »`, { page: '/boutique', taille: nom });
+        if (!/loupe-fermer/.test(l.focus)) R.echec('loupe', 'le focus ne va pas dans la loupe', { page: '/boutique', taille: nom });
+        await page.keyboard.press('Escape');
+        await attendre(500);
+        const apres = await page.evaluate(() => ({ cache: document.querySelector('[data-loupe-fenetre]').hidden, inertes: document.querySelectorAll('body > [inert]').length, focus: document.activeElement.hasAttribute('data-loupe') }));
+        if (!apres.cache) R.echec('loupe', 'Échap ne ferme pas la loupe', { page: '/boutique', taille: nom });
+        if (apres.inertes) R.echec('loupe', 'la page reste bloquée après la loupe', { page: '/boutique', taille: nom });
+        if (!apres.focus) R.regarder('loupe', 'le focus ne revient pas sur le bouton loupe', { page: '/boutique', taille: nom });
+      }
+      const b = carte.locator('[data-ajouter]');
+      await b.click();
+      await attendre(500);
+      const txt = (await b.textContent()).trim();
+      if (txt !== 'Au panier') R.echec('panier', `après un ajout, le bouton dit « ${txt} »`, { page: '/boutique', taille: nom });
+      await b.click();
+      await attendre(700);
+      const ouvert = await page.evaluate(() => !document.querySelector('[data-panier]').hidden);
+      if (!ouvert) R.echec('panier', 'le bouton « Au panier » n’ouvre pas le panier', { page: '/boutique', taille: nom });
+      const n = await page.evaluate(() => document.querySelector('[data-panier-compte]').textContent.trim());
+      if (n !== '1') R.echec('panier', `le second clic a changé la quantité (${n})`, { page: '/boutique', taille: nom });
+    } finally { await ctx.close(); }
+  }
 }

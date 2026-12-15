@@ -130,6 +130,7 @@ p(24, 'livre-humains', 'Livre « Les humains et nous »', 12, 'hors', 'livre', {
 img({ source: 'recu/derive/trait-oiseau.jpg', nom: 'trait-oiseau', role: 'galerie', ratio: '4:3', largeurs: [480, 800], cadrage: [50, 50], alt: 'Le trait d\'un oiseau sur une branche fleurie, avant la couleur', beaute: 3 });
 img({ source: 'recu/bons-tirer-miroukou.jpg', nom: 'bons-a-tirer', role: 'galerie', ratio: '4:3', largeurs: [480, 700], cadrage: [50, 38], alt: 'Bons à tirer des cartes Oiseaux : cigognes et rouge-gorge sur des feuilles imprimées', beaute: 3 });
 img({ source: 'recu/dessins-miroukou-severine.jpg', nom: 'severine-miroukou-dessin', role: 'galerie', ratio: '2:1', largeurs: [480, 880], cadrage: [50, 50], alt: 'Miroukou et Séverine, dessinées par Séverine', beaute: 4 });
+img({ source: 'recu/severine-miroukou.jpg', nom: 'severine-avatar', role: 'portrait', ratio: '1:1', largeurs: [160, 320], cadrage: [50, 50], alt: 'Séverine, dessinée par elle-même', beaute: 4 });
 const boutiques = [
   ['midori', 'La boutique Midori, Art Japonais, à Strasbourg : étagères de céramiques et de papeterie'],
   ['office-strasbourg', 'La façade de l\'Office de Tourisme de Strasbourg, place de la Cathédrale'],

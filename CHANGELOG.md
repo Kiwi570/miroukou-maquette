@@ -1,5 +1,18 @@
 # Ce qui a changé
 
+## v4 — deuxième audit complet (15 décembre 2026)
+
+Six pages régénérées ; `site.css`, `site.js`, `panier.js` et `boutique.js` modifiés, `loupe.js` ajouté ; 2 images ajoutées (Séverine dessinée par elle-même, Miroukou au trait en clair pour le menu) ; numéro de version des fichiers passé à 4.
+
+- **Loupe des articles** (boutique et coffrets de l'accueil) : un clic sur la photo d'un article l'ouvre en grand, depuis sa place dans la fiche, avec le nom, la collection, le prix et le bouton Ajouter. Échap, le voile ou Fermer la referment.
+- **Panier** : un article déjà ajouté dit « ✓ Au panier » et son bouton ouvre le panier, au lieu d'en ajouter un de plus sans prévenir. Une jauge montre ce qui manque pour le marque-page offert dès 15 €.
+- **Boutique** : après un filtre, le chapitre choisi s'affiche juste sous la barre des filtres, et non plus caché derrière.
+- **Séverine** fait un petit coucou dans les bandes de fin de la boutique et de Sur mesure, et dans la colonne de la page Contact (son autoportrait dessiné).
+- **Menu du téléphone** : Miroukou au trait s'assoit en bas à droite quand le menu s'ouvre.
+- **Tablette** : les trois cartes « Un dessin, un cadeau, une vitrine » restent côte à côte (elles prenaient deux écrans et demi) ; dans L'atelier en portrait, la tête de Miroukou n'est plus cachée par la carte de titre.
+- **Fluidité** : les ondes de la carte des points de vente sont maintenant calculées par la carte graphique, la carte n'est plus redessinée à chaque image, et elles s'arrêtent hors de l'écran. Images lentes à l'accueil, sur ordinateur ralenti quatre fois : 8 % en v3, 2 % en v4.
+- **Audit** : nouveaux parcours (loupe, bouton « Au panier »). Audit complet : aucun échec ; relance ciblée de l'accueil (mouvement, films) après le dernier réglage : aucun échec.
+
 ## v3 — audit complet de l'expérience (15 décembre 2026)
 
 Six pages régénérées ; `site.css`, `site.js` et `boutique.js` modifiés ; 12 images ajoutées (huit photos des points de vente tirées des visuels du site, le trait d'un oiseau, les bons à tirer, Séverine et Miroukou dessinées, Miroukou au trait) et celle de Nina et Velours recadrée sans marge blanche ; numéro de version des fichiers passé à 3.

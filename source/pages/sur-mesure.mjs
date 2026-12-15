@@ -118,6 +118,7 @@ export default (c) => {
 
 <section class="bande" aria-labelledby="mesure-fin-titre">
   <div class="conteneur bande-grille bande-grille--nuit">
+    ${c.media({ nom: 'severine-avatar', alt: c.donnees.images['severine-avatar'].alt, sizes: '96px', classe: 'bande-avatar', attrs: 'data-effet="coucou"' })}
     <div>
       <h2 id="mesure-fin-titre" data-anime="lignes">${c.t('surMesure.finTitre')}</h2>
       <p>${c.t('surMesure.finTexte')}</p>

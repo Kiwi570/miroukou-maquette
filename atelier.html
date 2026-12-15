@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="fr" data-v="3">
+<html lang="fr" data-v="4">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -35,15 +35,15 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 })();</script>
 <link rel="preload" href="/assets/polices/sorts-mill-goudy-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/polices/nunito-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/css/socle.css?v=3">
-<link rel="stylesheet" href="/assets/css/site.css?v=3">
+<link rel="stylesheet" href="/assets/css/socle.css?v=4">
+<link rel="stylesheet" href="/assets/css/site.css?v=4">
 <style>@font-face{font-family:'Sorts Mill Goudy';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Nunito Sans';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Goudy secours';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Nunito secours';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}</style>
-<link rel="modulepreload" href="/assets/js/site.js?v=3">
-<link rel="modulepreload" href="/assets/js/socle/index.js?v=3">
+<link rel="modulepreload" href="/assets/js/site.js?v=4">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=4">
 <script src="/assets/vendor/gsap.min.js" defer></script>
 <script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
 <script src="/assets/vendor/SplitText.min.js" defer></script>
-<script type="module" src="/assets/js/site.js?v=3"></script>
+<script type="module" src="/assets/js/site.js?v=4"></script>
 <meta name="theme-color" content="#F8F6F1">
 <link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
@@ -104,6 +104,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
   <p class="menu-sansjs-fermer"><a href="#menu-ferme">Fermer</a></p>
   <ul><li style="--i:0"><a href="/" class="menu-lien" data-libelle="Accueil">Accueil</a></li><li style="--i:1"><a href="/boutique" class="menu-lien" data-libelle="La boutique">La boutique</a></li><li style="--i:2"><a href="/atelier" class="menu-lien" data-libelle="L&#39;atelier" aria-current="page">L&#39;atelier</a></li><li style="--i:3"><a href="/sur-mesure" class="menu-lien" data-libelle="Sur mesure et pros">Sur mesure et pros</a></li><li style="--i:4"><a href="/contact" class="menu-lien" data-libelle="Contact">Contact</a></li></ul>
   <p class="menu-contact"><a href="tel:+33650183813">06 50 18 38 13</a> · <a href="mailto:contact@miroukou.fr">contact@miroukou.fr</a></p>
+  <img class="menu-chat" src="/assets/images/miroukou-trait-clair-240.webp" srcset="/assets/images/miroukou-trait-clair-240.webp 240w, /assets/images/miroukou-trait-clair-480.webp 480w" sizes="(max-width: 760px) 34vw, 200px" width="240" height="407" alt="" loading="lazy" decoding="async">
 </div>
 <main id="contenu" tabindex="-1">
 <section class="atelier-ouv ecran ouv" id="debut" aria-labelledby="atelier-titre">
@@ -332,7 +333,20 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
     </div>
   </div>
   <p class="visuellement-cache" aria-live="polite" data-panier-annonce></p>
-  <script type="application/json" data-panier-textes>{"vide":"Votre panier est vide : les carnets vous attendent.","retirer":"Retirer","ajoute":"ajouté au panier","offert":"Marque-page Miroukou offert dès 15 € d'achat","offertOk":"Le marque-page Miroukou est offert avec votre commande"}</script>
+  <script type="application/json" data-panier-textes>{"vide":"Votre panier est vide : les carnets vous attendent.","retirer":"Retirer","ajoute":"ajouté au panier","offert":"Marque-page Miroukou offert dès 15 € d'achat","offertOk":"Le marque-page Miroukou est offert avec votre commande","auPanier":"Au panier","voirPanier":"Déjà au panier, l'ouvrir"}</script>
+</div>
+<div class="loupe" id="loupe" data-loupe-fenetre role="dialog" aria-modal="true" aria-labelledby="loupe-titre" data-recouvrement hidden>
+  <div class="loupe-voile" data-loupe-fermer></div>
+  <div class="loupe-boite">
+    <button type="button" class="loupe-fermer" data-loupe-fermer>Fermer</button>
+    <div class="loupe-photo"><img data-loupe-image src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" alt="" width="640" height="640"></div>
+    <div class="loupe-texte">
+      <p class="loupe-coll" data-loupe-coll></p>
+      <h2 id="loupe-titre" data-loupe-nom></h2>
+      <p class="loupe-prix" data-loupe-prix></p>
+      <div data-loupe-action></div>
+    </div>
+  </div>
 </div>
 </body>
 </html>

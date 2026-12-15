@@ -1,8 +1,8 @@
 /* Panier simulé, le même sur toutes les pages et dans tous les onglets (stockage local + événement storage).
    Prix en centimes. Tiroir : rôle dialog, focus gardé dedans puis rendu au bouton, Échap et le voile ferment.
    L'article ajouté s'envole jusqu'au bouton du panier visible (module envol). Rien n'est commandé ni payé. */
-import { envol } from './modules/envol/module.js?v=3';
-import { suivre, lacher } from './socle/index.js?v=3';
+import { envol } from './modules/envol/module.js?v=4';
+import { suivre, lacher } from './socle/index.js?v=4';
 
 const CLE = 'miroukou-panier';
 const SEUIL_OFFERT = 1500; // marque-page offert dès 15 € d'achat (offre du site)
@@ -68,7 +68,16 @@ export function initPanier() {
     if (atteint && avant < SEUIL_OFFERT) { coeurs(); annonce.textContent = T.offertOk; }
     avant = s;
     commander.hidden = !lignes.length;
-    document.querySelectorAll('[data-ajouter]').forEach((b) => b.classList.toggle('ajoute', lignes.some((l) => l.id === b.dataset.ajouter)));
+    offert.style.setProperty('--p', String(Math.min(1, s / SEUIL_OFFERT)));
+    /* Un article déjà au panier : son bouton le dit, et un clic ouvre le panier (la quantité se règle dans le tiroir). */
+    document.querySelectorAll('[data-ajouter]').forEach((b) => {
+      const dedans = lignes.some((l) => l.id === b.dataset.ajouter);
+      if (!b.dataset.libelle) { b.dataset.libelle = b.textContent.trim(); b.dataset.aria = b.getAttribute('aria-label') || ''; }
+      b.classList.toggle('ajoute', dedans);
+      b.textContent = dedans ? T.auPanier : b.dataset.libelle;
+      if (dedans) b.setAttribute('aria-label', `${T.voirPanier} : ${b.dataset.nom}`);
+      else if (b.dataset.aria) b.setAttribute('aria-label', b.dataset.aria); else b.removeAttribute('aria-label');
+    });
   }
 
   function ajouter(b) {
@@ -104,7 +113,7 @@ export function initPanier() {
 
   document.addEventListener('click', (e) => {
     const aj = e.target.closest('[data-ajouter]');
-    if (aj) { e.preventDefault(); ajouter(aj); return; }
+    if (aj) { e.preventDefault(); if (aj.classList.contains('ajoute')) ouvrir(aj); else ajouter(aj); return; }
     const ouv = e.target.closest('[data-panier-ouvrir]');
     if (ouv) { e.preventDefault(); ouvrir(ouv); return; }
     if (e.target.closest('[data-panier-fermer]')) { fermer(); return; }

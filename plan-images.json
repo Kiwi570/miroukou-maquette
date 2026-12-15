@@ -1160,6 +1160,22 @@
   "beaute": 4
  },
  {
+  "source": "recu/severine-miroukou.jpg",
+  "nom": "severine-avatar",
+  "role": "portrait",
+  "ratio": "1:1",
+  "largeurs": [
+   160,
+   320
+  ],
+  "cadrage": [
+   50,
+   50
+  ],
+  "alt": "Séverine, dessinée par elle-même",
+  "beaute": 4
+ },
+ {
   "source": "recu/boutiques/midori.jpg",
   "nom": "boutique-midori",
   "role": "galerie",

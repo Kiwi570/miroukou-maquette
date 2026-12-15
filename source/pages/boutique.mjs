@@ -95,6 +95,7 @@ export default (c) => {
 
 <section class="bande" aria-labelledby="bande-titre">
   <div class="conteneur bande-grille">
+    ${c.media({ nom: 'severine-avatar', alt: c.donnees.images['severine-avatar'].alt, sizes: '96px', classe: 'bande-avatar', attrs: 'data-effet="coucou"' })}
     <div>
       <h2 id="bande-titre" data-anime="lignes">${c.t('boutique.finTitre')}</h2>
       <p>${c.t('boutique.finTexte')}</p>

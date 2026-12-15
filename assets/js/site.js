@@ -1,9 +1,10 @@
 /* Miroukou : effets propres au client. Le socle gère l'ouverture, les transitions, l'en-tête, le menu, les boucles,
    les mesures et la bibliothèque d'effets (posés par attributs dans les pages). Chaque effet propre porte data-effet. */
-import { demarrer, boucle, versObjet } from './socle/index.js?v=3';
-import { initLampe } from './lampe.js?v=3';
-import { initPanier } from './panier.js?v=3';
-import { initBoutique } from './boutique.js?v=3';
+import { demarrer, boucle, versObjet } from './socle/index.js?v=4';
+import { initLampe } from './lampe.js?v=4';
+import { initPanier } from './panier.js?v=4';
+import { initBoutique } from './boutique.js?v=4';
+import { initLoupe } from './loupe.js?v=4';
 
 const gsap = window.gsap;
 const ST = window.ScrollTrigger;
@@ -106,11 +107,30 @@ function badgesQuiRoulent() {
 /* Une onde part de chaque point de vente, de Strasbourg à Antibes, puis Strasbourg bat doucement. */
 function ondesBoutiques() {
   const svg = $('.carte-svg'); if (!svg) return;
-  const ondes = $$('.onde', svg);
-  /* Animations CSS (transform-box: fill-box) : GSAP sur un cercle SVG doublait le décalage d'origine. */
-  ondes.forEach((o, k) => o.style.setProperty('--k', k));
+  const fig = svg.closest('figure') || svg.parentElement;
+  /* Les ondes sont des cercles HTML posés au-dessus de la carte : seules leurs transformations s'animent (composition),
+     la carte SVG n'est plus repeinte à chaque image ; animations en pause hors de l'écran (data-boucle-css). */
+  const vb = svg.viewBox.baseVal;
+  const calque = document.createElement('div');
+  calque.className = 'ondes-calque'; calque.setAttribute('aria-hidden', 'true');
+  $$('.onde', svg).forEach((c, k) => {
+    const o = document.createElement('span');
+    o.className = 'onde-html';
+    o.style.left = `${(c.cx.baseVal.value - vb.x) / vb.width * 100}%`;
+    o.style.top = `${(c.cy.baseVal.value - vb.y) / vb.height * 100}%`;
+    o.style.setProperty('--k', k);
+    calque.appendChild(o);
+    c.remove();
+  });
+  fig.style.position = 'relative';
+  fig.appendChild(calque);
+  fig.setAttribute('data-boucle-css', '');
+  if (!fig.classList.contains('hors-ecran') && 'IntersectionObserver' in window) {
+    new IntersectionObserver((es) => es.forEach((e) => fig.classList.toggle('hors-ecran', !e.isIntersecting))).observe(fig);
+  }
+  const ondes = $$('.onde-html', calque);
   unefois(svg.closest('section'), () => {
-    svg.classList.add('ondule');
+    calque.classList.add('ondule');
     setTimeout(() => { if (ondes[0]) ondes[0].classList.add('bat'); }, 4200);
   }, 'top 65%');
 }
@@ -272,6 +292,15 @@ function cartePostale() {
   unefois(a, () => { gsap.fromTo(a, { y: 60, rotate: 14, opacity: 0 }, { y: 0, rotate: 4, opacity: 1, duration: .9, ease: 'back.out(1.6)', clearProps: 'transform,opacity' }); a.classList.add('posee'); }, 'top 90%');
 }
 
+/* Les bandes de fin : Séverine, dessinée par elle-même, fait un petit coucou en arrivant à l'écran et au survol. */
+function coucou() {
+  $$('.bande-avatar').forEach((a) => {
+    const salut = () => gsap.fromTo(a, { rotate: 0 }, { keyframes: [{ rotate: -12, duration: .14 }, { rotate: 10, duration: .16 }, { rotate: -6, duration: .14 }, { rotate: 0, duration: .2 }], ease: 'sine.inOut', transformOrigin: '50% 90%' });
+    unefois(a, () => gsap.fromTo(a, { scale: .6, opacity: 0 }, { scale: 1, opacity: 1, duration: .7, ease: 'back.out(2)', onComplete: salut }), 'top 92%');
+    a.addEventListener('pointerenter', salut);
+  });
+}
+
 /* Ouverture générique des pages : les éléments [data-ouv] de la première section montent l'un après l'autre. */
 const elementsOuverture = () => $$('main > section:first-of-type [data-ouv]');
 function finOuverture() { const s = $('main > section:first-of-type'); if (s) s.classList.add('ouverte'); }
@@ -282,6 +311,7 @@ demarrer({
   preparer() {
     lampe = initLampe();
     initPanier();
+    initLoupe();
     initBoutique && initBoutique();
     if (!gsap) return;
     animauxQuiSePosent();
@@ -308,6 +338,7 @@ demarrer({
     chapitres();
     polaroids();
     cartePostale();
+    coucou();
   },
   pret: [new Promise((ok) => setTimeout(ok, 0)).then(() => lampe && lampe.pret)],
   /* Intro (moins de 3 s) : le chat du logo sur la nuit, il glisse jusqu'à l'objet de la page, le panneau s'ouvre en cercle

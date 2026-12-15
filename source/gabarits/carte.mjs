@@ -11,6 +11,7 @@ export function carte(c, p, { tailles = '(max-width: 760px) 46vw, 22vw', titre =
   <div class="produit-visuel">
     ${c.media({ nom: p.image, alt: img ? img.alt : p.nom, sizes: tailles, classe: 'produit-media' })}
     ${p.avant ? html`<span class="produit-etiquette">-${Math.round((1 - p.prix / p.avant) * 100)} %</span>` : ''}
+    <button type="button" class="produit-loupe" data-loupe aria-label="${c.s('boutique.loupe')} : ${p.nom}"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21M10.5 7.5v6M7.5 10.5h6"/></svg></button>
   </div>
   <${balise} class="produit-nom">${p.nom}</${balise}>
   <p class="produit-coll">${coll}</p>

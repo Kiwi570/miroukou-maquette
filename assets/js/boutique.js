@@ -1,7 +1,7 @@
 /* Boutique : les articles sont rangés en chapitres, un par collection. Filtres par collection et par type d'article, gardés
    dans l'adresse (?collection=mer&type=carnets) pour partager une sélection ; un chapitre sans article visible se replie.
    Les fiches réapparaissent en fondu seulement (aucun déplacement), puis les positions sont recalculées. */
-import { rafraichir } from './socle/index.js?v=3';
+import { rafraichir } from './socle/index.js?v=4';
 
 export function initBoutique() {
   const grille = document.querySelector('[data-grille]');
@@ -56,8 +56,10 @@ export function initBoutique() {
     if (anime) {
       rafraichir();
       /* La grille a raccourci : on ramène le haut de la grille à l'écran, sans à-coup. */
-      const haut = section.getBoundingClientRect().top;
-      if (haut < 0) window.scrollTo({ top: window.scrollY + haut - 8, behavior: 'auto' });
+      const barre = document.querySelector('[data-filtres]');
+      const entete = parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--entete-h')) || 0;
+      const cible = grille.getBoundingClientRect().top - (barre ? barre.offsetHeight : 0) - entete - 12;
+      if (cible < 0 || section.getBoundingClientRect().top < 0) window.scrollTo({ top: Math.max(0, window.scrollY + cible), behavior: 'auto' });
     }
   }
   boutons.forEach((b) => b.addEventListener('click', () => { coll = b.dataset.filtreColl; appliquer(true); }));

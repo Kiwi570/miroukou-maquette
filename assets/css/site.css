@@ -197,14 +197,13 @@ html.js:not(.secours):not([data-arrivee="retour"]) .noel-eventail:not(.ouvert) .
 .histoire { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: center; gap: clamp(28px, 5vw, 72px); padding: var(--section) max(var(--gouttiere), calc((100% - var(--largeur)) / 2)); overflow: hidden; overflow: clip; }
 .histoire-duo { display: grid; justify-items: center; gap: 22px; }
 .duo-cartes { position: relative; width: min(100%, 600px); aspect-ratio: 1 / .8; }
-.duo-carte { position: absolute; margin: 0; padding: 12px 12px 0; background: #FBFAF6; border-radius: 6px; box-shadow: 0 2px 0 rgba(0,0,0,.08), 0 26px 50px -18px rgba(0,0,0,.55); cursor: pointer; transition: transform .7s cubic-bezier(.2,.8,.2,1), box-shadow .7s; will-change: transform; }
+.duo-carte { position: absolute; margin: 0; padding: 12px 12px 0; background: #FBFAF6; border-radius: 6px; box-shadow: 0 2px 0 rgba(0,0,0,.08), 0 26px 50px -18px rgba(0,0,0,.55); cursor: pointer; }
 .duo-carte figcaption { padding: 10px 4px 12px; font-family: var(--police-titres); font-size: 1.15rem; color: var(--encre); text-align: center; }
 .duo-photo { left: 0; top: 4%; width: 64%; z-index: 2; transform: rotate(-4deg); }
 .duo-photo .media { border-radius: 2px; aspect-ratio: 1 / 1; background: var(--nuit); }
 .duo-dessin { right: 0; top: 12%; width: 46%; z-index: 1; transform: rotate(5deg); }
 .duo-trait { display: block; width: 72%; height: auto; margin: 6% auto 0; }
 .histoire-duo.dessin-devant .duo-dessin { z-index: 3; }
-.duo-carte:hover { box-shadow: 0 2px 0 rgba(0,0,0,.08), 0 34px 60px -18px rgba(0,0,0,.6); }
 .duo-bouton { font: inherit; font-weight: 700; font-size: .95rem; color: var(--papier); background: transparent; border: 1.5px solid rgba(248,246,241,.55); border-radius: 999px; padding: 10px 20px; min-height: 44px; cursor: pointer; transition: background .25s, border-color .25s; }
 .duo-bouton:hover, .duo-bouton:focus-visible { background: rgba(248,246,241,.1); border-color: var(--papier); }
 .histoire-texte { position: relative; max-width: 36rem; }
@@ -251,9 +250,12 @@ html.js:not(.secours):not([data-arrivee="retour"]) .trombi-rangee:not(.roules) .
 .carte-svg .pays { fill: var(--papier); stroke: var(--encre); stroke-width: 1; stroke-linejoin: round; }
 .carte-svg .pastille-carte { fill: var(--renard); }
 .carte-svg .onde { fill: none; stroke: var(--renard); stroke-width: 2; transform-box: fill-box; transform-origin: center; opacity: 0; }
-.carte-svg.ondule .onde { animation: onde 1.4s ease-out calc(var(--k, 0) * .25s) 2 both; }
+.ondes-calque { position: absolute; inset: 0; pointer-events: none; }
+.onde-html { position: absolute; width: 2.4%; aspect-ratio: 1; margin: -1.2% 0 0 -1.2%; border: 2px solid var(--renard); border-radius: 50%; opacity: 0; will-change: transform, opacity; }
+.ondes-calque.ondule .onde-html { animation: onde 1.4s ease-out calc(var(--k, 0) * .25s) 2 both; }
 @keyframes onde { 0% { transform: scale(1); opacity: .9; } 100% { transform: scale(4.2); opacity: 0; } }
-.carte-svg.ondule .onde.bat { animation: battre 3.2s ease-out infinite; }
+.ondes-calque.ondule .onde-html.bat { animation: battre 3.2s ease-out infinite; }
+.hors-ecran .onde-html { animation-play-state: paused !important; }
 @keyframes battre { 0% { transform: scale(1); opacity: .8; } 50% { transform: scale(4); opacity: 0; } 100% { transform: scale(4); opacity: 0; } }
 .carte-svg text { font: 700 15px/1 var(--police-texte); fill: var(--encre); paint-order: stroke; stroke: var(--eau); stroke-width: 4px; }
 @media (max-width: 900px) { .boutiques-grille { grid-template-columns: minmax(0, 1fr); } .carte-france { order: -1; max-width: 560px; } }
@@ -267,7 +269,7 @@ html.js:not(.secours):not([data-arrivee="retour"]) .trombi-rangee:not(.roules) .
 .pro a:hover .pro-media { transform: scale(1.02); }
 .pro h3 { margin: 10px 0 0; }
 .pro p { margin: 0; }
-@media (max-width: 900px) { .pros-grille { grid-template-columns: minmax(0, 1fr); } }
+@media (max-width: 700px) { .pros-grille { grid-template-columns: minmax(0, 1fr); } }
 
 /* ——— Avis et lettre ——— */
 .fin { padding-block: var(--section); }
@@ -317,7 +319,10 @@ html.js:not(.secours):not([data-arrivee="retour"]) .trombi-rangee:not(.roules) .
 .panier-pied p { margin: 0; }
 .panier-total { display: flex; justify-content: space-between; font-size: 1.15rem; font-variant-numeric: tabular-nums; }
 .panier-livraison, .panier-offert { font-size: .92rem; color: #4B4F6B; }
-.panier-offert.atteint { color: var(--renard); font-weight: 700; }
+.panier-offert { position: relative; padding-bottom: 14px; }
+.panier-offert::before, .panier-offert::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 6px; border-radius: 3px; background: #E6E2D8; }
+.panier-offert::after { background: var(--renard); transform-origin: 0 50%; transform: scaleX(var(--p, 0)); transition: transform .6s var(--courbe); }
+.panier-offert.atteint { color: var(--renard-fonce); font-weight: 700; }
 .panier-simule { padding: 10px 12px; border-radius: 8px; background: var(--eau); font-size: .95rem; }
 html.panier-ouvert, html.panier-ouvert body { overflow: hidden; }
 
@@ -385,6 +390,8 @@ html.entete-cache .filtres { top: 0; }
 .atelier-info { font-weight: 700; }
 @media (max-width: 760px) { .atelier-ouv { justify-content: flex-end; } .atelier-carte h1 { font-size: clamp(2rem, 8.6vw, 2.6rem); } .atelier-carte { padding: 18px; } }
 @media (max-height: 500px) and (min-width: 761px) { .atelier-carte h1 { font-size: clamp(1.8rem, 7vh, 2.4rem); } .atelier-carte { padding: 16px 20px; } }
+/* v4 : tablette en portrait : la photo en haut, la carte en bas, la tête de Miroukou n'est plus cachée. */
+@media (min-width: 761px) and (max-width: 1100px) and (orientation: portrait) { .atelier-ouv { justify-content: flex-end; } .atelier-ouv-media { width: 100%; height: auto; top: var(--entete-h); bottom: auto; -webkit-mask: linear-gradient(180deg, #000 62%, transparent 100%); mask: linear-gradient(180deg, #000 62%, transparent 100%); } }
 .parcours { padding-block: var(--section); }
 .frise { position: relative; margin-top: clamp(28px, 4vw, 56px); }
 .frise-rail { position: absolute; left: 0; right: 0; top: 11px; height: 3px; background: var(--ligne); border-radius: 3px; overflow: hidden; }
@@ -612,7 +619,7 @@ html[data-arrivee="retour"] .carnet-lumiere { transition: none; }
 .tirage p { margin: 8px 0 0; font-size: .92rem; color: #4B4F6B; }
 @media (max-width: 760px) { .tirages { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 /* Téléphone : accueil plus court. */
-@media (max-width: 760px) { .pro-media { aspect-ratio: 2 / 1 !important; } .pros-grille { gap: 22px; } }
+@media (max-width: 700px) { .pro-media { aspect-ratio: 2 / 1 !important; } .pros-grille { gap: 22px; } }
 .chapitre-tete:hover .chapitre-media img { animation: sautille .7s var(--courbe); }
 
 /* v3 : sur téléphone, un seul bouton Panier à la fois : celui de la barre du bas ; celui de l'en-tête revient quand la barre
@@ -646,3 +653,35 @@ html.js:not(.secours):not([data-arrivee="retour"]) .histoire-duo:not(.pose) .duo
 .fin-carte-texte { font-family: var(--police-titres); font-size: 1.05rem; line-height: 1.25; padding-inline: 2px; }
 html.js:not(.secours):not([data-arrivee="retour"]) .fin-carte:not(.posee) { opacity: 0; }
 @media (max-width: 560px) { .fin-bas { justify-content: center; } .fin-carte { width: min(66%, 220px); margin: 6px auto 0; } }
+
+/* v4 : loupe des articles. */
+.produit-visuel { position: relative; }
+.produit-visuel img { cursor: zoom-in; }
+.produit-loupe { position: absolute; right: 8px; bottom: 8px; width: 44px; height: 44px; display: grid; place-items: center; padding: 0; border: 0; border-radius: 50%; background: rgba(248, 246, 241, .92); color: var(--encre); box-shadow: 0 6px 14px -8px rgba(30, 36, 71, .6); opacity: 0; transform: scale(.85); transition: opacity .25s, transform .3s var(--courbe); cursor: zoom-in; }
+.produit-loupe svg { width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; }
+.produit:hover .produit-loupe, .produit-loupe:focus-visible { opacity: 1; transform: none; }
+@media (hover: none) { .produit-loupe { opacity: 1; transform: none; width: 44px; height: 44px; } }
+html:not(.js) .produit-loupe { display: none; }
+.loupe { position: fixed; inset: 0; z-index: 880; display: grid; place-items: center; padding: clamp(12px, 3vw, 40px); }
+.loupe-voile { position: absolute; inset: 0; background: rgba(20, 24, 51, .72); opacity: 0; transition: opacity .3s var(--courbe); }
+.loupe.ouvert .loupe-voile { opacity: 1; }
+.loupe-boite { position: relative; display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); align-items: center; gap: clamp(18px, 3vw, 40px); width: min(960px, 100%); max-height: calc(100svh - 32px); overflow: auto; padding: clamp(14px, 2.4vw, 28px); background: var(--papier); color: var(--encre); border-radius: 16px; box-shadow: 0 40px 80px -30px rgba(0, 0, 0, .6); opacity: 0; transform: translateY(16px); transition: opacity .3s var(--courbe), transform .4s var(--courbe); }
+.loupe.ouvert .loupe-boite { opacity: 1; transform: none; }
+.loupe-photo { border-radius: 10px; overflow: hidden; background: #fff; }
+.loupe-photo img { display: block; width: 100%; height: auto; aspect-ratio: 1; object-fit: cover; }
+.loupe-coll { margin: 0 0 6px; font-weight: 700; color: var(--renard-fonce); }
+.loupe-texte h2 { margin: 0 0 10px; font-size: clamp(1.7rem, 1.3rem + 1.6vw, 2.6rem); }
+.loupe-prix { margin: 0 0 18px; font-size: 1.3rem; font-weight: 700; font-variant-numeric: tabular-nums; }
+.loupe-prix s { font-weight: 400; color: var(--texte-doux); margin-left: 6px; }
+.loupe-fermer { position: absolute; top: 10px; right: 10px; z-index: 2; min-height: 44px; padding: 0 14px; border-radius: 999px; border: 1px solid var(--encre); background: var(--papier); color: var(--encre); font-weight: 700; }
+@media (max-width: 700px) { .loupe-boite { grid-template-columns: minmax(0, 1fr); padding-top: 62px; } .loupe-texte h2 { font-size: 1.6rem; } }
+/* v4 : dans le menu, Miroukou au trait s'assoit en bas à droite quand le menu s'ouvre. */
+[data-menu] .menu-chat { position: absolute; right: clamp(16px, 6vw, 90px); bottom: calc(clamp(12px, 4vh, 48px) + env(safe-area-inset-bottom)); width: clamp(110px, 30vw, 200px); height: auto; opacity: 0; transform: translateY(30px) rotate(-6deg); transform-origin: 50% 100%; transition: opacity .5s var(--courbe) .35s, transform .7s cubic-bezier(.3, 1.6, .5, 1) .35s; pointer-events: none; }
+html.menu-ouvert [data-menu] .menu-chat { opacity: .9; transform: none; }
+@media (max-height: 680px) { [data-menu] .menu-chat { display: none; } }
+/* v4 : Séverine dans les bandes de fin. */
+.bande-avatar { flex: none; width: clamp(72px, 8vw, 96px); aspect-ratio: 1; border-radius: 50%; background: #fff; box-shadow: 0 10px 22px -14px rgba(30, 36, 71, .6); }
+.bande-grille > div { flex: 1 1 320px; }
+html.js:not(.secours):not([data-arrivee="retour"]) .bande-avatar:not([style*="opacity"]) { opacity: 0; }
+.autres-severine { display: flex; align-items: center; gap: 16px; margin-bottom: 26px; }
+.autres-severine p { margin: 0; font-family: var(--police-titres); font-size: 1.25rem; line-height: 1.25; }

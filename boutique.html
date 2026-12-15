@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="fr" data-v="3">
+<html lang="fr" data-v="4">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -35,15 +35,15 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 })();</script>
 <link rel="preload" href="/assets/polices/sorts-mill-goudy-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/polices/nunito-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/css/socle.css?v=3">
-<link rel="stylesheet" href="/assets/css/site.css?v=3">
+<link rel="stylesheet" href="/assets/css/socle.css?v=4">
+<link rel="stylesheet" href="/assets/css/site.css?v=4">
 <style>@font-face{font-family:'Sorts Mill Goudy';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Nunito Sans';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Goudy secours';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Nunito secours';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}</style>
-<link rel="modulepreload" href="/assets/js/site.js?v=3">
-<link rel="modulepreload" href="/assets/js/socle/index.js?v=3">
+<link rel="modulepreload" href="/assets/js/site.js?v=4">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=4">
 <script src="/assets/vendor/gsap.min.js" defer></script>
 <script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
 <script src="/assets/vendor/SplitText.min.js" defer></script>
-<script type="module" src="/assets/js/site.js?v=3"></script>
+<script type="module" src="/assets/js/site.js?v=4"></script>
 <meta name="theme-color" content="#F8F6F1">
 <link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
@@ -104,6 +104,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
   <p class="menu-sansjs-fermer"><a href="#menu-ferme">Fermer</a></p>
   <ul><li style="--i:0"><a href="/" class="menu-lien" data-libelle="Accueil">Accueil</a></li><li style="--i:1"><a href="/boutique" class="menu-lien" data-libelle="La boutique" aria-current="page">La boutique</a></li><li style="--i:2"><a href="/atelier" class="menu-lien" data-libelle="L&#39;atelier">L&#39;atelier</a></li><li style="--i:3"><a href="/sur-mesure" class="menu-lien" data-libelle="Sur mesure et pros">Sur mesure et pros</a></li><li style="--i:4"><a href="/contact" class="menu-lien" data-libelle="Contact">Contact</a></li></ul>
   <p class="menu-contact"><a href="tel:+33650183813">06 50 18 38 13</a> · <a href="mailto:contact@miroukou.fr">contact@miroukou.fr</a></p>
+  <img class="menu-chat" src="/assets/images/miroukou-trait-clair-240.webp" srcset="/assets/images/miroukou-trait-clair-240.webp 240w, /assets/images/miroukou-trait-clair-480.webp 480w" sizes="(max-width: 760px) 34vw, 200px" width="240" height="407" alt="" loading="lazy" decoding="async">
 </div>
 <main id="contenu" tabindex="-1">
 <section class="boutique-ouv ecran ouv" id="debut" aria-labelledby="boutique-titre">
@@ -173,6 +174,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
   </picture>
 </figure>
     <span class="produit-etiquette">-10 %</span>
+    <button type="button" class="produit-loupe" data-loupe aria-label="Voir en grand : Coffret de Noël (avec des inédits)"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21M10.5 7.5v6M7.5 10.5h6"/></svg></button>
   </div>
   <h4 class="produit-nom">Coffret de Noël (avec des inédits)</h4>
   <p class="produit-coll">Noël</p>
@@ -187,6 +189,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
     <img src="/assets/images/p-coffret-noel-3-640.webp" srcset="/assets/images/p-coffret-noel-3-320.webp 320w, /assets/images/p-coffret-noel-3-640.webp 640w" sizes="(max-width: 760px) 46vw, 22vw" alt="Coffret de Noël 3 articles" width="640" height="640" loading="lazy" decoding="async">
   </picture>
 </figure>
+    <button type="button" class="produit-loupe" data-loupe aria-label="Voir en grand : Coffret de Noël (3 articles)"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21M10.5 7.5v6M7.5 10.5h6"/></svg></button>
   </div>
   <h4 class="produit-nom">Coffret de Noël (3 articles)</h4>
   <p class="produit-coll">Noël</p>
@@ -201,6 +204,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
     <img src="/assets/images/p-coffret-carre-notes-640.webp" srcset="/assets/images/p-coffret-carre-notes-320.webp 320w, /assets/images/p-coffret-carre-notes-640.webp 640w" sizes="(max-width: 760px) 46vw, 22vw" alt="Coffret carré de notes adhésives" width="640" height="640" loading="lazy" decoding="async">
   </picture>
 </figure>
+    <button type="button" class="produit-loupe" data-loupe aria-label="Voir en grand : Coffret carré « Les notes adhésives »"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21M10.5 7.5v6M7.5 10.5h6"/></svg></button>
   </div>
   <h4 class="produit-nom">Coffret carré « Les notes adhésives »</h4>
   <p class="produit-coll">Noël</p>
@@ -228,6 +232,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
     <img src="/assets/images/p-grand-carnet-renard-640.webp" srcset="/assets/images/p-grand-carnet-renard-320.webp 320w, /assets/images/p-grand-carnet-renard-640.webp 640w" sizes="(max-width: 760px) 46vw, 22vw" alt="Grand carnet Renard" width="640" height="640" loading="lazy" decoding="async">
   </picture>
 </figure>
+    <button type="button" class="produit-loupe" data-loupe aria-label="Voir en grand : Grand carnet Renard"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21M10.5 7.5v6M7.5 10.5h6"/></svg></button>
   </div>
   <h4 class="produit-nom">Grand carnet Renard</h4>
   <p class="produit-coll">Esprit Art Nouveau</p>
@@ -242,6 +247,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
     <img src="/assets/images/p-grand-carnet-chouette-640.webp" srcset="/assets/images/p-grand-carnet-chouette-320.webp 320w, /assets/images/p-grand-carnet-chouette-640.webp 640w" sizes="(max-width: 760px) 46vw, 22vw" alt="Grand carnet Chouette" width="640" height="640" loading="lazy" decoding="async">
   </picture>
 </figure>
+    <button type="button" class="produit-loupe" data-loupe aria-label="Voir en grand : Grand carnet Chouette"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21M10.5 7.5v6M7.5 10.5h6"/></svg></button>
   </div>
   <h4 class="produit-nom">Grand carnet Chouette</h4>
   <p class="produit-coll">Esprit Art Nouveau</p>
@@ -256,6 +262,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
     <img src="/assets/images/p-grand-carnet-chat-640.webp" srcset="/assets/images/p-grand-carnet-chat-320.webp 320w, /assets/images/p-grand-carnet-chat-640.webp 640w" sizes="(max-width: 760px) 46vw, 22vw" alt="Grand carnet Chat, rose sur fond bleu nuit" width="640" height="640" loading="lazy" decoding="async">
   </picture>
 </figure>
+    <button type="button" class="produit-loupe" data-loupe aria-label="Voir en grand : Grand carnet Chat"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21M10.5 7.5v6M7.5 10.5h6"/></svg></button>
   </div>
   <h4 class="produit-nom">Grand carnet Chat</h4>
   <p class="produit-coll">Esprit Art Nouveau</p>
@@ -270,6 +277,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
     <img src="/assets/images/p-petit-carnet-renard-640.webp" srcset="/assets/images/p-petit-carnet-renard-320.webp 320w, /assets/images/p-petit-carnet-renard-640.webp 640w" sizes="(max-width: 760px) 46vw, 22vw" alt="Petit carnet Renard" width="640" height="640" loading="lazy" decoding="async">
   </picture>
 </figure>
+    <button type="button" class="produit-loupe" data-loupe aria-label="Voir en grand : Petit carnet Renard (100 pages)"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21M10.5 7.5v6M7.5 10.5h6"/></svg></button>
   </div>
   <h4 class="produit-nom">Petit carnet Renard (100 pages)</h4>
   <p class="produit-coll">Esprit Art Nouveau</p>
@@ -284,6 +292,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
     <img src="/assets/images/p-petit-carnet-chouette-640.webp" srcset="/assets/images/p-petit-carnet-chouette-320.webp 320w, /assets/images/p-petit-carnet-chouette-640.webp 640w" sizes="(max-width: 760px) 46vw, 22vw" alt="Petit carnet Chouette" width="640" height="640" loading="lazy" decoding="async">
   </picture>
 </figure>
+    <button type="button" class="produit-loupe" data-loupe aria-label="Voir en grand : Petit carnet Chouette"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21M10.5 7.5v6M7.5 10.5h6"/></svg></button>
   </div>
   <h4 class="produit-nom">Petit carnet Chouette</h4>
   <p class="produit-coll">Esprit Art Nouveau</p>
@@ -298,6 +307,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
     <img src="/assets/images/p-boite-5-renard-640.webp" srcset="/assets/images/p-boite-5-renard-320.webp 320w, /assets/images/p-boite-5-renard-640.webp 640w" sizes="(max-width: 760px) 46vw, 22vw" alt="Boîte 5 articles Renard : carnets, notes, carte et autocollant" width="640" height="640" loading="lazy" decoding="async">
   </picture>
 </figure>
+    <button type="button" class="produit-loupe" data-loupe aria-label="Voir en grand : Boîte 5 articles Renard"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21M10.5 7.5v6M7.5 10.5h6"/></svg></button>
   </div>
   <h4 class="produit-nom">Boîte 5 articles Renard</h4>
   <p class="produit-coll">Esprit Art Nouveau</p>
@@ -312,6 +322,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
     <img src="/assets/images/p-boite-5-chouette-640.webp" srcset="/assets/images/p-boite-5-chouette-320.webp 320w, /assets/images/p-boite-5-chouette-640.webp 640w" sizes="(max-width: 760px) 46vw, 22vw" alt="Boîte 5 articles Chouette" width="640" height="640" loading="lazy" decoding="async">
   </picture>
 </figure>
+    <button type="button" class="produit-loupe" data-loupe aria-label="Voir en grand : Boîte 5 articles Chouette"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21M10.5 7.5v6M7.5 10.5h6"/></svg></button>
   </div>
   <h4 class="produit-nom">Boîte 5 articles Chouette</h4>
   <p class="produit-coll">Esprit Art Nouveau</p>
@@ -326,6 +337,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
     <img src="/assets/images/p-boite-4-chat-640.webp" srcset="/assets/images/p-boite-4-chat-320.webp 320w, /assets/images/p-boite-4-chat-640.webp 640w" sizes="(max-width: 760px) 46vw, 22vw" alt="Boîte 4 articles Chat" width="640" height="640" loading="lazy" decoding="async">
   </picture>
 </figure>
+    <button type="button" class="produit-loupe" data-loupe aria-label="Voir en grand : Boîte 4 articles Chat"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21M10.5 7.5v6M7.5 10.5h6"/></svg></button>
   </div>
   <h4 class="produit-nom">Boîte 4 articles Chat</h4>
   <p class="produit-coll">Esprit Art Nouveau</p>
@@ -340,6 +352,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
     <img src="/assets/images/p-notes-fleur-sauvage-640.webp" srcset="/assets/images/p-notes-fleur-sauvage-320.webp 320w, /assets/images/p-notes-fleur-sauvage-640.webp 640w" sizes="(max-width: 760px) 46vw, 22vw" alt="Bloc de notes adhésives Fleur sauvage" width="640" height="640" loading="lazy" decoding="async">
   </picture>
 </figure>
+    <button type="button" class="produit-loupe" data-loupe aria-label="Voir en grand : Notes adhésives Fleur sauvage (100 feuilles)"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21M10.5 7.5v6M7.5 10.5h6"/></svg></button>
   </div>
   <h4 class="produit-nom">Notes adhésives Fleur sauvage (100 feuilles)</h4>
   <p class="produit-coll">Esprit Art Nouveau</p>
@@ -355,6 +368,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
   </picture>
 </figure>
     <span class="produit-etiquette">-25 %</span>
+    <button type="button" class="produit-loupe" data-loupe aria-label="Voir en grand : Lot de 3 cartes postales (chat, renard, chouette)"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21M10.5 7.5v6M7.5 10.5h6"/></svg></button>
   </div>
   <h4 class="produit-nom">Lot de 3 cartes postales (chat, renard, chouette)</h4>
   <p class="produit-coll">Esprit Art Nouveau</p>
@@ -369,6 +383,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
     <img src="/assets/images/p-bo-renard-640.webp" srcset="/assets/images/p-bo-renard-320.webp 320w, /assets/images/p-bo-renard-640.webp 640w" sizes="(max-width: 760px) 46vw, 22vw" alt="Boucles d&#39;oreilles Renard" width="640" height="640" loading="lazy" decoding="async">
   </picture>
 </figure>
+    <button type="button" class="produit-loupe" data-loupe aria-label="Voir en grand : Boucles d&#39;oreilles Renard"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21M10.5 7.5v6M7.5 10.5h6"/></svg></button>
   </div>
   <h4 class="produit-nom">Boucles d&#39;oreilles Renard</h4>
   <p class="produit-coll">Esprit Art Nouveau</p>
@@ -383,6 +398,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
     <img src="/assets/images/p-bo-chouette-640.webp" srcset="/assets/images/p-bo-chouette-320.webp 320w, /assets/images/p-bo-chouette-640.webp 640w" sizes="(max-width: 760px) 46vw, 22vw" alt="Boucles d&#39;oreilles Chouette" width="640" height="640" loading="lazy" decoding="async">
   </picture>
 </figure>
+    <button type="button" class="produit-loupe" data-loupe aria-label="Voir en grand : Boucles d&#39;oreilles Chouette"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21M10.5 7.5v6M7.5 10.5h6"/></svg></button>
   </div>
   <h4 class="produit-nom">Boucles d&#39;oreilles Chouette</h4>
   <p class="produit-coll">Esprit Art Nouveau</p>
@@ -397,6 +413,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
     <img src="/assets/images/p-bo-lion-640.webp" srcset="/assets/images/p-bo-lion-320.webp 320w, /assets/images/p-bo-lion-640.webp 640w" sizes="(max-width: 760px) 46vw, 22vw" alt="Boucles d&#39;oreilles Tête de lion" width="640" height="640" loading="lazy" decoding="async">
   </picture>
 </figure>
+    <button type="button" class="produit-loupe" data-loupe aria-label="Voir en grand : Boucles d&#39;oreilles Tête de lion"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21M10.5 7.5v6M7.5 10.5h6"/></svg></button>
   </div>
   <h4 class="produit-nom">Boucles d&#39;oreilles Tête de lion</h4>
   <p class="produit-coll">Esprit Art Nouveau</p>
@@ -411,6 +428,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
     <img src="/assets/images/p-autocollant-renard-640.webp" srcset="/assets/images/p-autocollant-renard-320.webp 320w, /assets/images/p-autocollant-renard-640.webp 640w" sizes="(max-width: 760px) 46vw, 22vw" alt="Autocollant rond Renard" width="640" height="640" loading="lazy" decoding="async">
   </picture>
 </figure>
+    <button type="button" class="produit-loupe" data-loupe aria-label="Voir en grand : Autocollant rond Renard"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21M10.5 7.5v6M7.5 10.5h6"/></svg></button>
   </div>
   <h4 class="produit-nom">Autocollant rond Renard</h4>
   <p class="produit-coll">Esprit Art Nouveau</p>
@@ -438,6 +456,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
     <img src="/assets/images/p-grand-carnet-seiches-640.webp" srcset="/assets/images/p-grand-carnet-seiches-320.webp 320w, /assets/images/p-grand-carnet-seiches-640.webp 640w" sizes="(max-width: 760px) 46vw, 22vw" alt="Grand carnet Seiches, bleu nuit, « Être libre »" width="640" height="640" loading="lazy" decoding="async">
   </picture>
 </figure>
+    <button type="button" class="produit-loupe" data-loupe aria-label="Voir en grand : Grand carnet Seiches"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21M10.5 7.5v6M7.5 10.5h6"/></svg></button>
   </div>
   <h4 class="produit-nom">Grand carnet Seiches</h4>
   <p class="produit-coll">Mer</p>
@@ -452,6 +471,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
     <img src="/assets/images/p-grand-carnet-poissons-640.webp" srcset="/assets/images/p-grand-carnet-poissons-320.webp 320w, /assets/images/p-grand-carnet-poissons-640.webp 640w" sizes="(max-width: 760px) 46vw, 22vw" alt="Grand carnet Poissons, « Nager en plein bonheur »" width="640" height="640" loading="lazy" decoding="async">
   </picture>
 </figure>
+    <button type="button" class="produit-loupe" data-loupe aria-label="Voir en grand : Grand carnet Poissons"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21M10.5 7.5v6M7.5 10.5h6"/></svg></button>
   </div>
   <h4 class="produit-nom">Grand carnet Poissons</h4>
   <p class="produit-coll">Mer</p>
@@ -466,6 +486,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
     <img src="/assets/images/p-petit-carnet-poissons-640.webp" srcset="/assets/images/p-petit-carnet-poissons-320.webp 320w, /assets/images/p-petit-carnet-poissons-640.webp 640w" sizes="(max-width: 760px) 46vw, 22vw" alt="Petit carnet Poissons" width="640" height="640" loading="lazy" decoding="async">
   </picture>
 </figure>
+    <button type="button" class="produit-loupe" data-loupe aria-label="Voir en grand : Petit carnet Poissons"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21M10.5 7.5v6M7.5 10.5h6"/></svg></button>
   </div>
   <h4 class="produit-nom">Petit carnet Poissons</h4>
   <p class="produit-coll">Mer</p>
@@ -480,6 +501,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
     <img src="/assets/images/p-cahier-raie-manta-640.webp" srcset="/assets/images/p-cahier-raie-manta-320.webp 320w, /assets/images/p-cahier-raie-manta-640.webp 640w" sizes="(max-width: 760px) 46vw, 22vw" alt="Cahier Raie Manta, « Ouvrir la voie »" width="640" height="640" loading="lazy" decoding="async">
   </picture>
 </figure>
+    <button type="button" class="produit-loupe" data-loupe aria-label="Voir en grand : Cahier Raie Manta"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21M10.5 7.5v6M7.5 10.5h6"/></svg></button>
   </div>
   <h4 class="produit-nom">Cahier Raie Manta</h4>
   <p class="produit-coll">Mer</p>
@@ -494,6 +516,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
     <img src="/assets/images/p-boite-4-seiches-640.webp" srcset="/assets/images/p-boite-4-seiches-320.webp 320w, /assets/images/p-boite-4-seiches-640.webp 640w" sizes="(max-width: 760px) 46vw, 22vw" alt="Boîte 4 articles Seiches" width="640" height="640" loading="lazy" decoding="async">
   </picture>
 </figure>
+    <button type="button" class="produit-loupe" data-loupe aria-label="Voir en grand : Boîte 4 articles Seiches"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21M10.5 7.5v6M7.5 10.5h6"/></svg></button>
   </div>
   <h4 class="produit-nom">Boîte 4 articles Seiches</h4>
   <p class="produit-coll">Mer</p>
@@ -508,6 +531,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
     <img src="/assets/images/p-boite-4-poissons-640.webp" srcset="/assets/images/p-boite-4-poissons-320.webp 320w, /assets/images/p-boite-4-poissons-640.webp 640w" sizes="(max-width: 760px) 46vw, 22vw" alt="Boîte 4 articles Poissons" width="640" height="640" loading="lazy" decoding="async">
   </picture>
 </figure>
+    <button type="button" class="produit-loupe" data-loupe aria-label="Voir en grand : Boîte 4 articles Poissons"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21M10.5 7.5v6M7.5 10.5h6"/></svg></button>
   </div>
   <h4 class="produit-nom">Boîte 4 articles Poissons</h4>
   <p class="produit-coll">Mer</p>
@@ -522,6 +546,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
     <img src="/assets/images/p-pochette-mouette-640.webp" srcset="/assets/images/p-pochette-mouette-320.webp 320w, /assets/images/p-pochette-mouette-640.webp 640w" sizes="(max-width: 760px) 46vw, 22vw" alt="Pochette Mouette, « Réaliser ses rêves », éléments vernis en relief" width="640" height="640" loading="lazy" decoding="async">
   </picture>
 </figure>
+    <button type="button" class="produit-loupe" data-loupe aria-label="Voir en grand : Pochette 3 articles Mouette"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21M10.5 7.5v6M7.5 10.5h6"/></svg></button>
   </div>
   <h4 class="produit-nom">Pochette 3 articles Mouette</h4>
   <p class="produit-coll">Mer</p>
@@ -536,6 +561,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
     <img src="/assets/images/p-notes-pieuvre-640.webp" srcset="/assets/images/p-notes-pieuvre-320.webp 320w, /assets/images/p-notes-pieuvre-640.webp 640w" sizes="(max-width: 760px) 46vw, 22vw" alt="Bloc de notes adhésives Pieuvre, « Carpe Diem »" width="640" height="640" loading="lazy" decoding="async">
   </picture>
 </figure>
+    <button type="button" class="produit-loupe" data-loupe aria-label="Voir en grand : Notes adhésives Pieuvre"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21M10.5 7.5v6M7.5 10.5h6"/></svg></button>
   </div>
   <h4 class="produit-nom">Notes adhésives Pieuvre</h4>
   <p class="produit-coll">Mer</p>
@@ -550,6 +576,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
     <img src="/assets/images/p-carte-tortue-640.webp" srcset="/assets/images/p-carte-tortue-320.webp 320w, /assets/images/p-carte-tortue-640.webp 640w" sizes="(max-width: 760px) 46vw, 22vw" alt="Carte postale vernie Tortue de mer, « Partir à l&#39;aventure »" width="640" height="640" loading="lazy" decoding="async">
   </picture>
 </figure>
+    <button type="button" class="produit-loupe" data-loupe aria-label="Voir en grand : Carte postale vernie Tortue de mer"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21M10.5 7.5v6M7.5 10.5h6"/></svg></button>
   </div>
   <h4 class="produit-nom">Carte postale vernie Tortue de mer</h4>
   <p class="produit-coll">Mer</p>
@@ -564,6 +591,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
     <img src="/assets/images/p-carte-mouettes-640.webp" srcset="/assets/images/p-carte-mouettes-320.webp 320w, /assets/images/p-carte-mouettes-640.webp 640w" sizes="(max-width: 760px) 46vw, 22vw" alt="Carte postale vernie Mouettes" width="640" height="640" loading="lazy" decoding="async">
   </picture>
 </figure>
+    <button type="button" class="produit-loupe" data-loupe aria-label="Voir en grand : Carte postale vernie Mouettes"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21M10.5 7.5v6M7.5 10.5h6"/></svg></button>
   </div>
   <h4 class="produit-nom">Carte postale vernie Mouettes</h4>
   <p class="produit-coll">Mer</p>
@@ -578,6 +606,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
     <img src="/assets/images/p-bo-seiches-640.webp" srcset="/assets/images/p-bo-seiches-320.webp 320w, /assets/images/p-bo-seiches-640.webp 640w" sizes="(max-width: 760px) 46vw, 22vw" alt="Boucles d&#39;oreilles Seiches" width="640" height="640" loading="lazy" decoding="async">
   </picture>
 </figure>
+    <button type="button" class="produit-loupe" data-loupe aria-label="Voir en grand : Boucles d&#39;oreilles Seiches"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21M10.5 7.5v6M7.5 10.5h6"/></svg></button>
   </div>
   <h4 class="produit-nom">Boucles d&#39;oreilles Seiches</h4>
   <p class="produit-coll">Mer</p>
@@ -592,6 +621,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
     <img src="/assets/images/p-bo-tortue-640.webp" srcset="/assets/images/p-bo-tortue-320.webp 320w, /assets/images/p-bo-tortue-640.webp 640w" sizes="(max-width: 760px) 46vw, 22vw" alt="Boucles d&#39;oreilles Tortue de mer" width="640" height="640" loading="lazy" decoding="async">
   </picture>
 </figure>
+    <button type="button" class="produit-loupe" data-loupe aria-label="Voir en grand : Boucles d&#39;oreilles Tortue de mer"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21M10.5 7.5v6M7.5 10.5h6"/></svg></button>
   </div>
   <h4 class="produit-nom">Boucles d&#39;oreilles Tortue de mer</h4>
   <p class="produit-coll">Mer</p>
@@ -619,6 +649,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
     <img src="/assets/images/p-petit-carnet-grive-640.webp" srcset="/assets/images/p-petit-carnet-grive-320.webp 320w, /assets/images/p-petit-carnet-grive-640.webp 640w" sizes="(max-width: 760px) 46vw, 22vw" alt="Petit carnet Grive musicienne, rose" width="640" height="640" loading="lazy" decoding="async">
   </picture>
 </figure>
+    <button type="button" class="produit-loupe" data-loupe aria-label="Voir en grand : Petit carnet Grive musicienne"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21M10.5 7.5v6M7.5 10.5h6"/></svg></button>
   </div>
   <h4 class="produit-nom">Petit carnet Grive musicienne</h4>
   <p class="produit-coll">Les oiseaux</p>
@@ -633,6 +664,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
     <img src="/assets/images/p-cahier-mesange-640.webp" srcset="/assets/images/p-cahier-mesange-320.webp 320w, /assets/images/p-cahier-mesange-640.webp 640w" sizes="(max-width: 760px) 46vw, 22vw" alt="Cahier Mésange bleue, rouge corail" width="640" height="640" loading="lazy" decoding="async">
   </picture>
 </figure>
+    <button type="button" class="produit-loupe" data-loupe aria-label="Voir en grand : Cahier Mésange bleue"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21M10.5 7.5v6M7.5 10.5h6"/></svg></button>
   </div>
   <h4 class="produit-nom">Cahier Mésange bleue</h4>
   <p class="produit-coll">Les oiseaux</p>
@@ -647,6 +679,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
     <img src="/assets/images/p-cahier-rouge-gorge-640.webp" srcset="/assets/images/p-cahier-rouge-gorge-320.webp 320w, /assets/images/p-cahier-rouge-gorge-640.webp 640w" sizes="(max-width: 760px) 46vw, 22vw" alt="Cahier Rouge-gorge, turquoise" width="640" height="640" loading="lazy" decoding="async">
   </picture>
 </figure>
+    <button type="button" class="produit-loupe" data-loupe aria-label="Voir en grand : Cahier Rouge-gorge"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21M10.5 7.5v6M7.5 10.5h6"/></svg></button>
   </div>
   <h4 class="produit-nom">Cahier Rouge-gorge</h4>
   <p class="produit-coll">Les oiseaux</p>
@@ -661,6 +694,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
     <img src="/assets/images/p-cahier-cigogne-640.webp" srcset="/assets/images/p-cahier-cigogne-320.webp 320w, /assets/images/p-cahier-cigogne-640.webp 640w" sizes="(max-width: 760px) 46vw, 22vw" alt="Cahier Cigogne, bleu" width="640" height="640" loading="lazy" decoding="async">
   </picture>
 </figure>
+    <button type="button" class="produit-loupe" data-loupe aria-label="Voir en grand : Cahier Cigogne (fin de série)"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21M10.5 7.5v6M7.5 10.5h6"/></svg></button>
   </div>
   <h4 class="produit-nom">Cahier Cigogne (fin de série)</h4>
   <p class="produit-coll">Les oiseaux</p>
@@ -675,6 +709,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
     <img src="/assets/images/p-notes-cigogne-640.webp" srcset="/assets/images/p-notes-cigogne-320.webp 320w, /assets/images/p-notes-cigogne-640.webp 640w" sizes="(max-width: 760px) 46vw, 22vw" alt="Notes adhésives Cigogne Alsace" width="640" height="640" loading="lazy" decoding="async">
   </picture>
 </figure>
+    <button type="button" class="produit-loupe" data-loupe aria-label="Voir en grand : Notes adhésives Cigogne Alsace"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21M10.5 7.5v6M7.5 10.5h6"/></svg></button>
   </div>
   <h4 class="produit-nom">Notes adhésives Cigogne Alsace</h4>
   <p class="produit-coll">Les oiseaux</p>
@@ -689,6 +724,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
     <img src="/assets/images/p-cartes-oiseaux-640.webp" srcset="/assets/images/p-cartes-oiseaux-320.webp 320w, /assets/images/p-cartes-oiseaux-640.webp 640w" sizes="(max-width: 760px) 46vw, 22vw" alt="Lot de trois cartes Oiseaux : cigogne, troglodyte, grimpereau" width="640" height="640" loading="lazy" decoding="async">
   </picture>
 </figure>
+    <button type="button" class="produit-loupe" data-loupe aria-label="Voir en grand : Lot de 3 cartes postales Oiseaux"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21M10.5 7.5v6M7.5 10.5h6"/></svg></button>
   </div>
   <h4 class="produit-nom">Lot de 3 cartes postales Oiseaux</h4>
   <p class="produit-coll">Les oiseaux</p>
@@ -703,6 +739,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
     <img src="/assets/images/p-carte-grimpereau-640.webp" srcset="/assets/images/p-carte-grimpereau-320.webp 320w, /assets/images/p-carte-grimpereau-640.webp 640w" sizes="(max-width: 760px) 46vw, 22vw" alt="Carte postale vernie Grimpereau" width="640" height="640" loading="lazy" decoding="async">
   </picture>
 </figure>
+    <button type="button" class="produit-loupe" data-loupe aria-label="Voir en grand : Carte postale vernie Grimpereau"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21M10.5 7.5v6M7.5 10.5h6"/></svg></button>
   </div>
   <h4 class="produit-nom">Carte postale vernie Grimpereau</h4>
   <p class="produit-coll">Les oiseaux</p>
@@ -717,6 +754,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
     <img src="/assets/images/p-carte-troglodyte-640.webp" srcset="/assets/images/p-carte-troglodyte-320.webp 320w, /assets/images/p-carte-troglodyte-640.webp 640w" sizes="(max-width: 760px) 46vw, 22vw" alt="Carte postale vernie Troglodyte mignon" width="640" height="640" loading="lazy" decoding="async">
   </picture>
 </figure>
+    <button type="button" class="produit-loupe" data-loupe aria-label="Voir en grand : Carte postale vernie Troglodyte"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21M10.5 7.5v6M7.5 10.5h6"/></svg></button>
   </div>
   <h4 class="produit-nom">Carte postale vernie Troglodyte</h4>
   <p class="produit-coll">Les oiseaux</p>
@@ -731,6 +769,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
     <img src="/assets/images/p-planche-hibou-640.webp" srcset="/assets/images/p-planche-hibou-320.webp 320w, /assets/images/p-planche-hibou-640.webp 640w" sizes="(max-width: 760px) 46vw, 22vw" alt="Planche à colorier Hibou Grand Duc" width="640" height="640" loading="lazy" decoding="async">
   </picture>
 </figure>
+    <button type="button" class="produit-loupe" data-loupe aria-label="Voir en grand : Planche à colorier Hibou Grand Duc (édition limitée)"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21M10.5 7.5v6M7.5 10.5h6"/></svg></button>
   </div>
   <h4 class="produit-nom">Planche à colorier Hibou Grand Duc (édition limitée)</h4>
   <p class="produit-coll">Les oiseaux</p>
@@ -745,6 +784,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
     <img src="/assets/images/p-bo-mesange-640.webp" srcset="/assets/images/p-bo-mesange-320.webp 320w, /assets/images/p-bo-mesange-640.webp 640w" sizes="(max-width: 760px) 46vw, 22vw" alt="Boucles d&#39;oreilles Mésange" width="640" height="640" loading="lazy" decoding="async">
   </picture>
 </figure>
+    <button type="button" class="produit-loupe" data-loupe aria-label="Voir en grand : Boucles d&#39;oreilles Mésange"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21M10.5 7.5v6M7.5 10.5h6"/></svg></button>
   </div>
   <h4 class="produit-nom">Boucles d&#39;oreilles Mésange</h4>
   <p class="produit-coll">Les oiseaux</p>
@@ -759,6 +799,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
     <img src="/assets/images/p-bo-rouge-gorge-640.webp" srcset="/assets/images/p-bo-rouge-gorge-320.webp 320w, /assets/images/p-bo-rouge-gorge-640.webp 640w" sizes="(max-width: 760px) 46vw, 22vw" alt="Boucles d&#39;oreilles Rouge-gorge" width="640" height="640" loading="lazy" decoding="async">
   </picture>
 </figure>
+    <button type="button" class="produit-loupe" data-loupe aria-label="Voir en grand : Boucles d&#39;oreilles Rouge-gorge"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21M10.5 7.5v6M7.5 10.5h6"/></svg></button>
   </div>
   <h4 class="produit-nom">Boucles d&#39;oreilles Rouge-gorge</h4>
   <p class="produit-coll">Les oiseaux</p>
@@ -773,6 +814,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
     <img src="/assets/images/p-bo-troglodyte-640.webp" srcset="/assets/images/p-bo-troglodyte-320.webp 320w, /assets/images/p-bo-troglodyte-640.webp 640w" sizes="(max-width: 760px) 46vw, 22vw" alt="Boucles d&#39;oreilles Troglodyte mignon" width="640" height="640" loading="lazy" decoding="async">
   </picture>
 </figure>
+    <button type="button" class="produit-loupe" data-loupe aria-label="Voir en grand : Boucles d&#39;oreilles Troglodyte mignon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21M10.5 7.5v6M7.5 10.5h6"/></svg></button>
   </div>
   <h4 class="produit-nom">Boucles d&#39;oreilles Troglodyte mignon</h4>
   <p class="produit-coll">Les oiseaux</p>
@@ -800,6 +842,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
     <img src="/assets/images/p-badge-siamois-640.webp" srcset="/assets/images/p-badge-siamois-320.webp 320w, /assets/images/p-badge-siamois-640.webp 640w" sizes="(max-width: 760px) 46vw, 22vw" alt="Badge Siamois" width="640" height="640" loading="lazy" decoding="async">
   </picture>
 </figure>
+    <button type="button" class="produit-loupe" data-loupe aria-label="Voir en grand : Badge Siamois"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21M10.5 7.5v6M7.5 10.5h6"/></svg></button>
   </div>
   <h4 class="produit-nom">Badge Siamois</h4>
   <p class="produit-coll">Trombinoscope</p>
@@ -814,6 +857,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
     <img src="/assets/images/p-badge-shiba-640.webp" srcset="/assets/images/p-badge-shiba-320.webp 320w, /assets/images/p-badge-shiba-640.webp 640w" sizes="(max-width: 760px) 46vw, 22vw" alt="Badge Shiba" width="640" height="640" loading="lazy" decoding="async">
   </picture>
 </figure>
+    <button type="button" class="produit-loupe" data-loupe aria-label="Voir en grand : Badge Shiba"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21M10.5 7.5v6M7.5 10.5h6"/></svg></button>
   </div>
   <h4 class="produit-nom">Badge Shiba</h4>
   <p class="produit-coll">Trombinoscope</p>
@@ -828,6 +872,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
     <img src="/assets/images/p-badge-teckel-640.webp" srcset="/assets/images/p-badge-teckel-320.webp 320w, /assets/images/p-badge-teckel-640.webp 640w" sizes="(max-width: 760px) 46vw, 22vw" alt="Badge Teckel" width="640" height="640" loading="lazy" decoding="async">
   </picture>
 </figure>
+    <button type="button" class="produit-loupe" data-loupe aria-label="Voir en grand : Badge Teckel"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21M10.5 7.5v6M7.5 10.5h6"/></svg></button>
   </div>
   <h4 class="produit-nom">Badge Teckel</h4>
   <p class="produit-coll">Trombinoscope</p>
@@ -842,6 +887,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
     <img src="/assets/images/p-badge-labrador-640.webp" srcset="/assets/images/p-badge-labrador-320.webp 320w, /assets/images/p-badge-labrador-640.webp 640w" sizes="(max-width: 760px) 46vw, 22vw" alt="Badge Labrador" width="640" height="640" loading="lazy" decoding="async">
   </picture>
 </figure>
+    <button type="button" class="produit-loupe" data-loupe aria-label="Voir en grand : Badge Labrador"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21M10.5 7.5v6M7.5 10.5h6"/></svg></button>
   </div>
   <h4 class="produit-nom">Badge Labrador</h4>
   <p class="produit-coll">Trombinoscope</p>
@@ -856,6 +902,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
     <img src="/assets/images/p-badge-chat-noir-640.webp" srcset="/assets/images/p-badge-chat-noir-320.webp 320w, /assets/images/p-badge-chat-noir-640.webp 640w" sizes="(max-width: 760px) 46vw, 22vw" alt="Badge Chat noir" width="640" height="640" loading="lazy" decoding="async">
   </picture>
 </figure>
+    <button type="button" class="produit-loupe" data-loupe aria-label="Voir en grand : Badge Chat noir"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21M10.5 7.5v6M7.5 10.5h6"/></svg></button>
   </div>
   <h4 class="produit-nom">Badge Chat noir</h4>
   <p class="produit-coll">Trombinoscope</p>
@@ -870,6 +917,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
     <img src="/assets/images/p-badge-chartreux-640.webp" srcset="/assets/images/p-badge-chartreux-320.webp 320w, /assets/images/p-badge-chartreux-640.webp 640w" sizes="(max-width: 760px) 46vw, 22vw" alt="Badge Chartreux" width="640" height="640" loading="lazy" decoding="async">
   </picture>
 </figure>
+    <button type="button" class="produit-loupe" data-loupe aria-label="Voir en grand : Badge Chartreux"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21M10.5 7.5v6M7.5 10.5h6"/></svg></button>
   </div>
   <h4 class="produit-nom">Badge Chartreux</h4>
   <p class="produit-coll">Trombinoscope</p>
@@ -884,6 +932,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
     <img src="/assets/images/p-badge-ecaille-640.webp" srcset="/assets/images/p-badge-ecaille-320.webp 320w, /assets/images/p-badge-ecaille-640.webp 640w" sizes="(max-width: 760px) 46vw, 22vw" alt="Badge Écaille de tortue" width="640" height="640" loading="lazy" decoding="async">
   </picture>
 </figure>
+    <button type="button" class="produit-loupe" data-loupe aria-label="Voir en grand : Badge Écaille de tortue"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21M10.5 7.5v6M7.5 10.5h6"/></svg></button>
   </div>
   <h4 class="produit-nom">Badge Écaille de tortue</h4>
   <p class="produit-coll">Trombinoscope</p>
@@ -898,6 +947,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
     <img src="/assets/images/p-broches-minous-640.webp" srcset="/assets/images/p-broches-minous-320.webp 320w, /assets/images/p-broches-minous-640.webp 640w" sizes="(max-width: 760px) 46vw, 22vw" alt="Série de quatre broches Les Minous" width="640" height="640" loading="lazy" decoding="async">
   </picture>
 </figure>
+    <button type="button" class="produit-loupe" data-loupe aria-label="Voir en grand : Série de 4 broches « Les Minous »"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21M10.5 7.5v6M7.5 10.5h6"/></svg></button>
   </div>
   <h4 class="produit-nom">Série de 4 broches « Les Minous »</h4>
   <p class="produit-coll">Trombinoscope</p>
@@ -912,6 +962,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
     <img src="/assets/images/p-broches-toutous-640.webp" srcset="/assets/images/p-broches-toutous-320.webp 320w, /assets/images/p-broches-toutous-640.webp 640w" sizes="(max-width: 760px) 46vw, 22vw" alt="Série de quatre broches Les toutous" width="640" height="640" loading="lazy" decoding="async">
   </picture>
 </figure>
+    <button type="button" class="produit-loupe" data-loupe aria-label="Voir en grand : Série de 4 broches « Les toutous »"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21M10.5 7.5v6M7.5 10.5h6"/></svg></button>
   </div>
   <h4 class="produit-nom">Série de 4 broches « Les toutous »</h4>
   <p class="produit-coll">Trombinoscope</p>
@@ -926,6 +977,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
     <img src="/assets/images/p-duo-basset-640.webp" srcset="/assets/images/p-duo-basset-320.webp 320w, /assets/images/p-duo-basset-640.webp 640w" sizes="(max-width: 760px) 46vw, 22vw" alt="Duo boucles d&#39;oreilles et badge Basset" width="640" height="640" loading="lazy" decoding="async">
   </picture>
 </figure>
+    <button type="button" class="produit-loupe" data-loupe aria-label="Voir en grand : Duo boucles d&#39;oreilles et badge Basset"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21M10.5 7.5v6M7.5 10.5h6"/></svg></button>
   </div>
   <h4 class="produit-nom">Duo boucles d&#39;oreilles et badge Basset</h4>
   <p class="produit-coll">Trombinoscope</p>
@@ -940,6 +992,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
     <img src="/assets/images/p-duo-bouledogue-640.webp" srcset="/assets/images/p-duo-bouledogue-320.webp 320w, /assets/images/p-duo-bouledogue-640.webp 640w" sizes="(max-width: 760px) 46vw, 22vw" alt="Duo boucles d&#39;oreilles et badge Bouledogue" width="640" height="640" loading="lazy" decoding="async">
   </picture>
 </figure>
+    <button type="button" class="produit-loupe" data-loupe aria-label="Voir en grand : Duo boucles d&#39;oreilles et badge Bouledogue"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21M10.5 7.5v6M7.5 10.5h6"/></svg></button>
   </div>
   <h4 class="produit-nom">Duo boucles d&#39;oreilles et badge Bouledogue</h4>
   <p class="produit-coll">Trombinoscope</p>
@@ -954,6 +1007,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
     <img src="/assets/images/p-petit-carnet-minous-640.webp" srcset="/assets/images/p-petit-carnet-minous-320.webp 320w, /assets/images/p-petit-carnet-minous-640.webp 640w" sizes="(max-width: 760px) 46vw, 22vw" alt="Petit carnet Les minous" width="640" height="640" loading="lazy" decoding="async">
   </picture>
 </figure>
+    <button type="button" class="produit-loupe" data-loupe aria-label="Voir en grand : Petit carnet « Les minous »"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21M10.5 7.5v6M7.5 10.5h6"/></svg></button>
   </div>
   <h4 class="produit-nom">Petit carnet « Les minous »</h4>
   <p class="produit-coll">Trombinoscope</p>
@@ -968,6 +1022,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
     <img src="/assets/images/p-bo-teckel-640.webp" srcset="/assets/images/p-bo-teckel-320.webp 320w, /assets/images/p-bo-teckel-640.webp 640w" sizes="(max-width: 760px) 46vw, 22vw" alt="Boucles d&#39;oreilles Chien teckel" width="640" height="640" loading="lazy" decoding="async">
   </picture>
 </figure>
+    <button type="button" class="produit-loupe" data-loupe aria-label="Voir en grand : Boucles d&#39;oreilles Chien teckel"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21M10.5 7.5v6M7.5 10.5h6"/></svg></button>
   </div>
   <h4 class="produit-nom">Boucles d&#39;oreilles Chien teckel</h4>
   <p class="produit-coll">Trombinoscope</p>
@@ -995,6 +1050,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
     <img src="/assets/images/p-cahier-miroukou-640.webp" srcset="/assets/images/p-cahier-miroukou-320.webp 320w, /assets/images/p-cahier-miroukou-640.webp 640w" sizes="(max-width: 760px) 46vw, 22vw" alt="Cahier chat Miroukou" width="640" height="640" loading="lazy" decoding="async">
   </picture>
 </figure>
+    <button type="button" class="produit-loupe" data-loupe aria-label="Voir en grand : Cahier chat Miroukou"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21M10.5 7.5v6M7.5 10.5h6"/></svg></button>
   </div>
   <h4 class="produit-nom">Cahier chat Miroukou</h4>
   <p class="produit-coll">Miroukou</p>
@@ -1009,6 +1065,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
     <img src="/assets/images/p-marque-page-miroukou-640.webp" srcset="/assets/images/p-marque-page-miroukou-320.webp 320w, /assets/images/p-marque-page-miroukou-640.webp 640w" sizes="(max-width: 760px) 46vw, 22vw" alt="Marque-page recto verso chat Miroukou" width="640" height="640" loading="lazy" decoding="async">
   </picture>
 </figure>
+    <button type="button" class="produit-loupe" data-loupe aria-label="Voir en grand : Marque-page chat Miroukou"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21M10.5 7.5v6M7.5 10.5h6"/></svg></button>
   </div>
   <h4 class="produit-nom">Marque-page chat Miroukou</h4>
   <p class="produit-coll">Miroukou</p>
@@ -1023,6 +1080,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
     <img src="/assets/images/p-bo-miroukou-640.webp" srcset="/assets/images/p-bo-miroukou-320.webp 320w, /assets/images/p-bo-miroukou-640.webp 640w" sizes="(max-width: 760px) 46vw, 22vw" alt="Boucles d&#39;oreilles chat Miroukou" width="640" height="640" loading="lazy" decoding="async">
   </picture>
 </figure>
+    <button type="button" class="produit-loupe" data-loupe aria-label="Voir en grand : Boucles d&#39;oreilles chat Miroukou"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21M10.5 7.5v6M7.5 10.5h6"/></svg></button>
   </div>
   <h4 class="produit-nom">Boucles d&#39;oreilles chat Miroukou</h4>
   <p class="produit-coll">Miroukou</p>
@@ -1050,6 +1108,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
     <img src="/assets/images/p-stylo-640.webp" srcset="/assets/images/p-stylo-320.webp 320w, /assets/images/p-stylo-640.webp 640w" sizes="(max-width: 760px) 46vw, 22vw" alt="Stylos Miroukou de plusieurs couleurs" width="640" height="640" loading="lazy" decoding="async">
   </picture>
 </figure>
+    <button type="button" class="produit-loupe" data-loupe aria-label="Voir en grand : Stylo Miroukou"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21M10.5 7.5v6M7.5 10.5h6"/></svg></button>
   </div>
   <h4 class="produit-nom">Stylo Miroukou</h4>
   <p class="produit-coll">Hors collection</p>
@@ -1064,6 +1123,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
     <img src="/assets/images/p-livre-humains-640.webp" srcset="/assets/images/p-livre-humains-320.webp 320w, /assets/images/p-livre-humains-640.webp 640w" sizes="(max-width: 760px) 46vw, 22vw" alt="Livre de fables Les humains et nous" width="640" height="640" loading="lazy" decoding="async">
   </picture>
 </figure>
+    <button type="button" class="produit-loupe" data-loupe aria-label="Voir en grand : Livre « Les humains et nous »"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21M10.5 7.5v6M7.5 10.5h6"/></svg></button>
   </div>
   <h4 class="produit-nom">Livre « Les humains et nous »</h4>
   <p class="produit-coll">Hors collection</p>
@@ -1100,6 +1160,11 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 </section>
 <section class="bande" aria-labelledby="bande-titre">
   <div class="conteneur bande-grille">
+    <figure class="media bande-avatar" data-effet="coucou" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/severine-avatar-320.webp" srcset="/assets/images/severine-avatar-160.webp 160w, /assets/images/severine-avatar-320.webp 320w" sizes="96px" alt="Séverine, dessinée par elle-même" width="320" height="320" loading="lazy" decoding="async">
+  </picture>
+</figure>
     <div>
       <h2 id="bande-titre" data-anime="lignes">Une question sur un article ?</h2>
       <p>Séverine répond à toutes les questions par e-mail.</p>
@@ -1154,7 +1219,20 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
     </div>
   </div>
   <p class="visuellement-cache" aria-live="polite" data-panier-annonce></p>
-  <script type="application/json" data-panier-textes>{"vide":"Votre panier est vide : les carnets vous attendent.","retirer":"Retirer","ajoute":"ajouté au panier","offert":"Marque-page Miroukou offert dès 15 € d'achat","offertOk":"Le marque-page Miroukou est offert avec votre commande"}</script>
+  <script type="application/json" data-panier-textes>{"vide":"Votre panier est vide : les carnets vous attendent.","retirer":"Retirer","ajoute":"ajouté au panier","offert":"Marque-page Miroukou offert dès 15 € d'achat","offertOk":"Le marque-page Miroukou est offert avec votre commande","auPanier":"Au panier","voirPanier":"Déjà au panier, l'ouvrir"}</script>
+</div>
+<div class="loupe" id="loupe" data-loupe-fenetre role="dialog" aria-modal="true" aria-labelledby="loupe-titre" data-recouvrement hidden>
+  <div class="loupe-voile" data-loupe-fermer></div>
+  <div class="loupe-boite">
+    <button type="button" class="loupe-fermer" data-loupe-fermer>Fermer</button>
+    <div class="loupe-photo"><img data-loupe-image src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" alt="" width="640" height="640"></div>
+    <div class="loupe-texte">
+      <p class="loupe-coll" data-loupe-coll></p>
+      <h2 id="loupe-titre" data-loupe-nom></h2>
+      <p class="loupe-prix" data-loupe-prix></p>
+      <div data-loupe-action></div>
+    </div>
+  </div>
 </div>
 </body>
 </html>

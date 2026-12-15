@@ -173,7 +173,7 @@ export default (c) => {
         ${c.donnees.boutiques.map((b) => html`<li data-groupe="${b.groupe}"><strong>${b.nom}</strong><span>${b.adresse}, ${b.ville}</span></li>`)}
       </ul>
     </div>
-    <figure class="carte-france" data-visuel>
+    <figure class="carte-france" data-visuel data-effet="ondes-boutiques">
       ${brut(c.donnees.carte.svg)}
       <figcaption class="visuellement-cache">${c.t('accueil.boutiques.carte')}</figcaption>
     </figure>

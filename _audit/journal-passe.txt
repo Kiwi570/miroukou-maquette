@@ -1,47 +1,9 @@
 … fichiers
   fait en 0 s
-… ouverture
-  fait en 34 s
-… mesures
-  13/234
-  36/234
-  62/234
-  88/234
-  113/234
-  129/234
-  148/234
-  169/234
-  199/234
-  219/234
-  fait en 320 s
-… mesures:balayage
-  fait en 50 s
 … films
-  fait en 141 s
-… bords
-  fait en 65 s
-… parcours:intro
-  fait en 64 s
-… parcours:menu
-  fait en 5 s
-… parcours:liens
-  fait en 116 s
-… parcours:hauteur
-  fait en 55 s
-… parcours:projet
-  fait en 57 s
-… ecran
-  fait en 14 s
-… fluidite
-  fait en 193 s
+  fait en 37 s
 … mouvement
-  fait en 107 s
-… vitesse
-  fait en 22 s
-… captures
-  fait en 157 s
-… safari
-  fait en 0 s
+  fait en 31 s
 
-Échecs : 0 · À regarder : 9 · Non lancé : 1
-Rapport : /home/claude/miroukou-maquette/_audit/rapport/rapport.md (passe 20261215-001204-complet)
+Échecs : 0 · À regarder : 1 · Non lancé : 0
+Rapport : /home/claude/miroukou-maquette/_audit/rapport/rapport.md (passe 20261215-011545-complet-cible-partiel)

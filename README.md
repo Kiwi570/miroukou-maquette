@@ -1,4 +1,4 @@
-# Miroukou · maquette v3
+# Miroukou · maquette v4
 
 Maquette du futur site de Miroukou (papeterie design et illustrations de Séverine Vos, Strasbourg), faite d'après www.miroukou.fr.
 Adresse de la maquette : https://miroukou-maquette.vercel.app
@@ -8,7 +8,7 @@ Direction « Papier et lumière » : blanc papier, encre bleu nuit, rouge renard
 ## Pages
 
 - **Accueil** : le carnet sous la lampe (moment : la lumière fait briller le vernis en relief, quatre grands carnets au choix), cinq collections, coffrets de Noël, fabrication, Miroukou en vrai et en dessin, Trombinoscope, huit points de vente sur une carte, sur mesure et professionnels, avis, lettre d'information et carte postale.
-- **La boutique** : 59 articles réels avec leurs prix, rangés en chapitres par collection, filtres par collection et par type d'article (gardés dans l'adresse), panier en tiroir simulé, livraison et paiement.
+- **La boutique** : 59 articles réels avec leurs prix, rangés en chapitres par collection, loupe sur chaque photo, filtres par collection et par type d'article (gardés dans l'adresse), panier en tiroir simulé avec la jauge du marque-page offert, livraison et paiement.
 - **L'atelier** : Miroukou, le parcours de Séverine, de la feuille au carnet en quatre images, le bilan des quatre ans, les huit points de vente en photos.
 - **Sur mesure et pros** : dessins sur mesure, références, cadeaux d'entreprise (10, 17 et 30 €), conditions revendeurs.
 - **Contact** : formulaire simulé (sujet prérempli par l'adresse : `?sujet=commande`, `dessin`, `cadeaux`, `revendeur`), téléphone, e-mail.

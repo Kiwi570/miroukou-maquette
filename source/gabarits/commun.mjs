@@ -86,6 +86,7 @@ function entete(c) {
   <p class="menu-sansjs-fermer"><a href="#menu-ferme">${c.t('commun.fermer')}</a></p>
   <ul>${navigation(c).map((k, i) => html`<li style="--i:${i}">${c.lien(k, { classe: 'menu-lien' })}</li>`)}</ul>
   <p class="menu-contact"><a href="tel:${c.site.contact.telephoneLien}">${c.site.contact.telephone}</a> · <a href="mailto:${c.site.contact.email}">${c.site.contact.email}</a></p>
+  <img class="menu-chat" src="/assets/images/miroukou-trait-clair-240.webp" srcset="/assets/images/miroukou-trait-clair-240.webp 240w, /assets/images/miroukou-trait-clair-480.webp 480w" sizes="(max-width: 760px) 34vw, 200px" width="240" height="407" alt="" loading="lazy" decoding="async">
   ${autreLangue.map((a) => html`<p><a class="entete-langue" href="${a.url}" hreflang="${a.l}" lang="${a.l}" data-langue="${a.l}">${c.s('commun.langueAutre')}</a></p>`)}
 </div>`;
 }
@@ -129,6 +130,23 @@ function barre(c) {
 </div>`;
 }
 
+/* Loupe des articles : la photo en grand, le nom, la collection, le prix et le bouton Ajouter de la fiche. */
+function loupe(c) {
+  return html`<div class="loupe" id="loupe" data-loupe-fenetre role="dialog" aria-modal="true" aria-labelledby="loupe-titre" data-recouvrement hidden>
+  <div class="loupe-voile" data-loupe-fermer></div>
+  <div class="loupe-boite">
+    <button type="button" class="loupe-fermer" data-loupe-fermer>${c.t('commun.fermer')}</button>
+    <div class="loupe-photo"><img data-loupe-image src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" alt="" width="640" height="640"></div>
+    <div class="loupe-texte">
+      <p class="loupe-coll" data-loupe-coll></p>
+      <h2 id="loupe-titre" data-loupe-nom></h2>
+      <p class="loupe-prix" data-loupe-prix></p>
+      <div data-loupe-action></div>
+    </div>
+  </div>
+</div>`;
+}
+
 function tiroir(c) {
   return html`<div class="panier" id="panier" data-panier role="dialog" aria-modal="true" aria-labelledby="panier-titre" data-recouvrement hidden>
   <div class="panier-voile" data-panier-fermer></div>
@@ -144,7 +162,7 @@ function tiroir(c) {
     </div>
   </div>
   <p class="visuellement-cache" aria-live="polite" data-panier-annonce></p>
-  <script type="application/json" data-panier-textes>${brut(JSON.stringify({ vide: c.s('commun.panierVide'), retirer: c.s('commun.panierRetirer'), ajoute: c.s('commun.panierAjoute'), offert: c.s('commun.panierOffert'), offertOk: c.s('commun.panierOffertOk') }))}</script>
+  <script type="application/json" data-panier-textes>${brut(JSON.stringify({ vide: c.s('commun.panierVide'), retirer: c.s('commun.panierRetirer'), ajoute: c.s('commun.panierAjoute'), offert: c.s('commun.panierOffert'), offertOk: c.s('commun.panierOffertOk'), auPanier: c.s('commun.auPanier'), voirPanier: c.s('commun.voirPanier') }))}</script>
 </div>`;
 }
 
@@ -178,6 +196,7 @@ ${contenu}
 ${pied(c)}
 ${barre(c)}
 ${tiroir(c)}
+${loupe(c)}
 </body>
 </html>`;
 }

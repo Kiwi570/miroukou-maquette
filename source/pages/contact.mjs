@@ -50,6 +50,10 @@ export default (c) => {
       <p class="message-envoi" data-message-envoi data-texte="${c.s('contact.simule')}" hidden tabindex="-1">${c.t('contact.simule')}</p>
     </form>
     <aside class="autres" aria-labelledby="autres-titre">
+      <div class="autres-severine">
+        ${c.media({ nom: 'severine-avatar', alt: c.donnees.images['severine-avatar'].alt, sizes: '96px', classe: 'bande-avatar', attrs: 'data-effet="coucou"' })}
+        <p>${c.t('boutique.finTexte')}</p>
+      </div>
       <h2 id="autres-titre" class="autres-titre">${c.t('contact.infosTitre')}</h2>
       <ul class="autres-liste" data-anime="cascade">
         <li><h3>${c.t('contact.telTitre')}</h3><p><a class="lien-contact" href="tel:${s.telephoneLien}">${s.telephone}</a></p></li>
